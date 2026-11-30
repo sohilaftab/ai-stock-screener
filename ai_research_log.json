@@ -3222,5 +3222,18 @@
     "headline": "EOD settlement & ML training complete. Equity Rs.149,378.50, Open=0, PF=0.78, ML=Collecting samples (32/60).",
     "decision": "HEARTBEAT",
     "reason": "EOD settlement & ML training complete. Equity Rs.149,378.50, Open=0, PF=0.78, ML=Collecting samples (32/60)."
+  },
+  {
+    "timestamp_ist": "2026-11-30 15:42:25 IST",
+    "date": "2026-11-30",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,378.50, Open=0, PF=0.78, ML=Collecting samples (32/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,378.50, Open=0, PF=0.78, ML=Collecting samples (32/60)."
   }
 ]
