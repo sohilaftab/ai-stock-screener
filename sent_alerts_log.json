@@ -18,5 +18,15 @@
     "price": 5147.6,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-11-30_HAL_0932"
+  },
+  {
+    "timestamp_ist": "2026-11-30 09:36:54 IST",
+    "date": "2026-11-30",
+    "event": "ENTRY",
+    "symbol": "ICICIBANK",
+    "action": "BUY",
+    "price": 1628.84,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-11-30_ICICIBANK_0936"
   }
 ]
