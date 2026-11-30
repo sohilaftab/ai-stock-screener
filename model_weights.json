@@ -315,10 +315,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 25919.9,
-    "nifty_chg_pct": 1.22,
-    "vix_ltp": 16.13,
-    "vix_chg_pct": -2.52,
+    "nifty_ltp": 25936.45,
+    "nifty_chg_pct": 1.29,
+    "vix_ltp": 16.15,
+    "vix_chg_pct": -2.4,
     "fii_net_cr": 1634.33,
     "dii_net_cr": -556.42,
     "buy_adj": 6.0,
@@ -327,12 +327,12 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 91.38,
-      "brent_chg_pct": -4.25,
+      "brent_ltp": 91.53,
+      "brent_chg_pct": -4.1,
       "us10y_yield": 4.94,
       "us10y_bps_chg": 8.8,
-      "usdinr_ltp": 92.41,
-      "usdinr_chg_pct": -0.05,
+      "usdinr_ltp": 92.37,
+      "usdinr_chg_pct": -0.09,
       "nasdaq_chg_pct": 2.31,
       "sp500_chg_pct": 1.6,
       "macro_buy_adj": -3.0,
@@ -348,10 +348,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 2.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $91.4 (-4.3%) | US10Y 4.94% (+8.8bps) | USD/INR 92.41 (-0.05%) | Nasdaq +2.31%",
-      "updated_at": "02:41 PM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $91.5 (-4.1%) | US10Y 4.94% (+8.8bps) | USD/INR 92.37 (-0.09%) | Nasdaq +2.31%",
+      "updated_at": "02:46 PM IST"
     },
-    "updated_at": "02:41 PM IST",
+    "updated_at": "02:46 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -360,8 +360,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 80,
+  "generation": 81,
   "last_evaluated_count": 16,
-  "last_updated": "2026-11-30 02:41 PM IST",
-  "learning_notes": "Gen #80 [WARM-UP 16/20 (parameters frozen at priors)] (16 real + 19 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=52.0"
+  "last_updated": "2026-11-30 02:46 PM IST",
+  "learning_notes": "Gen #81 [WARM-UP 16/20 (parameters frozen at priors)] (16 real + 19 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=52.0"
 }
