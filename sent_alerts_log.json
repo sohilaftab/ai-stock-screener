@@ -68,5 +68,35 @@
     "price": 2002.19,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-11-30_COFORGE_1002"
+  },
+  {
+    "timestamp_ist": "2026-11-30 10:07:02 IST",
+    "date": "2026-11-30",
+    "event": "EXIT",
+    "symbol": "COFORGE",
+    "action": "SELL (SHORT)",
+    "price": 2005.8,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-11-30_COFORGE_1002"
+  },
+  {
+    "timestamp_ist": "2026-11-30 10:07:03 IST",
+    "date": "2026-11-30",
+    "event": "ENTRY",
+    "symbol": "COFORGE",
+    "action": "SELL (SHORT)",
+    "price": 2000.2,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-11-30_COFORGE_1006"
+  },
+  {
+    "timestamp_ist": "2026-11-30 10:07:03 IST",
+    "date": "2026-11-30",
+    "event": "ENTRY",
+    "symbol": "MPHASIS",
+    "action": "SELL (SHORT)",
+    "price": 2407.71,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-11-30_MPHASIS_1006"
   }
 ]
