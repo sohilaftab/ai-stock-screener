@@ -2377,5 +2377,18 @@
     "headline": "Weekly Recap: Quarterly earnings and loan growth and higher MSME loan cap",
     "decision": "RESEARCH_ONLY",
     "reason": "Conviction 47.9 < 52.0"
+  },
+  {
+    "timestamp_ist": "2026-11-30 10:11:30 IST",
+    "date": "2026-11-30",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Daily entry cap reached (8)",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Daily entry cap reached (8)"
   }
 ]

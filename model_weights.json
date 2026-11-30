@@ -37,20 +37,20 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 3.23,
-      "beta": 3.208,
-      "trades": 3,
+      "beta": 3.608,
+      "trades": 4,
       "wins": 1,
-      "net_pnl_inr": 710.75
+      "net_pnl_inr": 659.88
     }
   },
   "archetype_memory": {
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.35,
-      "weighted_losses": 3.35,
+      "weighted_losses": 4.35,
       "sl_hits": 1,
-      "trades": 2,
+      "trades": 3,
       "sl_mult_adj": 1.0,
-      "score_adj": -4.3
+      "score_adj": -5.3
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 5.7,
@@ -62,14 +62,14 @@
     }
   },
   "shadow_samples_learned": 5,
-  "ml_model_summary": "Collecting samples (12/60)",
+  "ml_model_summary": "Collecting samples (13/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 11,
+      "trades": 12,
       "wins": 4,
-      "net_pnl_inr": -1118.61,
-      "score_adj": -3.4,
-      "win_rate": 36.4
+      "net_pnl_inr": -1169.48,
+      "score_adj": -4.2,
+      "win_rate": 33.3
     },
     "OPENING_SURGE (09:15-09:45)": {
       "trades": 1,
@@ -151,16 +151,27 @@
       "win_rate": 100.0
     },
     "COFORGE": {
-      "trades": 2,
+      "trades": 3,
       "wins": 0,
-      "losses": 2,
-      "net_pnl_inr": -70.24,
+      "losses": 3,
+      "net_pnl_inr": -121.11,
       "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-11-30 10:11 AM IST",
+      "symbol": "COFORGE",
+      "pnl_inr": -50.87,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "SIDEWAYS_CHOP",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "HIGH_VOL_MIDCAP",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-51 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE')."
+    },
     {
       "timestamp": "2026-11-30 10:06 AM IST",
       "symbol": "COFORGE",
@@ -242,10 +253,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25761.95,
-    "nifty_chg_pct": 0.6,
-    "vix_ltp": 16.13,
-    "vix_chg_pct": -2.52,
+    "nifty_ltp": 25779.4,
+    "nifty_chg_pct": 0.67,
+    "vix_ltp": 16.0,
+    "vix_chg_pct": -3.34,
     "fii_net_cr": 1634.33,
     "dii_net_cr": -556.42,
     "buy_adj": -2.0,
@@ -254,8 +265,8 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 91.75,
-      "brent_chg_pct": -3.87,
+      "brent_ltp": 91.8,
+      "brent_chg_pct": -3.81,
       "us10y_yield": 4.94,
       "us10y_bps_chg": 8.8,
       "usdinr_ltp": 92.78,
@@ -275,10 +286,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 2.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $91.8 (-3.9%) | US10Y 4.94% (+8.8bps) | USD/INR 92.78 (+0.36%) | Nasdaq +2.31%",
-      "updated_at": "10:06 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $91.8 (-3.8%) | US10Y 4.94% (+8.8bps) | USD/INR 92.78 (+0.36%) | Nasdaq +2.31%",
+      "updated_at": "10:11 AM IST"
     },
-    "updated_at": "10:06 AM IST",
+    "updated_at": "10:11 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -287,8 +298,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 25,
-  "last_evaluated_count": 12,
-  "last_updated": "2026-11-30 10:06 AM IST",
-  "learning_notes": "Gen #25 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 5 shadow): Top Arm=MOMENTUM_BREAKOUT (57%), Min Conv=52.0"
+  "generation": 26,
+  "last_evaluated_count": 13,
+  "last_updated": "2026-11-30 10:11 AM IST",
+  "learning_notes": "Gen #26 [WARM-UP 13/20 (parameters frozen at priors)] (13 real + 5 shadow): Top Arm=MOMENTUM_BREAKOUT (57%), Min Conv=52.0"
 }

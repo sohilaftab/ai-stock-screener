@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148840.04,
-  "available_cash": 37560.77,
-  "allocated_capital": 111279.27,
-  "total_realized_pnl": -1159.96,
-  "total_taxes_paid": 155.4,
+  "current_equity": 148789.17,
+  "available_cash": 49511.1,
+  "allocated_capital": 99278.07,
+  "total_realized_pnl": -1210.83,
+  "total_taxes_paid": 167.81,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-51 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-29 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (TECHM BUY, \u20b9-409 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
@@ -33,8 +34,8 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 148840.04,
-      "pnl": -70.24
+      "equity": 148789.17,
+      "pnl": -121.11
     }
   ]
 }
