@@ -280,8 +280,9 @@
     "stop_loss": 1858.33,
     "conviction": 46.2,
     "skip_reason": "Conviction 46.2 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.908,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_LODHA_2026-11-30T09:12:13.185952+05:30",
@@ -320,8 +321,9 @@
     "stop_loss": 1226.15,
     "conviction": 40.0,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.83), Heavy NSE ask wall (OBI -0.56)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 3.693,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_WIPRO_2026-11-30T09:12:13.185952+05:30",
@@ -360,8 +362,9 @@
     "stop_loss": 189.43,
     "conviction": 55.3,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.92), Heavy NSE ask wall (OBI -0.54)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.168,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_TITAN_2026-11-30T09:12:13.185952+05:30",
@@ -400,8 +403,9 @@
     "stop_loss": 4612.83,
     "conviction": 40.0,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -1.00), Heavy NSE ask wall (OBI -0.41)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.341,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_MPHASIS_2026-11-30T09:12:13.185952+05:30",
@@ -440,8 +444,9 @@
     "stop_loss": 2398.48,
     "conviction": 50.1,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.83), Heavy NSE ask wall (OBI -0.40)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.777,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_INFY_2026-11-30T09:12:13.185952+05:30",
@@ -480,8 +485,9 @@
     "stop_loss": 1134.59,
     "conviction": 40.4,
     "skip_reason": "Conviction 40.4 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.781,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_M&M_2026-11-30T09:12:13.185952+05:30",
@@ -520,8 +526,9 @@
     "stop_loss": 3400.26,
     "conviction": 42.3,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.71), Heavy NSE ask wall (OBI -0.66)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.798,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_HDFCBANK_2026-11-30T09:12:13.185952+05:30",
@@ -560,8 +567,9 @@
     "stop_loss": 846.2,
     "conviction": 40.0,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.79), Heavy NSE ask wall (OBI -0.61)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.01,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_HAL_2026-11-30T09:12:14.518337+05:30",
@@ -600,8 +608,9 @@
     "stop_loss": 5006.73,
     "conviction": 70.2,
     "skip_reason": "Gemini Bear Debate Veto: Aggressive counter-trend buying in a BEAR_TREND Nifty regime with negative OBI (-0.47) and widening USD/INR (92.85) desp",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.74,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_BEL_2026-11-30T09:12:14.518337+05:30",
@@ -640,8 +649,9 @@
     "stop_loss": 407.3,
     "conviction": 65.8,
     "skip_reason": "Gemini Bear Debate Veto: Failing against a Nifty bear trend with rising US10Y yields, negative OBI, and high delivery suggesting heavy institutio",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.621,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_KOTAKBANK_2026-11-30T09:56:39.919776+05:30",

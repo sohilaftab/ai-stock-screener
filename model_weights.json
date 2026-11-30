@@ -15,11 +15,11 @@
   "learned_max_hold_mins": 180.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 4.565,
-      "beta": 3.473,
-      "trades": 4,
-      "wins": 3,
-      "net_pnl_inr": 309.49
+      "alpha": 5.444,
+      "beta": 3.65,
+      "trades": 5,
+      "wins": 4,
+      "net_pnl_inr": 314.19
     },
     "NEWS_CATALYST": {
       "alpha": 2.0,
@@ -29,14 +29,14 @@
       "net_pnl_inr": 0.0
     },
     "PREMARKET_GAP": {
-      "alpha": 2.39,
+      "alpha": 2.551,
       "beta": 2.0,
       "trades": 0,
       "wins": 0,
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
-      "alpha": 3.23,
+      "alpha": 5.021,
       "beta": 4.002,
       "trades": 4,
       "wins": 1,
@@ -45,31 +45,39 @@
   },
   "archetype_memory": {
     "HIGH_VOL_MIDCAP": {
-      "weighted_wins": 1.35,
+      "weighted_wins": 1.7,
       "weighted_losses": 4.35,
       "sl_hits": 1,
       "trades": 3,
       "sl_mult_adj": 1.0,
-      "score_adj": -5.3
+      "score_adj": -4.4
     },
     "MOMENTUM_MOVER": {
-      "weighted_wins": 5.7,
-      "weighted_losses": 2.7,
+      "weighted_wins": 9.15,
+      "weighted_losses": 3.05,
       "sl_hits": 2,
-      "trades": 5,
+      "trades": 6,
       "sl_mult_adj": 0.95,
-      "score_adj": 3.6
+      "score_adj": 5.0
+    },
+    "LARGE_CAP_STEADY": {
+      "weighted_wins": 1.35,
+      "weighted_losses": 1.0,
+      "sl_hits": 0,
+      "trades": 0,
+      "sl_mult_adj": 1.0,
+      "score_adj": 1.5
     }
   },
-  "shadow_samples_learned": 6,
-  "ml_model_summary": "Collecting samples (14/60)",
+  "shadow_samples_learned": 16,
+  "ml_model_summary": "Collecting samples (25/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 12,
-      "wins": 4,
-      "net_pnl_inr": -1169.48,
-      "score_adj": -4.2,
-      "win_rate": 33.3
+      "trades": 13,
+      "wins": 5,
+      "net_pnl_inr": -1164.78,
+      "score_adj": -2.9,
+      "win_rate": 38.5
     },
     "OPENING_SURGE (09:15-09:45)": {
       "trades": 1,
@@ -156,11 +164,29 @@
       "losses": 3,
       "net_pnl_inr": -121.11,
       "win_rate": 0.0
+    },
+    "HEROMOTOCO": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 4.7,
+      "win_rate": 100.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-11-30 10:31 AM IST",
+      "symbol": "HEROMOTOCO",
+      "pnl_inr": 4.7,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "SIDEWAYS_CHOP",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "WINNING EDGE (HEROMOTOCO SELL (SHORT), +\u20b95 net in 35m): Reinforced MOMENTUM_BREAKOUT on MOMENTUM_MOVER [SIDEWAYS_CHOP]."
+    },
     {
       "timestamp": "2026-11-30 10:11 AM IST",
       "symbol": "COFORGE",
@@ -253,8 +279,8 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 25831.5,
-    "nifty_chg_pct": 0.88,
+    "nifty_ltp": 25841.65,
+    "nifty_chg_pct": 0.92,
     "vix_ltp": 15.98,
     "vix_chg_pct": -3.41,
     "fii_net_cr": 1634.33,
@@ -265,8 +291,8 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 91.83,
-      "brent_chg_pct": -3.78,
+      "brent_ltp": 95.44,
+      "brent_chg_pct": 0.88,
       "us10y_yield": 4.94,
       "us10y_bps_chg": 8.8,
       "usdinr_ltp": 92.75,
@@ -278,18 +304,18 @@
       "macro_size_multiplier": 0.9,
       "sector_macro_adjustments": {
         "^CNXIT": 5.0,
-        "^NSEBANK": -1.5,
-        "^CNXPSUBANK": -1.5,
-        "^CNXREALTY": -1.7,
-        "^CNXAUTO": 3.0,
-        "^CNXENERGY": 1.8,
+        "^NSEBANK": -3.0,
+        "^CNXPSUBANK": -3.0,
+        "^CNXREALTY": -3.4,
+        "^CNXAUTO": 0.0,
+        "^CNXENERGY": 0.0,
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 2.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $91.8 (-3.8%) | US10Y 4.94% (+8.8bps) | USD/INR 92.75 (+0.32%) | Nasdaq +2.31%",
-      "updated_at": "10:26 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $95.4 (+0.9%) | US10Y 4.94% (+8.8bps) | USD/INR 92.75 (+0.32%) | Nasdaq +2.31%",
+      "updated_at": "10:31 AM IST"
     },
-    "updated_at": "10:26 AM IST",
+    "updated_at": "10:31 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -298,8 +324,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 29,
-  "last_evaluated_count": 13,
-  "last_updated": "2026-11-30 10:26 AM IST",
-  "learning_notes": "Gen #29 [WARM-UP 13/20 (parameters frozen at priors)] (13 real + 6 shadow): Top Arm=MOMENTUM_BREAKOUT (57%), Min Conv=52.0"
+  "generation": 30,
+  "last_evaluated_count": 14,
+  "last_updated": "2026-11-30 10:31 AM IST",
+  "learning_notes": "Gen #30 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 16 shadow): Top Arm=MOMENTUM_BREAKOUT (60%), Min Conv=52.0"
 }
