@@ -3053,5 +3053,18 @@
     "headline": "New entries paused by risk circuit breaker: Daily entry cap reached (8)",
     "decision": "HEARTBEAT",
     "reason": "New entries paused by risk circuit breaker: Daily entry cap reached (8)"
+  },
+  {
+    "timestamp_ist": "2026-11-30 14:31:55 IST",
+    "date": "2026-11-30",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
