@@ -795,9 +795,9 @@
     "setup_id": "2026-11-30_COFORGE_0941",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-11-30T09:41:46.199193+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.69,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.91,

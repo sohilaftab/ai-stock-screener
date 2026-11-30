@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148910.28,
-  "available_cash": 56473.75,
-  "allocated_capital": 92436.53,
-  "total_realized_pnl": -1089.72,
-  "total_taxes_paid": 137.83,
+  "current_equity": 148868.93,
+  "available_cash": 62457.54,
+  "allocated_capital": 86411.39,
+  "total_realized_pnl": -1131.07,
+  "total_taxes_paid": 144.56,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (TECHM BUY, \u20b9-409 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "TMPV (SELL (SHORT)) lost \u20b9638: Over-relied on VOLUME score (100.0). Penalizing TMPV & volume weight.",
     "EICHERMOT (SELL (SHORT)) lost \u20b9336: Over-relied on VOLUME score (100.0). Penalizing EICHERMOT & volume weight.",
@@ -31,8 +32,8 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 148910.28,
-      "pnl": 0
+      "equity": 148868.93,
+      "pnl": -41.35
     }
   ]
 }
