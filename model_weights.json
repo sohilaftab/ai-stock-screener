@@ -212,23 +212,23 @@
     "vix_chg_pct": -1.72,
     "fii_net_cr": 1634.33,
     "dii_net_cr": -556.42,
-    "buy_adj": -10.0,
-    "short_adj": 7.0,
-    "size_multiplier": 0.68,
+    "buy_adj": -8.0,
+    "short_adj": 5.0,
+    "size_multiplier": 0.77,
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 91.1,
-      "brent_chg_pct": -4.55,
+      "brent_ltp": 91.56,
+      "brent_chg_pct": -4.07,
       "us10y_yield": 4.94,
       "us10y_bps_chg": 8.8,
-      "usdinr_ltp": 92.98,
-      "usdinr_chg_pct": 0.57,
+      "usdinr_ltp": 92.95,
+      "usdinr_chg_pct": 0.54,
       "nasdaq_chg_pct": 2.31,
       "sp500_chg_pct": 1.6,
-      "macro_buy_adj": -5.0,
-      "macro_short_adj": 4.0,
-      "macro_size_multiplier": 0.8,
+      "macro_buy_adj": -3.0,
+      "macro_short_adj": 2.0,
+      "macro_size_multiplier": 0.9,
       "sector_macro_adjustments": {
         "^CNXIT": 5.0,
         "^NSEBANK": -3.0,
@@ -239,10 +239,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 2.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $91.1 (-4.5%) | US10Y 4.94% (+8.8bps) | USD/INR 92.98 (+0.57%) | Nasdaq +2.31%",
-      "updated_at": "08:31 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $91.6 (-4.1%) | US10Y 4.94% (+8.8bps) | USD/INR 92.95 (+0.54%) | Nasdaq +2.31%",
+      "updated_at": "09:02 AM IST"
     },
-    "updated_at": "08:31 AM IST",
+    "updated_at": "09:02 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -251,8 +251,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 11,
+  "generation": 12,
   "last_evaluated_count": 10,
-  "last_updated": "2026-11-23 04:36 PM IST",
-  "learning_notes": "Gen #11 (10 real + 4 shadow): Top Arm=MOMENTUM_BREAKOUT (61%), Min Conv=68.0"
+  "last_updated": "2026-11-30 09:01 AM IST",
+  "learning_notes": "Gen #12 [WARM-UP 10/20 (parameters frozen at priors)] (10 real + 4 shadow): Top Arm=MOMENTUM_BREAKOUT (61%), Min Conv=52.0"
 }
