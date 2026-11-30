@@ -128,5 +128,15 @@
     "price": 2437.1,
     "status": "EARLY CUT (LOSS MINIMIZED)",
     "dedupe_key": "EXIT::2026-11-30_MPHASIS_1006"
+  },
+  {
+    "timestamp_ist": "2026-11-30 14:26:25 IST",
+    "date": "2026-11-30",
+    "event": "EXIT",
+    "symbol": "ICICIBANK",
+    "action": "BUY",
+    "price": 1626.66,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-11-30_ICICIBANK_0936"
   }
 ]
