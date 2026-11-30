@@ -108,5 +108,15 @@
     "price": 2006.61,
     "status": "EMOTION SHIFT EXIT",
     "dedupe_key": "EXIT::2026-11-30_COFORGE_1006"
+  },
+  {
+    "timestamp_ist": "2026-11-30 10:31:49 IST",
+    "date": "2026-11-30",
+    "event": "EXIT",
+    "symbol": "HEROMOTOCO",
+    "action": "SELL (SHORT)",
+    "price": 5633.44,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-11-30_HEROMOTOCO_0956"
   }
 ]
