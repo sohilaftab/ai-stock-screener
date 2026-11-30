@@ -696,9 +696,9 @@
     "setup_id": "2026-11-30_LODHA_0932",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-11-30T09:32:07.343158+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.59,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 2.97,
@@ -729,9 +729,9 @@
     "setup_id": "2026-11-30_HAL_0932",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-11-30T09:32:07.346176+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": 2.25,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 3.9,
