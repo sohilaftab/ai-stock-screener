@@ -300,9 +300,9 @@
     "setup_id": "SHADOW_2026-11-30_COFORGE_2026-11-30T08:31:51.078166+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-11-30T08:31:51.078232+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -2.709,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 1.14,
