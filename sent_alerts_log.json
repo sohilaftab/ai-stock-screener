@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp_ist": "2026-11-30 09:32:11 IST",
+    "date": "2026-11-30",
+    "event": "ENTRY",
+    "symbol": "LODHA",
+    "action": "BUY",
+    "price": 1292.41,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-11-30_LODHA_0932"
+  },
+  {
+    "timestamp_ist": "2026-11-30 09:32:11 IST",
+    "date": "2026-11-30",
+    "event": "ENTRY",
+    "symbol": "HAL",
+    "action": "BUY",
+    "price": 5147.6,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-11-30_HAL_0932"
+  }
+]
