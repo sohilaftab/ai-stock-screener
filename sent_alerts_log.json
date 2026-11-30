@@ -138,5 +138,25 @@
     "price": 1626.66,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-11-30_ICICIBANK_0936"
+  },
+  {
+    "timestamp_ist": "2026-11-30 15:16:32 IST",
+    "date": "2026-11-30",
+    "event": "EXIT",
+    "symbol": "LODHA",
+    "action": "BUY",
+    "price": 1301.38,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-11-30_LODHA_0932"
+  },
+  {
+    "timestamp_ist": "2026-11-30 15:16:32 IST",
+    "date": "2026-11-30",
+    "event": "EXIT",
+    "symbol": "HAL",
+    "action": "BUY",
+    "price": 5269.31,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-11-30_HAL_0932"
   }
 ]
