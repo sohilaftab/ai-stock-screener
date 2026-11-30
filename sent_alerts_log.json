@@ -28,5 +28,15 @@
     "price": 1628.84,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-11-30_ICICIBANK_0936"
+  },
+  {
+    "timestamp_ist": "2026-11-30 09:41:50 IST",
+    "date": "2026-11-30",
+    "event": "ENTRY",
+    "symbol": "COFORGE",
+    "action": "SELL (SHORT)",
+    "price": 2008.38,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-11-30_COFORGE_0941"
   }
 ]
