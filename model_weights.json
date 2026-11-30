@@ -16,7 +16,7 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 5.444,
-      "beta": 3.79,
+      "beta": 3.93,
       "trades": 5,
       "wins": 4,
       "net_pnl_inr": 314.19
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 9.15,
-      "weighted_losses": 3.4,
+      "weighted_losses": 3.75,
       "sl_hits": 2,
       "trades": 6,
       "sl_mult_adj": 0.95,
-      "score_adj": 4.6
+      "score_adj": 4.2
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.35,
@@ -69,8 +69,8 @@
       "score_adj": 1.5
     }
   },
-  "shadow_samples_learned": 17,
-  "ml_model_summary": "Collecting samples (26/60)",
+  "shadow_samples_learned": 18,
+  "ml_model_summary": "Collecting samples (27/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 13,
@@ -279,10 +279,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 25846.1,
-    "nifty_chg_pct": 0.93,
-    "vix_ltp": 15.9,
-    "vix_chg_pct": -3.94,
+    "nifty_ltp": 25857.4,
+    "nifty_chg_pct": 0.98,
+    "vix_ltp": 15.89,
+    "vix_chg_pct": -3.97,
     "fii_net_cr": 1634.33,
     "dii_net_cr": -556.42,
     "buy_adj": 6.0,
@@ -291,12 +291,12 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 91.89,
-      "brent_chg_pct": -3.72,
+      "brent_ltp": 91.85,
+      "brent_chg_pct": -3.76,
       "us10y_yield": 4.94,
       "us10y_bps_chg": 8.8,
-      "usdinr_ltp": 92.71,
-      "usdinr_chg_pct": 0.28,
+      "usdinr_ltp": 92.69,
+      "usdinr_chg_pct": 0.26,
       "nasdaq_chg_pct": 2.31,
       "sp500_chg_pct": 1.6,
       "macro_buy_adj": -3.0,
@@ -312,10 +312,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 2.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $91.9 (-3.7%) | US10Y 4.94% (+8.8bps) | USD/INR 92.71 (+0.28%) | Nasdaq +2.31%",
-      "updated_at": "11:16 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $91.8 (-3.8%) | US10Y 4.94% (+8.8bps) | USD/INR 92.69 (+0.26%) | Nasdaq +2.31%",
+      "updated_at": "11:21 AM IST"
     },
-    "updated_at": "11:16 AM IST",
+    "updated_at": "11:21 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -324,8 +324,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 39,
+  "generation": 40,
   "last_evaluated_count": 14,
-  "last_updated": "2026-11-30 11:16 AM IST",
-  "learning_notes": "Gen #39 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 17 shadow): Top Arm=MOMENTUM_BREAKOUT (59%), Min Conv=52.0"
+  "last_updated": "2026-11-30 11:21 AM IST",
+  "learning_notes": "Gen #40 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 18 shadow): Top Arm=MOMENTUM_BREAKOUT (58%), Min Conv=52.0"
 }

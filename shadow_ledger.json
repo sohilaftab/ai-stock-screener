@@ -771,7 +771,8 @@
     "stop_loss": 1126.31,
     "conviction": 47.9,
     "skip_reason": "Conviction 47.9 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.477,
+    "shadow_exit_reason": "NONE"
   }
 ]
