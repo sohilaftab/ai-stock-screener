@@ -279,10 +279,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 25831.15,
-    "nifty_chg_pct": 0.87,
-    "vix_ltp": 15.98,
-    "vix_chg_pct": -3.47,
+    "nifty_ltp": 25835.35,
+    "nifty_chg_pct": 0.89,
+    "vix_ltp": 15.9,
+    "vix_chg_pct": -3.9,
     "fii_net_cr": 1634.33,
     "dii_net_cr": -556.42,
     "buy_adj": 6.0,
@@ -291,8 +291,8 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 91.93,
-      "brent_chg_pct": -3.68,
+      "brent_ltp": 91.92,
+      "brent_chg_pct": -3.69,
       "us10y_yield": 4.94,
       "us10y_bps_chg": 8.8,
       "usdinr_ltp": 92.74,
@@ -313,9 +313,9 @@
         "^CNXMETAL": 2.0
       },
       "summary": "INFLATION_RATE_SHOCK | Brent $91.9 (-3.7%) | US10Y 4.94% (+8.8bps) | USD/INR 92.74 (+0.31%) | Nasdaq +2.31%",
-      "updated_at": "10:56 AM IST"
+      "updated_at": "11:01 AM IST"
     },
-    "updated_at": "10:56 AM IST",
+    "updated_at": "11:01 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -324,8 +324,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 35,
+  "generation": 36,
   "last_evaluated_count": 14,
-  "last_updated": "2026-11-30 10:56 AM IST",
-  "learning_notes": "Gen #35 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 16 shadow): Top Arm=MOMENTUM_BREAKOUT (60%), Min Conv=52.0"
+  "last_updated": "2026-11-30 11:01 AM IST",
+  "learning_notes": "Gen #36 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 16 shadow): Top Arm=MOMENTUM_BREAKOUT (60%), Min Conv=52.0"
 }
