@@ -239,8 +239,9 @@
     "stop_loss": 6223.13,
     "conviction": 62.9,
     "skip_reason": "Bear Critic Veto: Heavy NSE ask wall (OBI -0.74), Fighting falling sector (-1.88%)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.781,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-11-30_ADANIPORTS_2026-11-30T09:12:13.185952+05:30",
