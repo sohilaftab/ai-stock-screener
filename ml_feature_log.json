@@ -295,5 +295,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "MORNING_TREND (09:45-11:30)"
     }
+  },
+  {
+    "setup_id": "SHADOW_2026-11-30_COFORGE_2026-11-30T08:31:51.078166+05:30",
+    "source_type": "SHADOW_TRADE",
+    "logged_iso": "2026-11-30T08:31:51.078232+05:30",
+    "label": null,
+    "sample_weight": 0.35,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": 1.0,
+      "rvol_normalized": 1.14,
+      "vol_accel_5m": 0.64,
+      "vwap_slope_pct": -0.028,
+      "mtf_15m_num": 0.0,
+      "orb_num": 1.0,
+      "clv": 0.324,
+      "rsi": 49.1,
+      "mansfield_rs": 0.46,
+      "sector_chg_pct": -1.88,
+      "sector_alpha": 5.43,
+      "delivery_pct": 44.94,
+      "obi_ratio": 0.0,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 16.55,
+      "fii_net_cr": 1634.33,
+      "brent_chg_pct": -4.55,
+      "us10y_bps_chg": 8.8,
+      "usdinr_chg_pct": 0.57,
+      "nasdaq_chg_pct": 2.31,
+      "is_expiry_num": 0.0,
+      "archetype": "HIGH_VOL_MIDCAP",
+      "entry_session": "OPENING_SURGE (09:15-09:45)"
+    }
   }
 ]

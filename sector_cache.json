@@ -9,5 +9,10 @@
   "TATASTEEL": "Basic Materials",
   "IOC": "Energy",
   "TECHM": "Technology",
-  "CANBK": "Financial Services"
+  "CANBK": "Financial Services",
+  "ADANIPORTS": "Industrials",
+  "LODHA": "Real Estate",
+  "GAIL": "Utilities",
+  "INFY": "Technology",
+  "JIOFIN": "Financial Services"
 }
