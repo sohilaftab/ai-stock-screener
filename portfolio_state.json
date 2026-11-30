@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148793.87,
-  "available_cash": 55159.35,
-  "allocated_capital": 93634.52,
-  "total_realized_pnl": -1206.13,
-  "total_taxes_paid": 173.22,
+  "current_equity": 148698.01,
+  "available_cash": 62286.62,
+  "allocated_capital": 86411.39,
+  "total_realized_pnl": -1301.99,
+  "total_taxes_paid": 180.91,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (MPHASIS SELL (SHORT), \u20b9-96 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [SIDEWAYS_CHOP].",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-51 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-29 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
@@ -34,8 +35,8 @@
     },
     {
       "date": "2026-11-30",
-      "equity": 148793.87,
-      "pnl": -116.41
+      "equity": 148698.01,
+      "pnl": -212.27
     }
   ]
 }
