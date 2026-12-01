@@ -1,9 +1,9 @@
 {
-  "volume_weight": 0.283,
-  "sentiment_weight": 0.282,
-  "premarket_weight": 0.223,
-  "momentum_weight": 0.212,
-  "risk_per_trade_pct": 0.78,
+  "volume_weight": 0.282,
+  "sentiment_weight": 0.284,
+  "premarket_weight": 0.224,
+  "momentum_weight": 0.21,
+  "risk_per_trade_pct": 0.75,
   "min_conviction_threshold": 68.0,
   "atr_sl_multiplier": 0.55,
   "atr_tp_multiplier": 1.4,
@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 7.066,
-      "beta": 4.771,
-      "trades": 7,
+      "beta": 5.171,
+      "trades": 8,
       "wins": 3,
-      "net_pnl_inr": 1319.14
+      "net_pnl_inr": 1230.15
     }
   },
   "archetype_memory": {
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 10.15,
-      "weighted_losses": 8.1,
+      "weighted_losses": 9.1,
       "sl_hits": 2,
-      "trades": 11,
+      "trades": 12,
       "sl_mult_adj": 0.95,
-      "score_adj": 1.1
+      "score_adj": 0.5
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.35,
@@ -70,14 +70,14 @@
     }
   },
   "shadow_samples_learned": 19,
-  "ml_model_summary": "Collecting samples (34/60)",
+  "ml_model_summary": "Collecting samples (35/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 14,
+      "trades": 15,
       "wins": 5,
-      "net_pnl_inr": -1260.64,
-      "score_adj": -3.6,
-      "win_rate": 35.7
+      "net_pnl_inr": -1349.63,
+      "score_adj": -4.2,
+      "win_rate": 33.3
     },
     "OPENING_SURGE (09:15-09:45)": {
       "trades": 6,
@@ -89,10 +89,10 @@
   },
   "ticker_memory": {
     "TMPV": {
-      "trades": 1,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
-      "net_pnl_inr": -637.97,
+      "losses": 2,
+      "net_pnl_inr": -726.96,
       "win_rate": 0.0
     },
     "EICHERMOT": {
@@ -218,6 +218,17 @@
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-01 10:01 AM IST",
+      "symbol": "TMPV",
+      "pnl_inr": -88.99,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "SIDEWAYS_CHOP",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEGATIVE",
+      "lesson": "MISTAKE AUTOPSY (TMPV BUY, \u20b9-89 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ')."
+    },
     {
       "timestamp": "2026-12-01 09:56 AM IST",
       "symbol": "JSWSTEEL",
@@ -387,10 +398,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25990.9,
-    "nifty_chg_pct": 0.07,
-    "vix_ltp": 16.13,
-    "vix_chg_pct": -0.19,
+    "nifty_ltp": 25974.6,
+    "nifty_chg_pct": 0.01,
+    "vix_ltp": 16.14,
+    "vix_chg_pct": -0.11,
     "fii_net_cr": 6305.37,
     "dii_net_cr": -2305.55,
     "buy_adj": 1.0,
@@ -401,9 +412,9 @@
       "macro_regime": "NEUTRAL",
       "brent_ltp": 89.16,
       "brent_chg_pct": -6.58,
-      "us10y_yield": 0.0,
-      "us10y_bps_chg": 0.0,
-      "usdinr_ltp": 91.71,
+      "us10y_yield": 4.92,
+      "us10y_bps_chg": -1.3,
+      "usdinr_ltp": 91.72,
       "usdinr_chg_pct": -1.37,
       "nasdaq_chg_pct": 1.45,
       "sp500_chg_pct": 0.65,
@@ -420,10 +431,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.2 (-6.6%) | US10Y 0.00% (+0.0bps) | USD/INR 91.71 (-1.37%) | Nasdaq +1.45%",
-      "updated_at": "09:56 AM IST"
+      "summary": "NEUTRAL | Brent $89.2 (-6.6%) | US10Y 4.92% (-1.3bps) | USD/INR 91.72 (-1.37%) | Nasdaq +1.45%",
+      "updated_at": "10:01 AM IST"
     },
-    "updated_at": "09:56 AM IST",
+    "updated_at": "10:01 AM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -432,8 +443,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 103,
-  "last_evaluated_count": 20,
-  "last_updated": "2026-12-01 09:56 AM IST",
-  "learning_notes": "Gen #103 [LEARNING] (20 real + 19 shadow): Top Arm=RELATIVE_STRENGTH_LEADER (60%), Min Conv=68.0"
+  "generation": 104,
+  "last_evaluated_count": 21,
+  "last_updated": "2026-12-01 10:01 AM IST",
+  "learning_notes": "Gen #104 [LEARNING] (21 real + 19 shadow): Top Arm=RELATIVE_STRENGTH_LEADER (58%), Min Conv=68.0"
 }

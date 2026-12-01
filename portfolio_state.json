@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149083.96,
-  "available_cash": 15318.31,
-  "allocated_capital": 133765.65,
-  "total_realized_pnl": -916.04,
-  "total_taxes_paid": 314.22,
+  "current_equity": 148994.97,
+  "available_cash": 44925.28,
+  "allocated_capital": 104069.69,
+  "total_realized_pnl": -1005.03,
+  "total_taxes_paid": 345.44,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (TMPV BUY, \u20b9-89 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ').",
     "MISTAKE AUTOPSY (JSWSTEEL BUY, \u20b9-269 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in OPENING_SURGE (09:15-09:45) [SIDEWAYS_CHOP].",
     "MISTAKE AUTOPSY (VBL SELL (SHORT), \u20b9-26 net): Failed due to sudden POSITIVE news ('Why is VBL down 5% despite Q3 PAT jumps 14% on double-digit volum').",
     "MISTAKE AUTOPSY (ICICIBANK BUY, \u20b9-75 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in OPENING_SURGE (09:15-09:45) [BULL_TREND].",
@@ -43,8 +44,8 @@
     },
     {
       "date": "2026-12-01",
-      "equity": 149083.96,
-      "pnl": -294.54
+      "equity": 148994.97,
+      "pnl": -383.53
     }
   ]
 }
