@@ -328,5 +328,15 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-01"
+  },
+  {
+    "timestamp_ist": "2026-12-01 15:41:43 IST",
+    "date": "2026-12-01",
+    "event": "EOD",
+    "symbol": "PORTFOLIO",
+    "action": "EOD_SUMMARY",
+    "price": 0.0,
+    "status": "EOD",
+    "dedupe_key": "EOD::2026-12-01"
   }
 ]
