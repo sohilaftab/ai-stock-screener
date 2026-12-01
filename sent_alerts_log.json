@@ -198,5 +198,25 @@
     "price": 1401.32,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-01_DRREDDY_0932"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:36:49 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "INDHOTEL",
+    "action": "BUY",
+    "price": 913.39,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_INDHOTEL_0936"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:36:49 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "VBL",
+    "action": "SELL (SHORT)",
+    "price": 431.75,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_VBL_0936"
   }
 ]
