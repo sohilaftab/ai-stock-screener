@@ -178,5 +178,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-11-30"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:32:10 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "JSWSTEEL",
+    "action": "BUY",
+    "price": 1355.75,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_JSWSTEEL_0932"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:32:10 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "DRREDDY",
+    "action": "BUY",
+    "price": 1401.32,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_DRREDDY_0932"
   }
 ]
