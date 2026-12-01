@@ -218,5 +218,25 @@
     "price": 431.75,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-01_VBL_0936"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:42:02 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "VBL",
+    "action": "SELL (SHORT)",
+    "price": 432.55,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-01_VBL_0936"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:42:03 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "NTPC",
+    "action": "SELL (SHORT)",
+    "price": 326.72,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_NTPC_0941"
   }
 ]
