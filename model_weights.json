@@ -15,8 +15,8 @@
   "learned_max_hold_mins": 240.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 5.668,
-      "beta": 7.004,
+      "alpha": 6.468,
+      "beta": 8.265,
       "trades": 10,
       "wins": 4,
       "net_pnl_inr": -362.92
@@ -36,8 +36,8 @@
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
-      "alpha": 7.066,
-      "beta": 5.571,
+      "alpha": 7.615,
+      "beta": 6.239,
       "trades": 9,
       "wins": 3,
       "net_pnl_inr": 1153.07
@@ -46,31 +46,31 @@
   "archetype_memory": {
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 2.7,
-      "weighted_losses": 4.35,
-      "sl_hits": 1,
+      "weighted_losses": 4.7,
+      "sl_hits": 2,
       "trades": 4,
-      "sl_mult_adj": 1.0,
-      "score_adj": -2.3
+      "sl_mult_adj": 1.2,
+      "score_adj": -2.7
     },
     "MOMENTUM_MOVER": {
-      "weighted_wins": 10.5,
-      "weighted_losses": 11.1,
-      "sl_hits": 2,
+      "weighted_wins": 11.9,
+      "weighted_losses": 12.5,
+      "sl_hits": 5,
       "trades": 14,
       "sl_mult_adj": 0.95,
-      "score_adj": -0.3
+      "score_adj": -0.2
     },
     "LARGE_CAP_STEADY": {
-      "weighted_wins": 1.35,
+      "weighted_wins": 1.7,
       "weighted_losses": 2.0,
       "sl_hits": 0,
       "trades": 1,
       "sl_mult_adj": 1.0,
-      "score_adj": -1.9
+      "score_adj": -0.8
     }
   },
-  "shadow_samples_learned": 20,
-  "ml_model_summary": "Collecting samples (39/60)",
+  "shadow_samples_learned": 30,
+  "ml_model_summary": "Collecting samples (49/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 16,
@@ -452,10 +452,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25937.75,
-    "nifty_chg_pct": -0.13,
-    "vix_ltp": 16.08,
-    "vix_chg_pct": -0.5,
+    "nifty_ltp": 25912.35,
+    "nifty_chg_pct": -0.23,
+    "vix_ltp": 16.14,
+    "vix_chg_pct": -0.11,
     "fii_net_cr": 6305.37,
     "dii_net_cr": -2305.55,
     "buy_adj": 1.0,
@@ -464,12 +464,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.23,
-      "brent_chg_pct": -6.51,
+      "brent_ltp": 95.66,
+      "brent_chg_pct": 0.23,
       "us10y_yield": 4.92,
       "us10y_bps_chg": -1.3,
-      "usdinr_ltp": 91.72,
-      "usdinr_chg_pct": -1.37,
+      "usdinr_ltp": 91.76,
+      "usdinr_chg_pct": -1.32,
       "nasdaq_chg_pct": 1.45,
       "sp500_chg_pct": 0.65,
       "macro_buy_adj": 0.0,
@@ -477,18 +477,18 @@
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
         "^CNXIT": 1.5,
-        "^NSEBANK": 1.5,
-        "^CNXPSUBANK": 1.5,
-        "^CNXREALTY": 1.7,
-        "^CNXAUTO": 3.0,
-        "^CNXENERGY": 1.8,
+        "^NSEBANK": 0.0,
+        "^CNXPSUBANK": 0.0,
+        "^CNXREALTY": 0.0,
+        "^CNXAUTO": 0.0,
+        "^CNXENERGY": 0.0,
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.2 (-6.5%) | US10Y 4.92% (-1.3bps) | USD/INR 91.72 (-1.37%) | Nasdaq +1.45%",
-      "updated_at": "10:26 AM IST"
+      "summary": "NEUTRAL | Brent $95.7 (+0.2%) | US10Y 4.92% (-1.3bps) | USD/INR 91.76 (-1.32%) | Nasdaq +1.45%",
+      "updated_at": "10:31 AM IST"
     },
-    "updated_at": "10:26 AM IST",
+    "updated_at": "10:31 AM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -497,8 +497,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 109,
+  "generation": 110,
   "last_evaluated_count": 24,
-  "last_updated": "2026-12-01 10:26 AM IST",
-  "learning_notes": "Gen #109 [LEARNING] (24 real + 20 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "last_updated": "2026-12-01 10:31 AM IST",
+  "learning_notes": "Gen #110 [LEARNING] (24 real + 30 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }

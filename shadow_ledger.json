@@ -854,8 +854,9 @@
     "stop_loss": 2053.54,
     "conviction": 50.6,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.66)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -3.204,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_JSWSTEEL_2026-12-01T09:12:01.503743+05:30",
@@ -894,8 +895,9 @@
     "stop_loss": 1319.02,
     "conviction": 66.1,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.76)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.644,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_HAL_2026-12-01T09:12:01.503743+05:30",
@@ -934,8 +936,9 @@
     "stop_loss": 5208.51,
     "conviction": 84.2,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.57)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 2.215,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_GAIL_2026-12-01T09:12:01.503743+05:30",
@@ -974,8 +977,9 @@
     "stop_loss": 188.75,
     "conviction": 67.3,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.78)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.312,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_ADANIENT_2026-12-01T09:12:01.503743+05:30",
@@ -1014,8 +1018,9 @@
     "stop_loss": 2602.68,
     "conviction": 55.5,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -1.00), Lagging Nifty 50 (-1.42% alpha)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.193,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_PIDILITIND_2026-12-01T09:12:01.503743+05:30",
@@ -1054,8 +1059,9 @@
     "stop_loss": 1553.87,
     "conviction": 48.6,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -1.00), Lagging Nifty 50 (-1.42% alpha), 15m MTF Bearish & falling VWAP (-1.33%)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.541,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_POWERGRID_2026-12-01T09:12:01.503743+05:30",
@@ -1094,8 +1100,9 @@
     "stop_loss": 276.26,
     "conviction": 74.1,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.54)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.495,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_SUNPHARMA_2026-12-01T09:12:01.503743+05:30",
@@ -1134,8 +1141,9 @@
     "stop_loss": 1949.3,
     "conviction": 63.2,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.81)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.4,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_DRREDDY_2026-12-01T09:12:01.503743+05:30",
@@ -1174,8 +1182,9 @@
     "stop_loss": 1354.16,
     "conviction": 44.0,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -1.00), Lagging Nifty 50 (-1.42% alpha), 15m MTF Bearish & falling VWAP (-0.54%)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.395,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_LODHA_2026-12-01T09:12:01.503743+05:30",
@@ -1214,8 +1223,9 @@
     "stop_loss": 1269.01,
     "conviction": 72.3,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-1.42% alpha), Heavy NSE ask wall (OBI -0.66)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.501,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_TMPV_2026-12-01T09:36:43.135320+05:30",
