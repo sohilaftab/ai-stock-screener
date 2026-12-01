@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148858.04,
-  "available_cash": 94768.79,
-  "allocated_capital": 54089.25,
-  "total_realized_pnl": -1141.96,
-  "total_taxes_paid": 399.6,
+  "current_equity": 148609.95,
+  "available_cash": 123948.42,
+  "allocated_capital": 24661.53,
+  "total_realized_pnl": -1390.05,
+  "total_taxes_paid": 430.55,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (DRREDDY BUY, \u20b9-248 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in OPENING_SURGE (09:15-09:45) [SIDEWAYS_CHOP].",
     "MISTAKE AUTOPSY (BHARTIARTL SELL (SHORT), \u20b9-77 net): Failed due to sudden POSITIVE news ('Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Ch').",
     "MISTAKE AUTOPSY (NTPC SELL (SHORT), \u20b9-60 net): Failed due to sudden POSITIVE news ('NTPC Share Price Today, NTPC Stock Price Live NSE/BSE Updates - T').",
     "MISTAKE AUTOPSY (TMPV BUY, \u20b9-89 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ').",
@@ -46,8 +47,8 @@
     },
     {
       "date": "2026-12-01",
-      "equity": 148858.04,
-      "pnl": -520.46
+      "equity": 148609.95,
+      "pnl": -768.55
     }
   ]
 }
