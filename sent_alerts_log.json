@@ -308,5 +308,15 @@
     "price": 1390.98,
     "status": "EARLY CUT (LOSS MINIMIZED)",
     "dedupe_key": "EXIT::2026-12-01_DRREDDY_0932"
+  },
+  {
+    "timestamp_ist": "2026-12-01 15:16:48 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "INDHOTEL",
+    "action": "BUY",
+    "price": 916.86,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-01_INDHOTEL_0936"
   }
 ]
