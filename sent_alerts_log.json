@@ -288,5 +288,15 @@
     "price": 327.23,
     "status": "EMOTION SHIFT EXIT",
     "dedupe_key": "EXIT::2026-12-01_NTPC_0941"
+  },
+  {
+    "timestamp_ist": "2026-12-01 10:11:43 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "BHARTIARTL",
+    "action": "SELL (SHORT)",
+    "price": 2114.18,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-01_BHARTIARTL_0951"
   }
 ]
