@@ -3,11 +3,11 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148609.95,
-  "available_cash": 123948.42,
-  "allocated_capital": 24661.53,
-  "total_realized_pnl": -1390.05,
-  "total_taxes_paid": 430.55,
+  "current_equity": 148677.3,
+  "available_cash": 148677.3,
+  "allocated_capital": 0,
+  "total_realized_pnl": -1322.7,
+  "total_taxes_paid": 456.89,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
@@ -47,8 +47,8 @@
     },
     {
       "date": "2026-12-01",
-      "equity": 148609.95,
-      "pnl": -768.55
+      "equity": 148677.3,
+      "pnl": -701.2
     }
   ]
 }

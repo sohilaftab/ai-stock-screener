@@ -1,9 +1,9 @@
 {
   "volume_weight": 0.278,
-  "sentiment_weight": 0.289,
-  "premarket_weight": 0.228,
-  "momentum_weight": 0.205,
-  "risk_per_trade_pct": 0.69,
+  "sentiment_weight": 0.288,
+  "premarket_weight": 0.227,
+  "momentum_weight": 0.207,
+  "risk_per_trade_pct": 0.73,
   "min_conviction_threshold": 68.0,
   "atr_sl_multiplier": 0.55,
   "atr_tp_multiplier": 1.4,
@@ -15,11 +15,11 @@
   "learned_max_hold_mins": 240.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 6.748,
+      "alpha": 7.148,
       "beta": 8.405,
-      "trades": 10,
-      "wins": 4,
-      "net_pnl_inr": -362.92
+      "trades": 11,
+      "wins": 5,
+      "net_pnl_inr": -295.57
     },
     "NEWS_CATALYST": {
       "alpha": 2.0,
@@ -53,12 +53,12 @@
       "score_adj": -2.7
     },
     "MOMENTUM_MOVER": {
-      "weighted_wins": 12.95,
+      "weighted_wins": 13.95,
       "weighted_losses": 12.85,
       "sl_hits": 5,
-      "trades": 14,
+      "trades": 15,
       "sl_mult_adj": 0.95,
-      "score_adj": 0.0
+      "score_adj": 0.4
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.7,
@@ -70,7 +70,7 @@
     }
   },
   "shadow_samples_learned": 34,
-  "ml_model_summary": "Collecting samples (53/60)",
+  "ml_model_summary": "Collecting samples (54/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 16,
@@ -80,11 +80,11 @@
       "win_rate": 31.2
     },
     "OPENING_SURGE (09:15-09:45)": {
-      "trades": 8,
-      "wins": 2,
-      "net_pnl_inr": 36.66,
-      "score_adj": -6.2,
-      "win_rate": 25.0
+      "trades": 9,
+      "wins": 3,
+      "net_pnl_inr": 104.01,
+      "score_adj": -4.2,
+      "win_rate": 33.3
     }
   },
   "ticker_memory": {
@@ -214,6 +214,13 @@
       "net_pnl_inr": -248.09,
       "win_rate": 0.0
     },
+    "INDHOTEL": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 67.35,
+      "win_rate": 100.0
+    },
     "VBL": {
       "trades": 1,
       "wins": 0,
@@ -239,6 +246,17 @@
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-01 03:16 PM IST",
+      "symbol": "INDHOTEL",
+      "pnl_inr": 67.35,
+      "session": "OPENING_SURGE (09:15-09:45)",
+      "regime": "SIDEWAYS_CHOP",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "WINNING EDGE (INDHOTEL BUY, +\u20b967 net in 340m): Reinforced MOMENTUM_BREAKOUT on MOMENTUM_MOVER [SIDEWAYS_CHOP]."
+    },
     {
       "timestamp": "2026-12-01 10:16 AM IST",
       "symbol": "DRREDDY",
@@ -452,8 +470,8 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25975.95,
-    "nifty_chg_pct": 0.02,
+    "nifty_ltp": 25989.7,
+    "nifty_chg_pct": 0.07,
     "vix_ltp": 15.78,
     "vix_chg_pct": -2.32,
     "fii_net_cr": 6305.37,
@@ -464,12 +482,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 88.9,
-      "brent_chg_pct": -7.07,
+      "brent_ltp": 89.05,
+      "brent_chg_pct": -6.91,
       "us10y_yield": 4.92,
       "us10y_bps_chg": -1.3,
-      "usdinr_ltp": 92.43,
-      "usdinr_chg_pct": -0.6,
+      "usdinr_ltp": 92.45,
+      "usdinr_chg_pct": -0.58,
       "nasdaq_chg_pct": 1.45,
       "sp500_chg_pct": 0.65,
       "macro_buy_adj": 0.0,
@@ -485,10 +503,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $88.9 (-7.1%) | US10Y 4.92% (-1.3bps) | USD/INR 92.43 (-0.60%) | Nasdaq +1.45%",
-      "updated_at": "03:11 PM IST"
+      "summary": "NEUTRAL | Brent $89.1 (-6.9%) | US10Y 4.92% (-1.3bps) | USD/INR 92.45 (-0.58%) | Nasdaq +1.45%",
+      "updated_at": "03:16 PM IST"
     },
-    "updated_at": "03:11 PM IST",
+    "updated_at": "03:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -497,8 +515,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 166,
-  "last_evaluated_count": 24,
-  "last_updated": "2026-12-01 03:11 PM IST",
-  "learning_notes": "Gen #166 [LEARNING] (24 real + 34 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "generation": 167,
+  "last_evaluated_count": 25,
+  "last_updated": "2026-12-01 03:16 PM IST",
+  "learning_notes": "Gen #167 [LEARNING] (25 real + 34 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }
