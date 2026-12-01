@@ -238,5 +238,15 @@
     "price": 326.72,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-01_NTPC_0941"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:51:55 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "BHARTIARTL",
+    "action": "SELL (SHORT)",
+    "price": 2110.52,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_BHARTIARTL_0951"
   }
 ]
