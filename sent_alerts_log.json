@@ -298,5 +298,15 @@
     "price": 2114.18,
     "status": "EMOTION SHIFT EXIT",
     "dedupe_key": "EXIT::2026-12-01_BHARTIARTL_0951"
+  },
+  {
+    "timestamp_ist": "2026-12-01 10:16:41 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "DRREDDY",
+    "action": "BUY",
+    "price": 1390.98,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-01_DRREDDY_0932"
   }
 ]
