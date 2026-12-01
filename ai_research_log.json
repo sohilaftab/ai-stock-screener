@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-11-30 09:12:14 IST",
-    "date": "2026-11-30",
-    "mode": "premarket_research",
-    "symbol": "HDFCBANK",
-    "signal": "WATCH",
-    "ltp": 857.25,
-    "conviction": 10.0,
-    "sentiment": "NEUTRAL",
-    "headline": "News feed unavailable.",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.79), Heavy NSE ask wall (OBI -0.61)"
-  },
-  {
     "timestamp_ist": "2026-11-30 09:16:44 IST",
     "date": "2026-11-30",
     "mode": "manage_only",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-01 14:41:45 IST",
+    "date": "2026-12-01",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-01 14:46:32 IST",
     "date": "2026-12-01",
     "mode": "manage_only",
     "symbol": "HEARTBEAT",
