@@ -350,25 +350,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "BULL_TREND",
-    "nifty_ltp": 25971.55,
-    "nifty_chg_pct": 1.42,
-    "vix_ltp": 16.16,
-    "vix_chg_pct": -2.36,
+    "regime": "SIDEWAYS_CHOP",
+    "nifty_ltp": 26063.2,
+    "nifty_chg_pct": 0.35,
+    "vix_ltp": 16.03,
+    "vix_chg_pct": -0.79,
     "fii_net_cr": 6305.37,
     "dii_net_cr": -2305.55,
-    "buy_adj": 9.0,
-    "short_adj": -9.0,
-    "size_multiplier": 1.0,
-    "sl_multiplier_adj": 1.0,
+    "buy_adj": 1.0,
+    "short_adj": -5.0,
+    "size_multiplier": 0.8,
+    "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 88.99,
-      "brent_chg_pct": -6.76,
+      "brent_ltp": 89.33,
+      "brent_chg_pct": -6.4,
       "us10y_yield": 4.92,
       "us10y_bps_chg": -1.3,
-      "usdinr_ltp": 91.86,
-      "usdinr_chg_pct": -1.21,
+      "usdinr_ltp": 91.57,
+      "usdinr_chg_pct": -1.52,
       "nasdaq_chg_pct": 1.45,
       "sp500_chg_pct": 0.65,
       "macro_buy_adj": 0.0,
@@ -384,10 +384,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.0 (-6.8%) | US10Y 4.92% (-1.3bps) | USD/INR 91.86 (-1.21%) | Nasdaq +1.45%",
-      "updated_at": "09:11 AM IST"
+      "summary": "NEUTRAL | Brent $89.3 (-6.4%) | US10Y 4.92% (-1.3bps) | USD/INR 91.57 (-1.52%) | Nasdaq +1.45%",
+      "updated_at": "09:31 AM IST"
     },
-    "updated_at": "09:12 AM IST",
+    "updated_at": "09:31 AM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -396,8 +396,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 97,
+  "generation": 98,
   "last_evaluated_count": 18,
-  "last_updated": "2026-12-01 09:26 AM IST",
-  "learning_notes": "Gen #97 [WARM-UP 18/20 (parameters frozen at priors)] (18 real + 19 shadow): Top Arm=RELATIVE_STRENGTH_LEADER (60%), Min Conv=52.0"
+  "last_updated": "2026-12-01 09:31 AM IST",
+  "learning_notes": "Gen #98 [WARM-UP 18/20 (parameters frozen at priors)] (18 real + 19 shadow): Top Arm=RELATIVE_STRENGTH_LEADER (60%), Min Conv=52.0"
 }
