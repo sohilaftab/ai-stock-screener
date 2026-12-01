@@ -1653,9 +1653,9 @@
     "setup_id": "2026-12-01_NTPC_0941",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-01T09:41:59.334535+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.27,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 3.64,
