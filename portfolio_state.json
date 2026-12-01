@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149352.6,
-  "available_cash": 15456.41,
-  "allocated_capital": 133896.19,
-  "total_realized_pnl": -647.4,
-  "total_taxes_paid": 282.96,
+  "current_equity": 149083.96,
+  "available_cash": 15318.31,
+  "allocated_capital": 133765.65,
+  "total_realized_pnl": -916.04,
+  "total_taxes_paid": 314.22,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (JSWSTEEL BUY, \u20b9-269 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in OPENING_SURGE (09:15-09:45) [SIDEWAYS_CHOP].",
     "MISTAKE AUTOPSY (VBL SELL (SHORT), \u20b9-26 net): Failed due to sudden POSITIVE news ('Why is VBL down 5% despite Q3 PAT jumps 14% on double-digit volum').",
     "MISTAKE AUTOPSY (ICICIBANK BUY, \u20b9-75 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in OPENING_SURGE (09:15-09:45) [BULL_TREND].",
     "MISTAKE AUTOPSY (MPHASIS SELL (SHORT), \u20b9-96 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [SIDEWAYS_CHOP].",
@@ -42,8 +43,8 @@
     },
     {
       "date": "2026-12-01",
-      "equity": 149352.6,
-      "pnl": -25.9
+      "equity": 149083.96,
+      "pnl": -294.54
     }
   ]
 }
