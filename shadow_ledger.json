@@ -1264,8 +1264,9 @@
     "stop_loss": 264.94,
     "conviction": 85.7,
     "skip_reason": "Gemini Bear Debate Veto: Negative news on quarterly loss and cash deficit coupled with negative OBI (-0.28) and declining VWAP slope outweighs th",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.864,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-01_HEROMOTOCO_2026-12-01T09:41:56.264923+05:30",
