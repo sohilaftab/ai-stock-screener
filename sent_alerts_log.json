@@ -248,5 +248,25 @@
     "price": 2110.52,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-01_BHARTIARTL_0951"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:57:15 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "JSWSTEEL",
+    "action": "BUY",
+    "price": 1344.96,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-01_JSWSTEEL_0932"
+  },
+  {
+    "timestamp_ist": "2026-12-01 09:57:16 IST",
+    "date": "2026-12-01",
+    "event": "ENTRY",
+    "symbol": "TMPV",
+    "action": "BUY",
+    "price": 272.44,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-01_TMPV_0957"
   }
 ]
