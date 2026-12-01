@@ -268,5 +268,15 @@
     "price": 272.44,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-01_TMPV_0957"
+  },
+  {
+    "timestamp_ist": "2026-12-01 10:01:45 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "TMPV",
+    "action": "BUY",
+    "price": 271.91,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-01_TMPV_0957"
   }
 ]
