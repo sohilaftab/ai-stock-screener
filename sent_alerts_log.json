@@ -278,5 +278,15 @@
     "price": 271.91,
     "status": "EMOTION SHIFT EXIT",
     "dedupe_key": "EXIT::2026-12-01_TMPV_0957"
+  },
+  {
+    "timestamp_ist": "2026-12-01 10:06:58 IST",
+    "date": "2026-12-01",
+    "event": "EXIT",
+    "symbol": "NTPC",
+    "action": "SELL (SHORT)",
+    "price": 327.23,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-01_NTPC_0941"
   }
 ]
