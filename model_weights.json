@@ -1,9 +1,9 @@
 {
-  "volume_weight": 0.277,
-  "sentiment_weight": 0.29,
-  "premarket_weight": 0.228,
-  "momentum_weight": 0.205,
-  "risk_per_trade_pct": 0.71,
+  "volume_weight": 0.276,
+  "sentiment_weight": 0.292,
+  "premarket_weight": 0.23,
+  "momentum_weight": 0.202,
+  "risk_per_trade_pct": 0.69,
   "min_conviction_threshold": 68.0,
   "atr_sl_multiplier": 0.52,
   "atr_tp_multiplier": 1.4,
@@ -15,8 +15,8 @@
   "learned_max_hold_mins": 240.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 7.148,
-      "beta": 8.405,
+      "alpha": 7.706,
+      "beta": 9.168,
       "trades": 11,
       "wins": 5,
       "net_pnl_inr": -295.57
@@ -36,11 +36,11 @@
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
-      "alpha": 7.816,
-      "beta": 6.639,
-      "trades": 10,
+      "alpha": 8.188,
+      "beta": 7.32,
+      "trades": 11,
       "wins": 3,
-      "net_pnl_inr": 1065.21
+      "net_pnl_inr": 1049.61
     }
   },
   "archetype_memory": {
@@ -53,24 +53,24 @@
       "score_adj": -2.7
     },
     "MOMENTUM_MOVER": {
-      "weighted_wins": 13.95,
-      "weighted_losses": 13.85,
-      "sl_hits": 5,
-      "trades": 16,
+      "weighted_wins": 15.35,
+      "weighted_losses": 16.25,
+      "sl_hits": 6,
+      "trades": 17,
       "sl_mult_adj": 0.95,
-      "score_adj": 0.0
+      "score_adj": -0.3
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.7,
-      "weighted_losses": 2.0,
+      "weighted_losses": 2.35,
       "sl_hits": 0,
       "trades": 1,
       "sl_mult_adj": 1.0,
-      "score_adj": -0.8
+      "score_adj": -1.6
     }
   },
-  "shadow_samples_learned": 34,
-  "ml_model_summary": "Collecting samples (55/60)",
+  "shadow_samples_learned": 43,
+  "ml_model_summary": "LightGBM | n=65 | WF AUC=0.52 | WF WR=37.5%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 16,
@@ -80,11 +80,11 @@
       "win_rate": 31.2
     },
     "OPENING_SURGE (09:15-09:45)": {
-      "trades": 10,
+      "trades": 11,
       "wins": 3,
-      "net_pnl_inr": 16.15,
-      "score_adj": -5.0,
-      "win_rate": 30.0
+      "net_pnl_inr": 0.55,
+      "score_adj": -5.7,
+      "win_rate": 27.3
     }
   },
   "ticker_memory": {
@@ -243,16 +243,27 @@
       "win_rate": 0.0
     },
     "BPCL": {
-      "trades": 1,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
-      "net_pnl_inr": -87.86,
+      "losses": 2,
+      "net_pnl_inr": -103.46,
       "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-02 09:51 AM IST",
+      "symbol": "BPCL",
+      "pnl_inr": -15.6,
+      "session": "OPENING_SURGE (09:15-09:45)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (BPCL SELL (SHORT), \u20b9-16 net): Failed due to sudden POSITIVE news ('BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for')."
+    },
     {
       "timestamp": "2026-12-02 09:36 AM IST",
       "symbol": "BPCL",
@@ -488,10 +499,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25653.9,
-    "nifty_chg_pct": -0.92,
-    "vix_ltp": 15.99,
-    "vix_chg_pct": 1.38,
+    "nifty_ltp": 25657.6,
+    "nifty_chg_pct": -0.91,
+    "vix_ltp": 15.97,
+    "vix_chg_pct": 1.25,
     "fii_net_cr": 604.06,
     "dii_net_cr": -119.36,
     "buy_adj": -13.0,
@@ -504,8 +515,8 @@
       "brent_chg_pct": -3.36,
       "us10y_yield": 5.05,
       "us10y_bps_chg": 13.1,
-      "usdinr_ltp": 92.79,
-      "usdinr_chg_pct": 0.56,
+      "usdinr_ltp": 92.81,
+      "usdinr_chg_pct": 0.58,
       "nasdaq_chg_pct": 1.31,
       "sp500_chg_pct": 0.81,
       "macro_buy_adj": -5.0,
@@ -521,10 +532,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $92.4 (-3.4%) | US10Y 5.05% (+13.1bps) | USD/INR 92.79 (+0.56%) | Nasdaq +1.31%",
-      "updated_at": "09:46 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $92.4 (-3.4%) | US10Y 5.05% (+13.1bps) | USD/INR 92.81 (+0.58%) | Nasdaq +1.31%",
+      "updated_at": "09:51 AM IST"
     },
-    "updated_at": "09:46 AM IST",
+    "updated_at": "09:51 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -533,8 +544,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 181,
-  "last_evaluated_count": 26,
-  "last_updated": "2026-12-02 09:46 AM IST",
-  "learning_notes": "Gen #181 [LEARNING] (26 real + 34 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "generation": 182,
+  "last_evaluated_count": 27,
+  "last_updated": "2026-12-02 09:51 AM IST",
+  "learning_notes": "Gen #182 [LEARNING] (27 real + 43 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }

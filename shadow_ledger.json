@@ -1428,8 +1428,9 @@
     "stop_loss": 937.35,
     "conviction": 52.4,
     "skip_reason": "Conviction 52.4 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.846,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_DRREDDY_2026-12-02T08:32:02.826687+05:30",
@@ -1468,8 +1469,9 @@
     "stop_loss": 1365.42,
     "conviction": 47.2,
     "skip_reason": "Conviction 47.2 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.786,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_HEROMOTOCO_2026-12-02T08:32:02.826687+05:30",
@@ -1508,8 +1510,9 @@
     "stop_loss": 5528.41,
     "conviction": 65.1,
     "skip_reason": "Conviction 65.1 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.143,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_ICICIBANK_2026-12-02T08:32:02.826687+05:30",
@@ -1548,8 +1551,9 @@
     "stop_loss": 1666.51,
     "conviction": 50.0,
     "skip_reason": "Conviction 50.0 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.005,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_NTPC_2026-12-02T08:32:02.826687+05:30",
@@ -1588,8 +1592,9 @@
     "stop_loss": 331.04,
     "conviction": 62.6,
     "skip_reason": "Conviction 62.6 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.088,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_INDHOTEL_2026-12-02T08:32:02.826687+05:30",
@@ -1628,8 +1633,9 @@
     "stop_loss": 906.58,
     "conviction": 62.6,
     "skip_reason": "Conviction 62.6 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.359,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_BEL_2026-12-02T08:32:02.826687+05:30",
@@ -1668,8 +1674,9 @@
     "stop_loss": 415.47,
     "conviction": 56.9,
     "skip_reason": "Conviction 56.9 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.22,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_SUNPHARMA_2026-12-02T08:32:02.826687+05:30",
@@ -1708,8 +1715,9 @@
     "stop_loss": 1934.59,
     "conviction": 53.1,
     "skip_reason": "Conviction 53.1 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.04,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_BHARTIARTL_2026-12-02T08:32:02.826687+05:30",
@@ -1748,8 +1756,9 @@
     "stop_loss": 2120.18,
     "conviction": 64.0,
     "skip_reason": "Conviction 64.0 < 68.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.053,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-02_M&M_2026-12-02T09:02:04.153203+05:30",
