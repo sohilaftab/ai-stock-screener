@@ -1,9 +1,9 @@
 {
-  "volume_weight": 0.275,
-  "sentiment_weight": 0.294,
-  "premarket_weight": 0.232,
-  "momentum_weight": 0.199,
-  "risk_per_trade_pct": 0.66,
+  "volume_weight": 0.273,
+  "sentiment_weight": 0.296,
+  "premarket_weight": 0.234,
+  "momentum_weight": 0.197,
+  "risk_per_trade_pct": 0.65,
   "min_conviction_threshold": 68.0,
   "atr_sl_multiplier": 0.52,
   "atr_tp_multiplier": 1.4,
@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 8.328,
-      "beta": 9.222,
-      "trades": 13,
+      "beta": 9.622,
+      "trades": 14,
       "wins": 3,
-      "net_pnl_inr": 947.17
+      "net_pnl_inr": 883.27
     }
   },
   "archetype_memory": {
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 16.05,
-      "weighted_losses": 19.65,
+      "weighted_losses": 20.65,
       "sl_hits": 8,
-      "trades": 19,
+      "trades": 20,
       "sl_mult_adj": 0.95,
-      "score_adj": -1.0
+      "score_adj": -1.3
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.7,
@@ -70,14 +70,14 @@
     }
   },
   "shadow_samples_learned": 49,
-  "ml_model_summary": "LightGBM | n=73 | WF AUC=0.57 | WF WR=35.4%",
+  "ml_model_summary": "LightGBM | n=74 | WF AUC=0.50 | WF WR=35.4%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 16,
+      "trades": 17,
       "wins": 5,
-      "net_pnl_inr": -1426.71,
-      "score_adj": -4.7,
-      "win_rate": 31.2
+      "net_pnl_inr": -1490.61,
+      "score_adj": -5.1,
+      "win_rate": 29.4
     },
     "OPENING_SURGE (09:15-09:45)": {
       "trades": 13,
@@ -248,11 +248,29 @@
       "losses": 2,
       "net_pnl_inr": -103.46,
       "win_rate": 0.0
+    },
+    "CHOLAFIN": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -63.9,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-02 01:56 PM IST",
+      "symbol": "CHOLAFIN",
+      "pnl_inr": -63.9,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (CHOLAFIN SELL (SHORT), \u20b9-64 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
+    },
     {
       "timestamp": "2026-12-02 01:36 PM IST",
       "symbol": "TATASTEEL",
@@ -521,10 +539,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25616.75,
-    "nifty_chg_pct": -1.07,
-    "vix_ltp": 16.15,
-    "vix_chg_pct": 2.41,
+    "nifty_ltp": 25612.35,
+    "nifty_chg_pct": -1.08,
+    "vix_ltp": 16.17,
+    "vix_chg_pct": 2.54,
     "fii_net_cr": 604.06,
     "dii_net_cr": -119.36,
     "buy_adj": -7.0,
@@ -533,12 +551,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 93.41,
-      "brent_chg_pct": -1.46,
+      "brent_ltp": 93.32,
+      "brent_chg_pct": -1.55,
       "us10y_yield": 5.05,
       "us10y_bps_chg": 13.1,
-      "usdinr_ltp": 93.18,
-      "usdinr_chg_pct": 0.99,
+      "usdinr_ltp": 93.16,
+      "usdinr_chg_pct": 0.96,
       "nasdaq_chg_pct": 1.31,
       "sp500_chg_pct": 0.81,
       "macro_buy_adj": -5.0,
@@ -554,10 +572,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $93.4 (-1.5%) | US10Y 5.05% (+13.1bps) | USD/INR 93.18 (+0.99%) | Nasdaq +1.31%",
-      "updated_at": "01:51 PM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $93.3 (-1.6%) | US10Y 5.05% (+13.1bps) | USD/INR 93.16 (+0.96%) | Nasdaq +1.31%",
+      "updated_at": "01:56 PM IST"
     },
-    "updated_at": "01:51 PM IST",
+    "updated_at": "01:56 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -566,8 +584,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 231,
-  "last_evaluated_count": 29,
-  "last_updated": "2026-12-02 01:51 PM IST",
-  "learning_notes": "Gen #231 [LEARNING] (29 real + 49 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "generation": 232,
+  "last_evaluated_count": 30,
+  "last_updated": "2026-12-02 01:56 PM IST",
+  "learning_notes": "Gen #232 [LEARNING] (30 real + 49 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }

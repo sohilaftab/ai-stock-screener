@@ -2412,9 +2412,9 @@
     "setup_id": "2026-12-02_CHOLAFIN_0951",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-02T09:51:49.950992+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.33,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.99,
