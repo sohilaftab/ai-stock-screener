@@ -388,5 +388,25 @@
     "price": 141.44,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-02_IOC_0936"
+  },
+  {
+    "timestamp_ist": "2026-12-02 09:51:53 IST",
+    "date": "2026-12-02",
+    "event": "EXIT",
+    "symbol": "BPCL",
+    "action": "SELL (SHORT)",
+    "price": 295.31,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-02_BPCL_0936"
+  },
+  {
+    "timestamp_ist": "2026-12-02 09:51:53 IST",
+    "date": "2026-12-02",
+    "event": "ENTRY",
+    "symbol": "CHOLAFIN",
+    "action": "SELL (SHORT)",
+    "price": 1766.06,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-02_CHOLAFIN_0951"
   }
 ]
