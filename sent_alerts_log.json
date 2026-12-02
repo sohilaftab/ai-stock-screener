@@ -338,5 +338,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-01"
+  },
+  {
+    "timestamp_ist": "2026-12-02 09:32:10 IST",
+    "date": "2026-12-02",
+    "event": "ENTRY",
+    "symbol": "BPCL",
+    "action": "SELL (SHORT)",
+    "price": 295.14,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-02_BPCL_0932"
+  },
+  {
+    "timestamp_ist": "2026-12-02 09:32:10 IST",
+    "date": "2026-12-02",
+    "event": "ENTRY",
+    "symbol": "TATASTEEL",
+    "action": "SELL (SHORT)",
+    "price": 160.93,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-02_TATASTEEL_0932"
   }
 ]
