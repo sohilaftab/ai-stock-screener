@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148561.5,
-  "available_cash": 104190.69,
-  "allocated_capital": 44370.81,
-  "total_realized_pnl": -1438.5,
-  "total_taxes_paid": 536.46,
+  "current_equity": 148471.4,
+  "available_cash": 129044.74,
+  "allocated_capital": 19426.66,
+  "total_realized_pnl": -1528.6,
+  "total_taxes_paid": 563.01,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (TATASTEEL SELL (SHORT), \u20b9-90 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in OPENING_SURGE (09:15-09:45) [BEAR_TREND].",
     "MISTAKE AUTOPSY (IOC SELL (SHORT), \u20b9-12 net): Failed due to sudden POSITIVE news ('Indian Oil Corporation Limited (IOC.NS) stock price, news, quote ').",
     "MISTAKE AUTOPSY (BPCL SELL (SHORT), \u20b9-16 net): Failed due to sudden POSITIVE news ('BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for').",
     "MISTAKE AUTOPSY (BPCL SELL (SHORT), \u20b9-88 net): Failed due to sudden POSITIVE news ('BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for').",
@@ -29,8 +30,7 @@
     "TMPV (SELL (SHORT)) lost \u20b9638: Over-relied on VOLUME score (100.0). Penalizing TMPV & volume weight.",
     "EICHERMOT (SELL (SHORT)) lost \u20b9336: Over-relied on VOLUME score (100.0). Penalizing EICHERMOT & volume weight.",
     "COALINDIA (SELL (SHORT)) lost \u20b9336: Over-relied on MOMENTUM score (85.0). Penalizing COALINDIA & momentum weight.",
-    "ITC (BUY) lost \u20b9386 (Bought at high RSI 85.1): Over-relied on VOLUME score (77.1). Penalizing ITC & volume weight.",
-    "ABB (SELL (SHORT)) lost \u20b9484: Over-relied on VOLUME score (76.4). Penalizing ABB & volume weight."
+    "ITC (BUY) lost \u20b9386 (Bought at high RSI 85.1): Over-relied on VOLUME score (77.1). Penalizing ITC & volume weight."
   ],
   "daily_equity_log": [
     {
@@ -55,8 +55,8 @@
     },
     {
       "date": "2026-12-02",
-      "equity": 148561.5,
-      "pnl": -115.8
+      "equity": 148471.4,
+      "pnl": -205.9
     }
   ]
 }
