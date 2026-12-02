@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-01 10:46:38 IST",
-    "date": "2026-12-01",
-    "mode": "risk_gate",
-    "symbol": "HEARTBEAT",
-    "signal": "CYCLE_OK",
-    "ltp": 0.0,
-    "conviction": 0.0,
-    "sentiment": "NEUTRAL",
-    "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
-    "decision": "HEARTBEAT",
-    "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
-  },
-  {
     "timestamp_ist": "2026-12-01 10:51:25 IST",
     "date": "2026-12-01",
     "mode": "risk_gate",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-02 15:01:58 IST",
+    "date": "2026-12-02",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-02 15:06:18 IST",
     "date": "2026-12-02",
     "mode": "manage_only",
     "symbol": "HEARTBEAT",
