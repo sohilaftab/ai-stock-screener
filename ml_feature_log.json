@@ -2115,9 +2115,9 @@
     "setup_id": "SHADOW_2026-12-02_HAL_2026-12-02T09:06:43.196614+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-02T09:06:43.196724+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.381,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 2.26,
@@ -2148,9 +2148,9 @@
     "setup_id": "SHADOW_2026-12-02_TMPV_2026-12-02T09:06:44.768009+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-02T09:06:44.768129+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -1.951,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 2.17,
