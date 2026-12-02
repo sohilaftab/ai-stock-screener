@@ -520,25 +520,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "BEAR_TREND",
-    "nifty_ltp": 25599.65,
-    "nifty_chg_pct": -1.13,
-    "vix_ltp": 16.18,
-    "vix_chg_pct": 2.58,
+    "regime": "SIDEWAYS_CHOP",
+    "nifty_ltp": 25616.75,
+    "nifty_chg_pct": -1.07,
+    "vix_ltp": 16.15,
+    "vix_chg_pct": 2.41,
     "fii_net_cr": 604.06,
     "dii_net_cr": -119.36,
-    "buy_adj": -13.0,
-    "short_adj": 10.0,
-    "size_multiplier": 0.68,
-    "sl_multiplier_adj": 1.05,
+    "buy_adj": -7.0,
+    "short_adj": 2.0,
+    "size_multiplier": 0.64,
+    "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 93.12,
-      "brent_chg_pct": -1.76,
+      "brent_ltp": 93.41,
+      "brent_chg_pct": -1.46,
       "us10y_yield": 5.05,
       "us10y_bps_chg": 13.1,
-      "usdinr_ltp": 93.17,
-      "usdinr_chg_pct": 0.98,
+      "usdinr_ltp": 93.18,
+      "usdinr_chg_pct": 0.99,
       "nasdaq_chg_pct": 1.31,
       "sp500_chg_pct": 0.81,
       "macro_buy_adj": -5.0,
@@ -554,10 +554,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $93.1 (-1.8%) | US10Y 5.05% (+13.1bps) | USD/INR 93.17 (+0.98%) | Nasdaq +1.31%",
-      "updated_at": "01:46 PM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $93.4 (-1.5%) | US10Y 5.05% (+13.1bps) | USD/INR 93.18 (+0.99%) | Nasdaq +1.31%",
+      "updated_at": "01:51 PM IST"
     },
-    "updated_at": "01:46 PM IST",
+    "updated_at": "01:51 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -566,8 +566,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 230,
+  "generation": 231,
   "last_evaluated_count": 29,
-  "last_updated": "2026-12-02 01:46 PM IST",
-  "learning_notes": "Gen #230 [LEARNING] (29 real + 49 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "last_updated": "2026-12-02 01:51 PM IST",
+  "learning_notes": "Gen #231 [LEARNING] (29 real + 49 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }
