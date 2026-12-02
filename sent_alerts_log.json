@@ -428,5 +428,15 @@
     "price": 161.34,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-02_TATASTEEL_0932"
+  },
+  {
+    "timestamp_ist": "2026-12-02 13:56:42 IST",
+    "date": "2026-12-02",
+    "event": "EXIT",
+    "symbol": "CHOLAFIN",
+    "action": "SELL (SHORT)",
+    "price": 1769.94,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-02_CHOLAFIN_0951"
   }
 ]
