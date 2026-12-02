@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148677.3,
-  "available_cash": 98646.25,
-  "allocated_capital": 50031.05,
-  "total_realized_pnl": -1322.7,
-  "total_taxes_paid": 456.89,
+  "current_equity": 148589.44,
+  "available_cash": 73922.33,
+  "allocated_capital": 74667.11,
+  "total_realized_pnl": -1410.56,
+  "total_taxes_paid": 483.55,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (BPCL SELL (SHORT), \u20b9-88 net): Failed due to sudden POSITIVE news ('BPCL dips 2% on \u20b91.27-trn refinery project: What does it mean for').",
     "MISTAKE AUTOPSY (DRREDDY BUY, \u20b9-248 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in OPENING_SURGE (09:15-09:45) [SIDEWAYS_CHOP].",
     "MISTAKE AUTOPSY (BHARTIARTL SELL (SHORT), \u20b9-77 net): Failed due to sudden POSITIVE news ('Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Ch').",
     "MISTAKE AUTOPSY (NTPC SELL (SHORT), \u20b9-60 net): Failed due to sudden POSITIVE news ('NTPC Share Price Today, NTPC Stock Price Live NSE/BSE Updates - T').",
@@ -52,8 +53,8 @@
     },
     {
       "date": "2026-12-02",
-      "equity": 148677.3,
-      "pnl": 0
+      "equity": 148589.44,
+      "pnl": -87.86
     }
   ]
 }
