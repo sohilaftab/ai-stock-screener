@@ -418,5 +418,15 @@
     "price": 141.36,
     "status": "EMOTION SHIFT EXIT",
     "dedupe_key": "EXIT::2026-12-02_IOC_0936"
+  },
+  {
+    "timestamp_ist": "2026-12-02 13:36:52 IST",
+    "date": "2026-12-02",
+    "event": "EXIT",
+    "symbol": "TATASTEEL",
+    "action": "SELL (SHORT)",
+    "price": 161.34,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-02_TATASTEEL_0932"
   }
 ]
