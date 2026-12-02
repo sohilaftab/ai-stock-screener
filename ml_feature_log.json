@@ -2379,9 +2379,9 @@
     "setup_id": "2026-12-02_IOC_0936",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-02T09:36:58.063481+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.05,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 2.04,

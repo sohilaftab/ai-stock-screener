@@ -1,9 +1,9 @@
 {
-  "volume_weight": 0.276,
-  "sentiment_weight": 0.292,
-  "premarket_weight": 0.23,
-  "momentum_weight": 0.202,
-  "risk_per_trade_pct": 0.69,
+  "volume_weight": 0.275,
+  "sentiment_weight": 0.294,
+  "premarket_weight": 0.231,
+  "momentum_weight": 0.2,
+  "risk_per_trade_pct": 0.68,
   "min_conviction_threshold": 68.0,
   "atr_sl_multiplier": 0.52,
   "atr_tp_multiplier": 1.4,
@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 8.328,
-      "beta": 8.138,
-      "trades": 11,
+      "beta": 8.538,
+      "trades": 12,
       "wins": 3,
-      "net_pnl_inr": 1049.61
+      "net_pnl_inr": 1037.27
     }
   },
   "archetype_memory": {
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 16.05,
-      "weighted_losses": 17.3,
+      "weighted_losses": 18.3,
       "sl_hits": 7,
-      "trades": 17,
+      "trades": 18,
       "sl_mult_adj": 0.95,
-      "score_adj": -0.4
+      "score_adj": -0.7
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.7,
@@ -70,7 +70,7 @@
     }
   },
   "shadow_samples_learned": 48,
-  "ml_model_summary": "LightGBM | n=70 | WF AUC=0.49 | WF WR=38.6%",
+  "ml_model_summary": "LightGBM | n=71 | WF AUC=0.50 | WF WR=36.4%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 16,
@@ -80,11 +80,11 @@
       "win_rate": 31.2
     },
     "OPENING_SURGE (09:15-09:45)": {
-      "trades": 11,
+      "trades": 12,
       "wins": 3,
-      "net_pnl_inr": 0.55,
-      "score_adj": -5.7,
-      "win_rate": 27.3
+      "net_pnl_inr": -11.79,
+      "score_adj": -6.2,
+      "win_rate": 25.0
     }
   },
   "ticker_memory": {
@@ -138,11 +138,11 @@
       "win_rate": 100.0
     },
     "IOC": {
-      "trades": 1,
+      "trades": 2,
       "wins": 1,
-      "losses": 0,
-      "net_pnl_inr": 300.83,
-      "win_rate": 100.0
+      "losses": 1,
+      "net_pnl_inr": 288.49,
+      "win_rate": 50.0
     },
     "TECHM": {
       "trades": 1,
@@ -253,6 +253,17 @@
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-02 10:46 AM IST",
+      "symbol": "IOC",
+      "pnl_inr": -12.34,
+      "session": "OPENING_SURGE (09:15-09:45)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (IOC SELL (SHORT), \u20b9-12 net): Failed due to sudden POSITIVE news ('Indian Oil Corporation Limited (IOC.NS) stock price, news, quote ')."
+    },
     {
       "timestamp": "2026-12-02 09:51 AM IST",
       "symbol": "BPCL",
@@ -499,10 +510,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25605.35,
-    "nifty_chg_pct": -1.11,
-    "vix_ltp": 16.05,
-    "vix_chg_pct": 1.76,
+    "nifty_ltp": 25568.95,
+    "nifty_chg_pct": -1.25,
+    "vix_ltp": 16.2,
+    "vix_chg_pct": 2.73,
     "fii_net_cr": 604.06,
     "dii_net_cr": -119.36,
     "buy_adj": -13.0,
@@ -511,12 +522,12 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 94.79,
-      "brent_chg_pct": -0.91,
+      "brent_ltp": 92.49,
+      "brent_chg_pct": -2.43,
       "us10y_yield": 5.05,
       "us10y_bps_chg": 13.1,
-      "usdinr_ltp": 92.89,
-      "usdinr_chg_pct": 0.68,
+      "usdinr_ltp": 92.91,
+      "usdinr_chg_pct": 0.7,
       "nasdaq_chg_pct": 1.31,
       "sp500_chg_pct": 0.81,
       "macro_buy_adj": -5.0,
@@ -524,18 +535,18 @@
       "macro_size_multiplier": 0.8,
       "sector_macro_adjustments": {
         "^CNXIT": 5.0,
-        "^NSEBANK": -4.5,
-        "^CNXPSUBANK": -4.5,
-        "^CNXREALTY": -5.2,
-        "^CNXAUTO": 0.0,
-        "^CNXENERGY": 0.0,
+        "^NSEBANK": -3.0,
+        "^CNXPSUBANK": -3.0,
+        "^CNXREALTY": -3.4,
+        "^CNXAUTO": 3.0,
+        "^CNXENERGY": 1.8,
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $94.8 (-0.9%) | US10Y 5.05% (+13.1bps) | USD/INR 92.89 (+0.68%) | Nasdaq +1.31%",
-      "updated_at": "10:41 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $92.5 (-2.4%) | US10Y 5.05% (+13.1bps) | USD/INR 92.91 (+0.70%) | Nasdaq +1.31%",
+      "updated_at": "10:46 AM IST"
     },
-    "updated_at": "10:41 AM IST",
+    "updated_at": "10:46 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -544,8 +555,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 192,
-  "last_evaluated_count": 27,
-  "last_updated": "2026-12-02 10:41 AM IST",
-  "learning_notes": "Gen #192 [LEARNING] (27 real + 48 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "generation": 193,
+  "last_evaluated_count": 28,
+  "last_updated": "2026-12-02 10:46 AM IST",
+  "learning_notes": "Gen #193 [LEARNING] (28 real + 48 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }
