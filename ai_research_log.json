@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-01 09:47:10 IST",
-    "date": "2026-12-01",
-    "mode": "autonomous_cycle",
-    "symbol": "AXISBANK",
-    "signal": "BUY",
-    "ltp": 1416.6,
-    "conviction": 77.0,
-    "sentiment": "POSITIVE",
-    "headline": "Axis Bank stock outlook: Brokerages see up to 29% upside as lender targets stronger growth, profitability",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-01 09:51:51 IST",
     "date": "2026-12-01",
     "mode": "autonomous_cycle",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-02 11:46:46 IST",
+    "date": "2026-12-02",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
+  },
+  {
+    "timestamp_ist": "2026-12-02 11:51:50 IST",
     "date": "2026-12-02",
     "mode": "risk_gate",
     "symbol": "HEARTBEAT",
