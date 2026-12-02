@@ -408,5 +408,15 @@
     "price": 1766.06,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-02_CHOLAFIN_0951"
+  },
+  {
+    "timestamp_ist": "2026-12-02 10:46:49 IST",
+    "date": "2026-12-02",
+    "event": "EXIT",
+    "symbol": "IOC",
+    "action": "SELL (SHORT)",
+    "price": 141.36,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-02_IOC_0936"
   }
 ]
