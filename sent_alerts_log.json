@@ -518,5 +518,15 @@
     "price": 891.18,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-03_TECHM_1136"
+  },
+  {
+    "timestamp_ist": "2026-12-03 11:46:22 IST",
+    "date": "2026-12-03",
+    "event": "EXIT",
+    "symbol": "TECHM",
+    "action": "SELL (SHORT)",
+    "price": 893.37,
+    "status": "EMOTION SHIFT EXIT",
+    "dedupe_key": "EXIT::2026-12-03_TECHM_1136"
   }
 ]
