@@ -376,9 +376,16 @@ class ContextualMLPredictor:
         try:
             prob = float(model.predict_proba(X_cand)[0, 1])
             prob = max(0.15, min(0.85, prob))
-            # Center around 0.50; if walk-forward AUC is below 0.52, attenuate adjustment
-            auc_scale = 1.0 if float(self.artifact.get("wf_auc", 0.50)) >= 0.52 else 0.4
-            raw_adj = (prob - 0.50) * 24.0 * auc_scale
+            # Strict out-of-sample gate: do not distort live conviction unless WF AUC >= 0.55
+            wf_auc = float(self.artifact.get("wf_auc", 0.50))
+            if wf_auc < 0.55:
+                return {
+                    "ml_active": False,
+                    "ml_prob": round(prob, 4),
+                    "ml_conv_adj": 0.0,
+                    "ml_status": f"{self.artifact.get('backend', 'ML')} gated (AUC {wf_auc:.2f} < 0.55)",
+                }
+            raw_adj = (prob - 0.50) * 20.0
             conv_adj = round(max(-5.0, min(6.0, raw_adj)), 1)
             return {
                 "ml_active": True,

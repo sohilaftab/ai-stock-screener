@@ -39,7 +39,7 @@ MAX_POSITIONS_PER_SECTOR = 2
 MAX_SECTOR_EXPOSURE_PCT = 0.40
 
 # ---- Risk & learning controls (edit here) -------------------------------------------
-EARLIEST_ENTRY_MIN = 9 * 60 + 30          # opening range (first 30 min) must be formed first
+EARLIEST_ENTRY_MIN = 9 * 60 + 45          # wait for opening surge (09:15-09:45) to settle
 LATEST_ENTRY_MIN = 14 * 60 + 30           # no new entries after 14:30 IST (square-off is 15:15)
 MAX_ENTRIES_PER_DAY = 8
 MAX_ENTRIES_PER_CYCLE = 2                 # stagger entries instead of opening 5 at once
@@ -76,7 +76,7 @@ class AdaptiveTradeEngine:
             return
         self.weights.update({
             "volume_weight": 0.28, "sentiment_weight": 0.28, "premarket_weight": 0.22, "momentum_weight": 0.22,
-            "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 1.60, "max_profit_giveback_pct": 45.0,
+            "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 0.95, "max_profit_giveback_pct": 35.0,
             "learned_max_hold_mins": 180.0, "min_conviction_threshold": 52.0, "buy_rsi_ceiling": 72.0,
             "risk_per_trade_pct": 1.0, "buy_bias_bonus": 0.0, "short_bias_bonus": 0.0,
             "blacklisted_tickers": [], "preferred_tickers": [],
@@ -744,6 +744,8 @@ class AdaptiveTradeEngine:
             return False, "Kill switch active (HALT_TRADING file / PULSEAI_HALT env)"
         if mins < EARLIEST_ENTRY_MIN:
             return False, "Before 09:30 IST - opening range still forming"
+        if (11 * 60 + 30) <= mins < (13 * 60 + 30):
+            return False, "Midday chop window (11:30-13:30 IST) - pausing new entries"
         if mins >= LATEST_ENTRY_MIN:
             return False, "Past the 14:30 IST new-entry cutoff"
 
@@ -769,10 +771,10 @@ class AdaptiveTradeEngine:
         default_weights = {
             "volume_weight": 0.28, "sentiment_weight": 0.28, "premarket_weight": 0.22, "momentum_weight": 0.22,
             "risk_per_trade_pct": 1.0, "min_conviction_threshold": 52.0,
-            "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 1.60,
+            "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 0.95,
             "buy_rsi_ceiling": 72.0, "short_rsi_floor": 28.0,
             "buy_bias_bonus": 0.0, "short_bias_bonus": 0.0,
-            "max_profit_giveback_pct": 45.0, "learned_max_hold_mins": 180.0,
+            "max_profit_giveback_pct": 35.0, "learned_max_hold_mins": 180.0,
             "bandit_arms": self._default_bandit_arms(), "archetype_memory": {},
             "shadow_samples_learned": 0, "ml_model_summary": "Collecting walk-forward samples",
             "session_memory": {}, "ticker_memory": {}, "blacklisted_tickers": [], "preferred_tickers": [],
@@ -940,7 +942,7 @@ class AdaptiveTradeEngine:
         w_mom = float(self.weights["momentum_weight"])
 
         base_atr_sl_mult = float(self.weights.get("atr_sl_multiplier", 0.55)) * regime_sl_adj
-        atr_tp_mult = float(self.weights.get("atr_tp_multiplier", 1.60))
+        atr_tp_mult = float(self.weights.get("atr_tp_multiplier", 0.95))
         buy_rsi_max = float(self.weights.get("buy_rsi_ceiling", 72.0))
         short_rsi_min = float(self.weights.get("short_rsi_floor", 28.0))
         min_conviction = float(self.weights.get("min_conviction_threshold", 52.0))
@@ -999,6 +1001,11 @@ class AdaptiveTradeEngine:
                 side = "SELL (SHORT)"
             else:
                 side = "BUY" if chg >= 0 else "SELL (SHORT)"
+
+            if regime_name == "SIDEWAYS_CHOP":
+                continue
+            if (regime_name == "BEAR_TREND" and side == "BUY") or (regime_name == "BULL_TREND" and side.startswith("SELL")):
+                continue
 
             if side == "BUY" and upper_cp > 0 and ltp >= (upper_cp * 0.985):
                 continue
@@ -1282,6 +1289,7 @@ class AdaptiveTradeEngine:
         session_bucket = self._get_session_bucket(now_ist)
 
         open_symbols = {item["symbol"] for item in self.ledger if item.get("status") == "OPEN"}
+        traded_today_symbols = {item["symbol"] for item in self.ledger if item.get("date") == today_str}
         sector_counts, _ = self._get_open_sector_exposure()
         fresh_ticks = MarketDataScanner.fetch_live_intraday_snapshot(rec_df["symbol"].tolist())
 
@@ -1298,7 +1306,7 @@ class AdaptiveTradeEngine:
             if added >= entry_budget:
                 break
             sym = row["symbol"]
-            if sym in open_symbols:
+            if sym in open_symbols or sym in traded_today_symbols:
                 continue
             side_key = "BUY" if str(row["action"]).upper().startswith("BUY") else "SELL"
             if side_counts[side_key] >= MAX_SAME_SIDE_POSITIONS:
@@ -1396,6 +1404,7 @@ class AdaptiveTradeEngine:
             self.ledger.append(trade_record)
             self.ml_model.log_setup_observation(trade_record["trade_id"], "REAL_TRADE", trade_record)
             open_symbols.add(sym)
+            traded_today_symbols.add(sym)
             sector_counts[sec] = sector_counts.get(sec, 0) + 1
             side_counts[side_key] += 1
             added += 1
@@ -1488,11 +1497,7 @@ class AdaptiveTradeEngine:
             stk_chg_pct = ((ltp - entry) / entry) * 100.0 if entry > 0 else 0.0
             live_alpha = stk_chg_pct - nifty_chg_pct
 
-            live_news, emotion_flipped = None, False
-            if unrealized_inr < 0 or (peak_pnl > 0 and unrealized_inr < peak_pnl * 0.6):
-                live_news = self._analyze_live_news_emotion(sym)
-                if (side == "BUY" and live_news["emotion"] == "NEGATIVE") or (side.startswith("SELL") and live_news["emotion"] == "POSITIVE"):
-                    emotion_flipped = True
+            live_news, emotion_flipped = None, False  # Disabled naive keyword emotion exit
 
             force_eod_close, eod_reason = self._should_square_off_intraday(trade)
 
@@ -1772,7 +1777,7 @@ class AdaptiveTradeEngine:
             sl_rate = (sl_hits / len(recent)) * 100.0
             tp_rate = (target_hits / len(recent)) * 100.0
             self.weights["atr_sl_multiplier"] = round(min(0.72, 0.55 + ((sl_rate - 40.0) * 0.004)), 2) if sl_rate > 40.0 else (0.52 if sl_rate < 20.0 else 0.55)
-            self.weights["atr_tp_multiplier"] = 1.80 if tp_rate >= 45.0 else (1.40 if (tp_rate < 20.0 and len(recent) >= 5) else 1.60)
+            self.weights["atr_tp_multiplier"] = 1.15 if tp_rate >= 45.0 else (0.85 if (tp_rate < 20.0 and len(recent) >= 5) else 0.95)
             if giveback_losses >= 2:
                 self.weights["max_profit_giveback_pct"] = max(25.0, round(45.0 - (giveback_losses * 5.0), 1))
             if winning_hold_times:
@@ -1793,7 +1798,7 @@ class AdaptiveTradeEngine:
 
         else:
             self.weights.update({
-                "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 1.60, "max_profit_giveback_pct": 45.0,
+                "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 0.95, "max_profit_giveback_pct": 35.0,
                 "learned_max_hold_mins": 180.0, "min_conviction_threshold": 52.0,
                 "buy_rsi_ceiling": 72.0, "risk_per_trade_pct": 1.0,
             })
