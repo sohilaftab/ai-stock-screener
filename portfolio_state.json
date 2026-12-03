@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148309.23,
-  "available_cash": 140209.71,
-  "allocated_capital": 8099.52,
-  "total_realized_pnl": -1690.77,
-  "total_taxes_paid": 618.88,
+  "current_equity": 148307.93,
+  "available_cash": 148307.93,
+  "allocated_capital": 0,
+  "total_realized_pnl": -1692.07,
+  "total_taxes_paid": 627.22,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (BHARTIARTL SELL (SHORT), \u20b9-1 net): Failed due to sudden POSITIVE news ('Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Ch').",
     "MISTAKE AUTOPSY (TECHM SELL (SHORT), \u20b9-31 net): Failed due to sudden POSITIVE news ('Tech Mahindra Share Price: Why TechM shares appear to be crashing').",
     "MISTAKE AUTOPSY (TECHM SELL (SHORT), \u20b9-26 net): Failed due to sudden POSITIVE news ('Tech Mahindra Share Price: Why TechM shares appear to be crashing').",
     "MISTAKE AUTOPSY (BHARTIARTL SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Ch').",
@@ -29,8 +30,7 @@
     "MISTAKE AUTOPSY (MPHASIS SELL (SHORT), \u20b9-96 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [SIDEWAYS_CHOP].",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-51 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-29 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
-    "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
-    "MISTAKE AUTOPSY (TECHM BUY, \u20b9-409 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
+    "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE')."
   ],
   "daily_equity_log": [
     {
@@ -60,8 +60,8 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 148309.23,
-      "pnl": -98.27
+      "equity": 148307.93,
+      "pnl": -99.57
     }
   ]
 }

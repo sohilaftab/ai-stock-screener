@@ -3006,9 +3006,9 @@
     "setup_id": "2026-12-03_BHARTIARTL_1136",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-03T11:36:53.055513+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.02,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.94,
