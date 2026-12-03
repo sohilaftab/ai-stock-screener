@@ -584,8 +584,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 256,
+  "generation": 257,
   "last_evaluated_count": 30,
-  "last_updated": "2026-12-03 09:16 AM IST",
-  "learning_notes": "Gen #256 [LEARNING] (30 real + 49 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "last_updated": "2026-12-03 09:21 AM IST",
+  "learning_notes": "Gen #257 [LEARNING] (30 real + 49 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }
