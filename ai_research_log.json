@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-03 09:32:00 IST",
     "date": "2026-12-03",
     "mode": "autonomous_cycle",
-    "symbol": "CIPLA",
-    "signal": "WATCH",
-    "ltp": 1449.6,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Top 14 Pharma Stocks To Buy In India December 2026",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Low-win-rate session window"
-  },
-  {
-    "timestamp_ist": "2026-12-03 09:32:00 IST",
-    "date": "2026-12-03",
-    "mode": "autonomous_cycle",
     "symbol": "POWERGRID",
     "signal": "WATCH",
     "ltp": 270.15,
@@ -5198,5 +5185,18 @@
     "headline": "Adani Enterprises NCD Public Issue of Rs 1,000 Crore Explained",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-03 11:46:19 IST",
+    "date": "2026-12-03",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
   }
 ]
