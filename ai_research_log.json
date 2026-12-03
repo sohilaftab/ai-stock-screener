@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-02 08:32:05 IST",
     "date": "2026-12-02",
     "mode": "morning_prep",
-    "symbol": "ICICIBANK",
-    "signal": "WATCH",
-    "ltp": 1646.0,
-    "conviction": 35.5,
-    "sentiment": "POSITIVE",
-    "headline": "Top Traded by Value Today 01-Dec-2026: MTAR Up 20%",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Conviction 50.0 < 68.0"
-  },
-  {
-    "timestamp_ist": "2026-12-02 08:32:05 IST",
-    "date": "2026-12-02",
-    "mode": "morning_prep",
     "symbol": "M&M",
     "signal": "WATCH",
     "ltp": 3422.0,
@@ -5198,5 +5185,18 @@
     "headline": "Indian Stocks Shed $80 Billion in Two Days as RBI Rate Fears, Oil Prices Spook Investors",
     "decision": "RESEARCH_ONLY",
     "reason": "Low-win-rate session window"
+  },
+  {
+    "timestamp_ist": "2026-12-03 09:16:24 IST",
+    "date": "2026-12-03",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
