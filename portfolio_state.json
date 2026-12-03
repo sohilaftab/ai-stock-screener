@@ -3,14 +3,16 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 148407.5,
-  "available_cash": 123303.26,
-  "allocated_capital": 25104.24,
-  "total_realized_pnl": -1592.5,
-  "total_taxes_paid": 584.23,
+  "current_equity": 148340.11,
+  "available_cash": 131328.79,
+  "allocated_capital": 17011.32,
+  "total_realized_pnl": -1659.89,
+  "total_taxes_paid": 609.9,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (TECHM SELL (SHORT), \u20b9-26 net): Failed due to sudden POSITIVE news ('Tech Mahindra Share Price: Why TechM shares appear to be crashing').",
+    "MISTAKE AUTOPSY (BHARTIARTL SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Ch').",
     "MISTAKE AUTOPSY (CHOLAFIN SELL (SHORT), \u20b9-64 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (TATASTEEL SELL (SHORT), \u20b9-90 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in OPENING_SURGE (09:15-09:45) [BEAR_TREND].",
     "MISTAKE AUTOPSY (IOC SELL (SHORT), \u20b9-12 net): Failed due to sudden POSITIVE news ('Indian Oil Corporation Limited (IOC.NS) stock price, news, quote ').",
@@ -28,9 +30,7 @@
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-29 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (COFORGE SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE').",
     "MISTAKE AUTOPSY (TECHM BUY, \u20b9-409 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
-    "TMPV (SELL (SHORT)) lost \u20b9638: Over-relied on VOLUME score (100.0). Penalizing TMPV & volume weight.",
-    "EICHERMOT (SELL (SHORT)) lost \u20b9336: Over-relied on VOLUME score (100.0). Penalizing EICHERMOT & volume weight.",
-    "COALINDIA (SELL (SHORT)) lost \u20b9336: Over-relied on MOMENTUM score (85.0). Penalizing COALINDIA & momentum weight."
+    "TMPV (SELL (SHORT)) lost \u20b9638: Over-relied on VOLUME score (100.0). Penalizing TMPV & volume weight."
   ],
   "daily_equity_log": [
     {
@@ -60,8 +60,8 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 148407.5,
-      "pnl": 0
+      "equity": 148340.11,
+      "pnl": -67.39
     }
   ]
 }

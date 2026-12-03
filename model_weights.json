@@ -1,9 +1,9 @@
 {
   "volume_weight": 0.273,
-  "sentiment_weight": 0.296,
-  "premarket_weight": 0.234,
-  "momentum_weight": 0.197,
-  "risk_per_trade_pct": 0.65,
+  "sentiment_weight": 0.298,
+  "premarket_weight": 0.237,
+  "momentum_weight": 0.192,
+  "risk_per_trade_pct": 0.62,
   "min_conviction_threshold": 68.0,
   "atr_sl_multiplier": 0.52,
   "atr_tp_multiplier": 1.4,
@@ -16,10 +16,10 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 8.251,
-      "beta": 10.252,
-      "trades": 11,
+      "beta": 10.652,
+      "trades": 12,
       "wins": 5,
-      "net_pnl_inr": -295.57
+      "net_pnl_inr": -321.95
     },
     "NEWS_CATALYST": {
       "alpha": 2.14,
@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 8.468,
-      "beta": 10.607,
-      "trades": 14,
+      "beta": 11.007,
+      "trades": 15,
       "wins": 3,
-      "net_pnl_inr": 883.27
+      "net_pnl_inr": 842.26
     }
   },
   "archetype_memory": {
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 17.45,
-      "weighted_losses": 24.5,
+      "weighted_losses": 26.5,
       "sl_hits": 12,
-      "trades": 20,
+      "trades": 22,
       "sl_mult_adj": 1.2,
-      "score_adj": -1.7
+      "score_adj": -2.1
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.7,
@@ -70,7 +70,7 @@
     }
   },
   "shadow_samples_learned": 64,
-  "ml_model_summary": "LightGBM | n=89 | WF AUC=0.58 | WF WR=33.9%",
+  "ml_model_summary": "LightGBM | n=91 | WF AUC=0.59 | WF WR=33.3%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 17,
@@ -85,6 +85,13 @@
       "net_pnl_inr": -101.89,
       "score_adj": -6.7,
       "win_rate": 23.1
+    },
+    "MIDDAY_CHOP (11:30-13:30)": {
+      "trades": 2,
+      "wins": 0,
+      "net_pnl_inr": -67.39,
+      "score_adj": 0.0,
+      "win_rate": 0.0
     }
   },
   "ticker_memory": {
@@ -145,10 +152,10 @@
       "win_rate": 50.0
     },
     "TECHM": {
-      "trades": 1,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
-      "net_pnl_inr": -409.38,
+      "losses": 2,
+      "net_pnl_inr": -435.76,
       "win_rate": 0.0
     },
     "CANBK": {
@@ -236,10 +243,10 @@
       "win_rate": 0.0
     },
     "BHARTIARTL": {
-      "trades": 1,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
-      "net_pnl_inr": -77.08,
+      "losses": 2,
+      "net_pnl_inr": -118.09,
       "win_rate": 0.0
     },
     "BPCL": {
@@ -260,6 +267,28 @@
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-03 11:36 AM IST",
+      "symbol": "TECHM",
+      "pnl_inr": -26.38,
+      "session": "MIDDAY_CHOP (11:30-13:30)",
+      "regime": "SIDEWAYS_CHOP",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (TECHM SELL (SHORT), \u20b9-26 net): Failed due to sudden POSITIVE news ('Tech Mahindra Share Price: Why TechM shares appear to be crashing')."
+    },
+    {
+      "timestamp": "2026-12-03 11:36 AM IST",
+      "symbol": "BHARTIARTL",
+      "pnl_inr": -41.01,
+      "session": "MIDDAY_CHOP (11:30-13:30)",
+      "regime": "SIDEWAYS_CHOP",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (BHARTIARTL SELL (SHORT), \u20b9-41 net): Failed due to sudden POSITIVE news ('Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Ch')."
+    },
     {
       "timestamp": "2026-12-02 01:56 PM IST",
       "symbol": "CHOLAFIN",
@@ -539,24 +568,24 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25626.95,
-    "nifty_chg_pct": -0.17,
-    "vix_ltp": 15.41,
-    "vix_chg_pct": -4.25,
-    "fii_net_cr": 0.0,
-    "dii_net_cr": 0.0,
+    "nifty_ltp": 25591.75,
+    "nifty_chg_pct": -0.3,
+    "vix_ltp": 15.52,
+    "vix_chg_pct": -3.59,
+    "fii_net_cr": 1288.4,
+    "dii_net_cr": 2268.03,
     "buy_adj": -2.0,
     "short_adj": -2.0,
     "size_multiplier": 0.8,
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 91.77,
-      "brent_chg_pct": -3.73,
+      "brent_ltp": 91.84,
+      "brent_chg_pct": -3.66,
       "us10y_yield": 5.08,
       "us10y_bps_chg": 2.2,
-      "usdinr_ltp": 92.81,
-      "usdinr_chg_pct": 0.31,
+      "usdinr_ltp": 92.82,
+      "usdinr_chg_pct": 0.32,
       "nasdaq_chg_pct": -0.45,
       "sp500_chg_pct": -0.04,
       "macro_buy_adj": 0.0,
@@ -572,20 +601,20 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $91.8 (-3.7%) | US10Y 5.08% (+2.2bps) | USD/INR 92.81 (+0.31%) | Nasdaq -0.45%",
-      "updated_at": "11:32 AM IST"
+      "summary": "NEUTRAL | Brent $91.8 (-3.7%) | US10Y 5.08% (+2.2bps) | USD/INR 92.82 (+0.32%) | Nasdaq -0.45%",
+      "updated_at": "11:36 AM IST"
     },
-    "updated_at": "11:32 AM IST",
+    "updated_at": "11:36 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
       "is_expiry_day": false,
       "note": "Normal NSE session"
     },
-    "fii_data_age_days": null
+    "fii_data_age_days": 1
   },
-  "generation": 283,
-  "last_evaluated_count": 30,
-  "last_updated": "2026-12-03 11:32 AM IST",
-  "learning_notes": "Gen #283 [LEARNING] (30 real + 64 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "generation": 284,
+  "last_evaluated_count": 32,
+  "last_updated": "2026-12-03 11:36 AM IST",
+  "learning_notes": "Gen #284 [LEARNING] (32 real + 64 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }
