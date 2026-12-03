@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-03 09:47:21 IST",
     "date": "2026-12-03",
     "mode": "autonomous_cycle",
-    "symbol": "BHARTIARTL",
-    "signal": "WATCH",
-    "ltp": 2031.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "ICSA (India) Limited (NSE:ICSA) NCLT Order Extinguishes Existing Shares",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-03 09:47:21 IST",
-    "date": "2026-12-03",
-    "mode": "autonomous_cycle",
     "symbol": "MAZDOCK",
     "signal": "WATCH",
     "ltp": 1940.6,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-03 15:31:38 IST",
+    "date": "2026-12-03",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.148,307.93, Open=0, PF=0.58, ML=LightGBM | n=93 | WF AUC=0.52 | WF WR=31.7%.",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.148,307.93, Open=0, PF=0.58, ML=LightGBM | n=93 | WF AUC=0.52 | WF WR=31.7%."
   }
 ]
