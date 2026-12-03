@@ -579,10 +579,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25535.8,
-    "nifty_chg_pct": -0.52,
-    "vix_ltp": 15.65,
-    "vix_chg_pct": -2.8,
+    "nifty_ltp": 25528.2,
+    "nifty_chg_pct": -0.55,
+    "vix_ltp": 15.66,
+    "vix_chg_pct": -2.73,
     "fii_net_cr": 1288.4,
     "dii_net_cr": 2268.03,
     "buy_adj": -8.0,
@@ -591,12 +591,12 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 92.16,
-      "brent_chg_pct": -3.33,
+      "brent_ltp": 0.0,
+      "brent_chg_pct": 0.0,
       "us10y_yield": 5.08,
       "us10y_bps_chg": 2.2,
-      "usdinr_ltp": 92.95,
-      "usdinr_chg_pct": 0.46,
+      "usdinr_ltp": 92.98,
+      "usdinr_chg_pct": 0.49,
       "nasdaq_chg_pct": -0.45,
       "sp500_chg_pct": -0.04,
       "macro_buy_adj": 0.0,
@@ -604,18 +604,18 @@
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
         "^CNXIT": 2.0,
-        "^NSEBANK": 0.0,
-        "^CNXPSUBANK": 0.0,
-        "^CNXREALTY": 0.0,
-        "^CNXAUTO": 3.0,
-        "^CNXENERGY": 1.8,
+        "^NSEBANK": -1.5,
+        "^CNXPSUBANK": -1.5,
+        "^CNXREALTY": -1.7,
+        "^CNXAUTO": 0.0,
+        "^CNXENERGY": 0.0,
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $92.2 (-3.3%) | US10Y 5.08% (+2.2bps) | USD/INR 92.95 (+0.46%) | Nasdaq -0.45%",
-      "updated_at": "12:01 PM IST"
+      "summary": "NEUTRAL | Brent $0.0 (+0.0%) | US10Y 5.08% (+2.2bps) | USD/INR 92.98 (+0.49%) | Nasdaq -0.45%",
+      "updated_at": "12:06 PM IST"
     },
-    "updated_at": "12:01 PM IST",
+    "updated_at": "12:06 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -624,8 +624,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 289,
+  "generation": 290,
   "last_evaluated_count": 33,
-  "last_updated": "2026-12-03 12:01 PM IST",
-  "learning_notes": "Gen #289 [LEARNING] (33 real + 64 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
+  "last_updated": "2026-12-03 12:06 PM IST",
+  "learning_notes": "Gen #290 [LEARNING] (33 real + 64 shadow): Top Arm=PREMARKET_GAP (56%), Min Conv=68.0"
 }
