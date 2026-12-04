@@ -3,21 +3,22 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149700.94,
-  "available_cash": 61524.64,
-  "allocated_capital": 88176.3,
-  "total_realized_pnl": -299.06,
-  "total_taxes_paid": 39.06,
+  "current_equity": 149502.29,
+  "available_cash": 61361.27,
+  "allocated_capital": 88141.02,
+  "total_realized_pnl": -497.71,
+  "total_taxes_paid": 64.35,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (KOTAKBANK BUY, \u20b9-199 net): Failed due to overbought entry RSI 72.0.",
     "MISTAKE AUTOPSY (HCLTECH BUY, \u20b9-299 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND]."
   ],
   "daily_equity_log": [
     {
       "date": "2026-12-04",
-      "equity": 149700.94,
-      "pnl": -299.06
+      "equity": 149502.29,
+      "pnl": -497.71
     }
   ]
 }
