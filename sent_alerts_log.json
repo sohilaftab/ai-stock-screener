@@ -598,5 +598,15 @@
     "price": 1422.6,
     "status": "DISTRIBUTION TRAP EXIT",
     "dedupe_key": "EXIT::2026-12-04_HCLTECH_1022"
+  },
+  {
+    "timestamp_ist": "2026-12-04 13:42:24 IST",
+    "date": "2026-12-04",
+    "event": "ENTRY",
+    "symbol": "WIPRO",
+    "action": "BUY",
+    "price": 193.91,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-04_WIPRO_1342"
   }
 ]
