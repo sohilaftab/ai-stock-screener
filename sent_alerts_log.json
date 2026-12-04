@@ -628,5 +628,15 @@
     "price": 285.5,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-04_BANKBARODA_1352"
+  },
+  {
+    "timestamp_ist": "2026-12-04 14:26:57 IST",
+    "date": "2026-12-04",
+    "event": "EXIT",
+    "symbol": "AXISBANK",
+    "action": "BUY",
+    "price": 1446.99,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-04_AXISBANK_1022"
   }
 ]
