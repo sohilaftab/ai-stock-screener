@@ -608,5 +608,25 @@
     "price": 193.91,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-04_WIPRO_1342"
+  },
+  {
+    "timestamp_ist": "2026-12-04 13:52:13 IST",
+    "date": "2026-12-04",
+    "event": "EXIT",
+    "symbol": "KOTAKBANK",
+    "action": "BUY",
+    "price": 528.93,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-04_KOTAKBANK_1047"
+  },
+  {
+    "timestamp_ist": "2026-12-04 13:52:14 IST",
+    "date": "2026-12-04",
+    "event": "ENTRY",
+    "symbol": "BANKBARODA",
+    "action": "BUY",
+    "price": 285.5,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-04_BANKBARODA_1352"
   }
 ]
