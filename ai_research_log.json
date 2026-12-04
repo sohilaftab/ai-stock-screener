@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-03 10:06:48 IST",
     "date": "2026-12-03",
     "mode": "autonomous_cycle",
-    "symbol": "INDHOTEL",
-    "signal": "WATCH",
-    "ltp": 903.65,
-    "conviction": 28.7,
-    "sentiment": "POSITIVE",
-    "headline": "Indian Hotels Opens Resorts in Udaipur and Manipal",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-03 10:06:48 IST",
-    "date": "2026-12-03",
-    "mode": "autonomous_cycle",
     "symbol": "ITC",
     "signal": "WATCH",
     "ltp": 300.25,
@@ -5198,5 +5185,18 @@
     "headline": "Stock to buy today: ABB India (₹7,445) – BUY",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-04 09:16:37 IST",
+    "date": "2026-12-04",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
