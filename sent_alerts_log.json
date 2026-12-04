@@ -658,5 +658,15 @@
     "price": 289.3,
     "status": "INTRADAY SQUARE-OFF",
     "dedupe_key": "EXIT::2026-12-04_BANKBARODA_1352"
+  },
+  {
+    "timestamp_ist": "2026-12-04 15:31:43 IST",
+    "date": "2026-12-04",
+    "event": "EOD",
+    "symbol": "PORTFOLIO",
+    "action": "EOD_SUMMARY",
+    "price": 0.0,
+    "status": "EOD",
+    "dedupe_key": "EOD::2026-12-04"
   }
 ]
