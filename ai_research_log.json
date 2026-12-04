@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-03 15:42:50 IST",
-    "date": "2026-12-03",
-    "mode": "eod",
-    "symbol": "HEARTBEAT",
-    "signal": "EOD_DONE",
-    "ltp": 0.0,
-    "conviction": 0.0,
-    "sentiment": "NEUTRAL",
-    "headline": "EOD settlement & ML training complete. Equity Rs.148,307.93, Open=0, PF=0.58, ML=LightGBM | n=93 | WF AUC=0.52 | WF WR=31.7%.",
-    "decision": "HEARTBEAT",
-    "reason": "EOD settlement & ML training complete. Equity Rs.148,307.93, Open=0, PF=0.58, ML=LightGBM | n=93 | WF AUC=0.52 | WF WR=31.7%."
-  },
-  {
     "timestamp_ist": "2026-12-04 08:32:16 IST",
     "date": "2026-12-04",
     "mode": "morning_prep",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-04 11:36:42 IST",
+    "date": "2026-12-04",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
+  },
+  {
+    "timestamp_ist": "2026-12-04 11:41:41 IST",
     "date": "2026-12-04",
     "mode": "risk_gate",
     "symbol": "HEARTBEAT",
