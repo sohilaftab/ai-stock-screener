@@ -126,21 +126,21 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25712.8,
-    "nifty_chg_pct": 0.39,
-    "vix_ltp": 15.02,
-    "vix_chg_pct": -1.89,
+    "regime": "BULL_TREND",
+    "nifty_ltp": 25735.35,
+    "nifty_chg_pct": 0.48,
+    "vix_ltp": 15.03,
+    "vix_chg_pct": -1.8,
     "fii_net_cr": 0.0,
     "dii_net_cr": 0.0,
-    "buy_adj": -2.0,
-    "short_adj": -2.0,
-    "size_multiplier": 0.8,
-    "sl_multiplier_adj": 0.95,
+    "buy_adj": 6.0,
+    "short_adj": -6.0,
+    "size_multiplier": 1.0,
+    "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 91.15,
-      "brent_chg_pct": -1.93,
+      "brent_ltp": 91.04,
+      "brent_chg_pct": -2.04,
       "us10y_yield": 5.08,
       "us10y_bps_chg": 0.0,
       "usdinr_ltp": 92.95,
@@ -152,18 +152,18 @@
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
         "^CNXIT": 0.0,
-        "^NSEBANK": 0.0,
-        "^CNXPSUBANK": 0.0,
-        "^CNXREALTY": 0.0,
-        "^CNXAUTO": 0.0,
-        "^CNXENERGY": 0.0,
+        "^NSEBANK": 1.5,
+        "^CNXPSUBANK": 1.5,
+        "^CNXREALTY": 1.7,
+        "^CNXAUTO": 3.0,
+        "^CNXENERGY": 1.8,
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $91.2 (-1.9%) | US10Y 5.08% (+0.0bps) | USD/INR 92.95 (-0.04%) | Nasdaq +0.34%",
-      "updated_at": "03:01 PM IST"
+      "summary": "NEUTRAL | Brent $91.0 (-2.0%) | US10Y 5.08% (+0.0bps) | USD/INR 92.95 (-0.04%) | Nasdaq +0.34%",
+      "updated_at": "03:06 PM IST"
     },
-    "updated_at": "03:01 PM IST",
+    "updated_at": "03:06 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -172,8 +172,8 @@
     },
     "fii_data_age_days": null
   },
-  "generation": 33,
+  "generation": 34,
   "last_evaluated_count": 3,
-  "last_updated": "2026-12-04 03:01 PM IST",
-  "learning_notes": "Gen #33 [WARM-UP 3/20 (parameters frozen at priors)] (3 real + 2 shadow): Top Arm=MOMENTUM_BREAKOUT (52%), Min Conv=52.0"
+  "last_updated": "2026-12-04 03:06 PM IST",
+  "learning_notes": "Gen #34 [WARM-UP 3/20 (parameters frozen at priors)] (3 real + 2 shadow): Top Arm=MOMENTUM_BREAKOUT (52%), Min Conv=52.0"
 }
