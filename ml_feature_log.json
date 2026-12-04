@@ -135,9 +135,9 @@
     "setup_id": "SHADOW_2026-12-04_TCS_2026-12-04T10:56:47.055400+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-04T10:56:47.055470+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.006,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 1.48,

@@ -15,7 +15,7 @@
   "learned_max_hold_mins": 180.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 2.0,
+      "alpha": 2.14,
       "beta": 2.0,
       "trades": 0,
       "wins": 0,
@@ -45,16 +45,16 @@
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 1.0,
+      "weighted_wins": 1.35,
       "weighted_losses": 1.35,
       "sl_hits": 0,
       "trades": 0,
       "sl_mult_adj": 1.0,
-      "score_adj": -1.5
+      "score_adj": 0.0
     }
   },
-  "shadow_samples_learned": 1,
-  "ml_model_summary": "Collecting samples (1/60)",
+  "shadow_samples_learned": 2,
+  "ml_model_summary": "Collecting samples (2/60)",
   "session_memory": {},
   "ticker_memory": {},
   "blacklisted_tickers": [],
@@ -63,10 +63,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25698.4,
-    "nifty_chg_pct": 0.33,
-    "vix_ltp": 15.48,
-    "vix_chg_pct": 1.14,
+    "nifty_ltp": 25713.4,
+    "nifty_chg_pct": 0.39,
+    "vix_ltp": 15.45,
+    "vix_chg_pct": 0.95,
     "fii_net_cr": 0.0,
     "dii_net_cr": 0.0,
     "buy_adj": -2.0,
@@ -75,12 +75,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.62,
-      "brent_chg_pct": -3.57,
+      "brent_ltp": 89.71,
+      "brent_chg_pct": -3.48,
       "us10y_yield": 5.08,
       "us10y_bps_chg": 0.0,
-      "usdinr_ltp": 93.05,
-      "usdinr_chg_pct": 0.07,
+      "usdinr_ltp": 93.04,
+      "usdinr_chg_pct": 0.06,
       "nasdaq_chg_pct": 0.34,
       "sp500_chg_pct": 0.06,
       "macro_buy_adj": 0.0,
@@ -96,10 +96,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.6 (-3.6%) | US10Y 5.08% (+0.0bps) | USD/INR 93.05 (+0.07%) | Nasdaq +0.34%",
-      "updated_at": "12:11 PM IST"
+      "summary": "NEUTRAL | Brent $89.7 (-3.5%) | US10Y 5.08% (+0.0bps) | USD/INR 93.04 (+0.06%) | Nasdaq +0.34%",
+      "updated_at": "12:16 PM IST"
     },
-    "updated_at": "12:11 PM IST",
+    "updated_at": "12:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
