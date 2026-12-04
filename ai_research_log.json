@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-03 15:26:12 IST",
-    "date": "2026-12-03",
-    "mode": "manage_only",
-    "symbol": "HEARTBEAT",
-    "signal": "CYCLE_OK",
-    "ltp": 0.0,
-    "conviction": 0.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
-    "decision": "HEARTBEAT",
-    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
-  },
-  {
     "timestamp_ist": "2026-12-03 15:31:38 IST",
     "date": "2026-12-03",
     "mode": "eod",
@@ -5198,5 +5185,18 @@
     "headline": "RBI MPC decision today: HDFC Bank, SBI, ICICI Bank among 10 Jefferies BUY-rated banking stocks; up to 30% upside",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-04 11:31:54 IST",
+    "date": "2026-12-04",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
   }
 ]
