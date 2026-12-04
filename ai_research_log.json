@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-04 10:16:58 IST",
-    "date": "2026-12-04",
-    "mode": "autonomous_cycle",
-    "symbol": "PNB",
-    "signal": "WATCH",
-    "ltp": 148.05,
-    "conviction": 31.5,
-    "sentiment": "NEGATIVE",
-    "headline": "PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-04 10:22:23 IST",
     "date": "2026-12-04",
     "mode": "autonomous_cycle",
@@ -5198,5 +5185,18 @@
     "headline": "Share India Securities receives ₹1 lakh penalty from NSE Clearing",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-04 14:26:53 IST",
+    "date": "2026-12-04",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
   }
 ]
