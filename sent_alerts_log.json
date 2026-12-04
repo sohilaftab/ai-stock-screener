@@ -558,5 +558,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-03"
+  },
+  {
+    "timestamp_ist": "2026-12-04 10:22:27 IST",
+    "date": "2026-12-04",
+    "event": "ENTRY",
+    "symbol": "HCLTECH",
+    "action": "BUY",
+    "price": 1432.6,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-04_HCLTECH_1022"
+  },
+  {
+    "timestamp_ist": "2026-12-04 10:22:28 IST",
+    "date": "2026-12-04",
+    "event": "ENTRY",
+    "symbol": "AXISBANK",
+    "action": "BUY",
+    "price": 1449.01,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-04_AXISBANK_1022"
   }
 ]
