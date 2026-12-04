@@ -3,19 +3,21 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 150000.0,
-  "available_cash": 53080.87,
-  "allocated_capital": 96919.13,
-  "total_realized_pnl": 0,
-  "total_taxes_paid": 0,
+  "current_equity": 149700.94,
+  "available_cash": 90029.41,
+  "allocated_capital": 59671.53,
+  "total_realized_pnl": -299.06,
+  "total_taxes_paid": 39.06,
   "win_streak": 0,
   "loss_streak": 0,
-  "mistakes_identified": [],
+  "mistakes_identified": [
+    "MISTAKE AUTOPSY (HCLTECH BUY, \u20b9-299 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND]."
+  ],
   "daily_equity_log": [
     {
       "date": "2026-12-04",
-      "equity": 150000.0,
-      "pnl": 0
+      "equity": 149700.94,
+      "pnl": -299.06
     }
   ]
 }
