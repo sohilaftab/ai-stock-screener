@@ -1,0 +1,65 @@
+{
+  "volume_weight": 0.28,
+  "sentiment_weight": 0.28,
+  "premarket_weight": 0.22,
+  "momentum_weight": 0.22,
+  "risk_per_trade_pct": 1.0,
+  "min_conviction_threshold": 52.0,
+  "atr_sl_multiplier": 0.55,
+  "atr_tp_multiplier": 0.95,
+  "buy_rsi_ceiling": 72.0,
+  "short_rsi_floor": 28.0,
+  "buy_bias_bonus": 0.0,
+  "short_bias_bonus": 0.0,
+  "max_profit_giveback_pct": 35.0,
+  "learned_max_hold_mins": 180.0,
+  "bandit_arms": {
+    "MOMENTUM_BREAKOUT": {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "trades": 0,
+      "wins": 0,
+      "net_pnl_inr": 0.0
+    },
+    "NEWS_CATALYST": {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "trades": 0,
+      "wins": 0,
+      "net_pnl_inr": 0.0
+    },
+    "PREMARKET_GAP": {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "trades": 0,
+      "wins": 0,
+      "net_pnl_inr": 0.0
+    },
+    "RELATIVE_STRENGTH_LEADER": {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "trades": 0,
+      "wins": 0,
+      "net_pnl_inr": 0.0
+    }
+  },
+  "archetype_memory": {},
+  "shadow_samples_learned": 0,
+  "ml_model_summary": "Collecting samples (0/60)",
+  "session_memory": {},
+  "ticker_memory": {},
+  "blacklisted_tickers": [],
+  "preferred_tickers": [],
+  "trade_lessons_log": [],
+  "drift_alert": "",
+  "last_market_regime": {
+    "regime": "NEUTRAL",
+    "nifty_chg_pct": 0.0,
+    "vix_ltp": 14.0,
+    "fii_net_cr": 0.0
+  },
+  "generation": 1,
+  "last_evaluated_count": 0,
+  "last_updated": "2026-12-04 09:01",
+  "learning_notes": "Initialized Strict Cash Intraday PulseAI."
+}
