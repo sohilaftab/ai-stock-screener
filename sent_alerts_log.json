@@ -578,5 +578,15 @@
     "price": 1449.01,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-04_AXISBANK_1022"
+  },
+  {
+    "timestamp_ist": "2026-12-04 10:47:18 IST",
+    "date": "2026-12-04",
+    "event": "ENTRY",
+    "symbol": "KOTAKBANK",
+    "action": "BUY",
+    "price": 532.87,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-04_KOTAKBANK_1047"
   }
 ]
