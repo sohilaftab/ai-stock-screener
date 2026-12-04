@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-04 08:32:16 IST",
-    "date": "2026-12-04",
-    "mode": "morning_prep",
-    "symbol": "DLF",
-    "signal": "WATCH",
-    "ltp": 797.85,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Pre-market research only (entries open at 09:15 IST)"
-  },
-  {
     "timestamp_ist": "2026-12-04 09:01:53 IST",
     "date": "2026-12-04",
     "mode": "premarket_research",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-04 12:51:41 IST",
+    "date": "2026-12-04",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
+  },
+  {
+    "timestamp_ist": "2026-12-04 12:56:44 IST",
     "date": "2026-12-04",
     "mode": "risk_gate",
     "symbol": "HEARTBEAT",
