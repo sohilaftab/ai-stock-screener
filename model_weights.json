@@ -90,25 +90,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25710.0,
-    "nifty_chg_pct": 0.38,
-    "vix_ltp": 15.34,
-    "vix_chg_pct": 0.2,
+    "regime": "BULL_TREND",
+    "nifty_ltp": 25732.4,
+    "nifty_chg_pct": 0.46,
+    "vix_ltp": 15.25,
+    "vix_chg_pct": -0.41,
     "fii_net_cr": 0.0,
     "dii_net_cr": 0.0,
-    "buy_adj": -2.0,
-    "short_adj": -2.0,
-    "size_multiplier": 0.8,
-    "sl_multiplier_adj": 0.95,
+    "buy_adj": 6.0,
+    "short_adj": -6.0,
+    "size_multiplier": 1.0,
+    "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.37,
-      "brent_chg_pct": -3.84,
+      "brent_ltp": 89.4,
+      "brent_chg_pct": -3.81,
       "us10y_yield": 5.08,
       "us10y_bps_chg": 0.0,
-      "usdinr_ltp": 92.96,
-      "usdinr_chg_pct": -0.03,
+      "usdinr_ltp": 0.0,
+      "usdinr_chg_pct": 0.0,
       "nasdaq_chg_pct": 0.34,
       "sp500_chg_pct": 0.06,
       "macro_buy_adj": 0.0,
@@ -124,10 +124,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.4 (-3.8%) | US10Y 5.08% (+0.0bps) | USD/INR 92.96 (-0.03%) | Nasdaq +0.34%",
-      "updated_at": "01:36 PM IST"
+      "summary": "NEUTRAL | Brent $89.4 (-3.8%) | US10Y 5.08% (+0.0bps) | USD/INR 0.00 (+0.00%) | Nasdaq +0.34%",
+      "updated_at": "01:41 PM IST"
     },
-    "updated_at": "01:36 PM IST",
+    "updated_at": "01:41 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -136,8 +136,8 @@
     },
     "fii_data_age_days": null
   },
-  "generation": 16,
+  "generation": 17,
   "last_evaluated_count": 1,
-  "last_updated": "2026-12-04 01:36 PM IST",
-  "learning_notes": "Gen #16 [WARM-UP 1/20 (parameters frozen at priors)] (1 real + 2 shadow): Top Arm=MOMENTUM_BREAKOUT (52%), Min Conv=52.0"
+  "last_updated": "2026-12-04 01:41 PM IST",
+  "learning_notes": "Gen #17 [WARM-UP 1/20 (parameters frozen at priors)] (1 real + 2 shadow): Top Arm=MOMENTUM_BREAKOUT (52%), Min Conv=52.0"
 }
