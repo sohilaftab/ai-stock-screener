@@ -638,5 +638,25 @@
     "price": 1446.99,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-04_AXISBANK_1022"
+  },
+  {
+    "timestamp_ist": "2026-12-04 15:16:50 IST",
+    "date": "2026-12-04",
+    "event": "EXIT",
+    "symbol": "WIPRO",
+    "action": "BUY",
+    "price": 194.36,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-04_WIPRO_1342"
+  },
+  {
+    "timestamp_ist": "2026-12-04 15:16:52 IST",
+    "date": "2026-12-04",
+    "event": "EXIT",
+    "symbol": "BANKBARODA",
+    "action": "BUY",
+    "price": 289.3,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-04_BANKBARODA_1352"
   }
 ]
