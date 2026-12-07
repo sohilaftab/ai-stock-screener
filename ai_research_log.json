@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-07 10:26:42 IST",
     "date": "2026-12-07",
     "mode": "autonomous_cycle",
-    "symbol": "LODHA",
-    "signal": "WATCH",
-    "ltp": 1195.3,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Stocks to watch, Dec 7: Indian Oil, Adani Ports, IndiGo, SpiceJet, Godrej Properties, Dr Reddy's, SAIL, NALCO",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-07 10:26:42 IST",
-    "date": "2026-12-07",
-    "mode": "autonomous_cycle",
     "symbol": "TITAN",
     "signal": "WATCH",
     "ltp": 4627.2,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-07 15:31:43 IST",
+    "date": "2026-12-07",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,735.41, Open=0, PF=0.55, ML=Collecting samples (7/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,735.41, Open=0, PF=0.55, ML=Collecting samples (7/60)."
   }
 ]
