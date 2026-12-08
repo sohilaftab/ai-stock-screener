@@ -795,9 +795,9 @@
     "setup_id": "SHADOW_2026-12-08_BAJAJFINSV_2026-12-08T11:26:53.775099+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-08T11:26:53.775195+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.169,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 2.0,
