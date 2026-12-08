@@ -213,25 +213,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 26013.65,
-    "nifty_chg_pct": 0.65,
-    "vix_ltp": 14.43,
-    "vix_chg_pct": -3.54,
+    "regime": "BULL_TREND",
+    "nifty_ltp": 26048.5,
+    "nifty_chg_pct": 0.78,
+    "vix_ltp": 14.45,
+    "vix_chg_pct": -3.38,
     "fii_net_cr": 683.64,
     "dii_net_cr": 3344.6,
-    "buy_adj": -2.0,
-    "short_adj": -2.0,
-    "size_multiplier": 0.8,
-    "sl_multiplier_adj": 0.95,
+    "buy_adj": 6.0,
+    "short_adj": -6.0,
+    "size_multiplier": 1.0,
+    "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.79,
-      "brent_chg_pct": -0.11,
+      "brent_ltp": 89.83,
+      "brent_chg_pct": -0.07,
       "us10y_yield": 5.0,
       "us10y_bps_chg": -1.8,
-      "usdinr_ltp": 92.62,
-      "usdinr_chg_pct": -0.38,
+      "usdinr_ltp": 92.64,
+      "usdinr_chg_pct": -0.36,
       "nasdaq_chg_pct": -1.49,
       "sp500_chg_pct": -1.02,
       "macro_buy_adj": 0.0,
@@ -247,10 +247,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.8 (-0.1%) | US10Y 5.00% (-1.8bps) | USD/INR 92.62 (-0.38%) | Nasdaq -1.49%",
-      "updated_at": "01:11 PM IST"
+      "summary": "NEUTRAL | Brent $89.8 (-0.1%) | US10Y 5.00% (-1.8bps) | USD/INR 92.64 (-0.36%) | Nasdaq -1.49%",
+      "updated_at": "01:16 PM IST"
     },
-    "updated_at": "01:11 PM IST",
+    "updated_at": "01:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -259,8 +259,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 171,
+  "generation": 172,
   "last_evaluated_count": 7,
-  "last_updated": "2026-12-08 01:11 PM IST",
-  "learning_notes": "Gen #171 [WARM-UP 7/20 (parameters frozen at priors)] (7 real + 17 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-08 01:16 PM IST",
+  "learning_notes": "Gen #172 [WARM-UP 7/20 (parameters frozen at priors)] (7 real + 17 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
