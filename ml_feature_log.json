@@ -234,9 +234,9 @@
     "setup_id": "SHADOW_2026-12-08_CANBK_2026-12-08T09:06:40.494709+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-08T09:06:40.494764+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.704,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 0.88,
