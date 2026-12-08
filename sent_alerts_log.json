@@ -698,5 +698,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-07"
+  },
+  {
+    "timestamp_ist": "2026-12-08 09:47:29 IST",
+    "date": "2026-12-08",
+    "event": "ENTRY",
+    "symbol": "TITAN",
+    "action": "BUY",
+    "price": 4754.03,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-08_TITAN_0947"
+  },
+  {
+    "timestamp_ist": "2026-12-08 09:47:31 IST",
+    "date": "2026-12-08",
+    "event": "ENTRY",
+    "symbol": "CHOLAFIN",
+    "action": "BUY",
+    "price": 1777.04,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-08_CHOLAFIN_0947"
   }
 ]
