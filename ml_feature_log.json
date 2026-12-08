@@ -432,9 +432,9 @@
     "setup_id": "SHADOW_2026-12-08_BPCL_2026-12-08T09:51:54.794372+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-08T09:51:54.794453+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.417,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 1.51,

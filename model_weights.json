@@ -16,7 +16,7 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 3.154,
-      "beta": 3.225,
+      "beta": 3.365,
       "trades": 2,
       "wins": 1,
       "net_pnl_inr": -422.61
@@ -46,11 +46,11 @@
   "archetype_memory": {
     "MOMENTUM_MOVER": {
       "weighted_wins": 4.05,
-      "weighted_losses": 5.7,
+      "weighted_losses": 6.05,
       "sl_hits": 1,
       "trades": 6,
       "sl_mult_adj": 1.0,
-      "score_adj": -1.7
+      "score_adj": -2.0
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -61,8 +61,8 @@
       "score_adj": -1.5
     }
   },
-  "shadow_samples_learned": 6,
-  "ml_model_summary": "Collecting samples (12/60)",
+  "shadow_samples_learned": 7,
+  "ml_model_summary": "Collecting samples (13/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 4,
@@ -196,10 +196,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 26105.9,
-    "nifty_chg_pct": 1.01,
+    "nifty_ltp": 26105.15,
+    "nifty_chg_pct": 1.0,
     "vix_ltp": 14.43,
-    "vix_chg_pct": -3.54,
+    "vix_chg_pct": -3.53,
     "fii_net_cr": 683.64,
     "dii_net_cr": 3344.6,
     "buy_adj": 6.0,
@@ -208,12 +208,12 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.67,
-      "brent_chg_pct": -0.24,
+      "brent_ltp": 89.92,
+      "brent_chg_pct": 0.03,
       "us10y_yield": 5.0,
       "us10y_bps_chg": -1.8,
-      "usdinr_ltp": 92.5,
-      "usdinr_chg_pct": -0.51,
+      "usdinr_ltp": 92.49,
+      "usdinr_chg_pct": -0.52,
       "nasdaq_chg_pct": -1.49,
       "sp500_chg_pct": -1.02,
       "macro_buy_adj": 0.0,
@@ -229,10 +229,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.7 (-0.2%) | US10Y 5.00% (-1.8bps) | USD/INR 92.50 (-0.51%) | Nasdaq -1.49%",
-      "updated_at": "11:06 AM IST"
+      "summary": "NEUTRAL | Brent $89.9 (+0.0%) | US10Y 5.00% (-1.8bps) | USD/INR 92.49 (-0.52%) | Nasdaq -1.49%",
+      "updated_at": "11:11 AM IST"
     },
-    "updated_at": "11:06 AM IST",
+    "updated_at": "11:11 AM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -241,8 +241,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 146,
+  "generation": 147,
   "last_evaluated_count": 6,
-  "last_updated": "2026-12-08 11:06 AM IST",
-  "learning_notes": "Gen #146 [WARM-UP 6/20 (parameters frozen at priors)] (6 real + 6 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2026-12-08 11:11 AM IST",
+  "learning_notes": "Gen #147 [WARM-UP 6/20 (parameters frozen at priors)] (6 real + 7 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
