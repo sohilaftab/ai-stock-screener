@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149735.41,
-  "available_cash": 45211.57,
-  "allocated_capital": 104523.84,
-  "total_realized_pnl": -264.59,
-  "total_taxes_paid": 158.48,
+  "current_equity": 149276.99,
+  "available_cash": 82070.99,
+  "allocated_capital": 67206.0,
+  "total_realized_pnl": -723.01,
+  "total_taxes_paid": 197.53,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (CHOLAFIN BUY, \u20b9-458 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (AXISBANK BUY, \u20b9-89 net): Failed due to gave back +\u20b9275 peak profit.",
     "MISTAKE AUTOPSY (KOTAKBANK BUY, \u20b9-199 net): Failed due to overbought entry RSI 72.0.",
     "MISTAKE AUTOPSY (HCLTECH BUY, \u20b9-299 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND]."
@@ -28,8 +29,8 @@
     },
     {
       "date": "2026-12-08",
-      "equity": 149735.41,
-      "pnl": 0
+      "equity": 149276.99,
+      "pnl": -458.42
     }
   ]
 }
