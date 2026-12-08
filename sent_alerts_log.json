@@ -728,5 +728,15 @@
     "price": 2609.83,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-08_ASIANPAINT_0952"
+  },
+  {
+    "timestamp_ist": "2026-12-08 11:07:06 IST",
+    "date": "2026-12-08",
+    "event": "EXIT",
+    "symbol": "CHOLAFIN",
+    "action": "BUY",
+    "price": 1757.07,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-08_CHOLAFIN_0947"
   }
 ]
