@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-07 10:46:43 IST",
     "date": "2026-12-07",
     "mode": "autonomous_cycle",
-    "symbol": "JSWSTEEL",
-    "signal": "WATCH",
-    "ltp": 1326.6,
-    "conviction": 10.0,
-    "sentiment": "NEUTRAL",
-    "headline": "No major news catalyst in the last 48 hours.",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-07 10:46:43 IST",
-    "date": "2026-12-07",
-    "mode": "autonomous_cycle",
     "symbol": "TITAN",
     "signal": "WATCH",
     "ltp": 4622.2,
@@ -5198,5 +5185,18 @@
     "headline": "Markets rise as IT stocks jump 4.6%, easing crude oil prices support rally",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-08 09:16:33 IST",
+    "date": "2026-12-08",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
