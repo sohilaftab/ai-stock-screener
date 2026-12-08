@@ -213,25 +213,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "BULL_TREND",
-    "nifty_ltp": 26061.5,
-    "nifty_chg_pct": 0.84,
-    "vix_ltp": 14.51,
-    "vix_chg_pct": -3.01,
+    "regime": "SIDEWAYS_CHOP",
+    "nifty_ltp": 26043.45,
+    "nifty_chg_pct": 0.77,
+    "vix_ltp": 14.48,
+    "vix_chg_pct": -3.21,
     "fii_net_cr": 683.64,
     "dii_net_cr": 3344.6,
-    "buy_adj": 6.0,
-    "short_adj": -6.0,
-    "size_multiplier": 1.0,
-    "sl_multiplier_adj": 1.0,
+    "buy_adj": -2.0,
+    "short_adj": -2.0,
+    "size_multiplier": 0.8,
+    "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.65,
-      "brent_chg_pct": -0.27,
-      "us10y_yield": 0.0,
-      "us10y_bps_chg": 0.0,
-      "usdinr_ltp": 92.55,
-      "usdinr_chg_pct": -0.45,
+      "brent_ltp": 89.61,
+      "brent_chg_pct": -0.31,
+      "us10y_yield": 5.0,
+      "us10y_bps_chg": -1.8,
+      "usdinr_ltp": 92.54,
+      "usdinr_chg_pct": -0.46,
       "nasdaq_chg_pct": -1.49,
       "sp500_chg_pct": -1.02,
       "macro_buy_adj": 0.0,
@@ -247,10 +247,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.7 (-0.3%) | US10Y 0.00% (+0.0bps) | USD/INR 92.55 (-0.45%) | Nasdaq -1.49%",
-      "updated_at": "12:01 PM IST"
+      "summary": "NEUTRAL | Brent $89.6 (-0.3%) | US10Y 5.00% (-1.8bps) | USD/INR 92.54 (-0.46%) | Nasdaq -1.49%",
+      "updated_at": "12:06 PM IST"
     },
-    "updated_at": "12:01 PM IST",
+    "updated_at": "12:06 PM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -259,8 +259,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 157,
+  "generation": 158,
   "last_evaluated_count": 7,
-  "last_updated": "2026-12-08 12:01 PM IST",
-  "learning_notes": "Gen #157 [WARM-UP 7/20 (parameters frozen at priors)] (7 real + 7 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-08 12:06 PM IST",
+  "learning_notes": "Gen #158 [WARM-UP 7/20 (parameters frozen at priors)] (7 real + 7 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
