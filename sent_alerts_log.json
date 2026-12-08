@@ -748,5 +748,15 @@
     "price": 2625.06,
     "status": "WIN (PROFIT LOCKED)",
     "dedupe_key": "EXIT::2026-12-08_ASIANPAINT_0952"
+  },
+  {
+    "timestamp_ist": "2026-12-08 14:11:58 IST",
+    "date": "2026-12-08",
+    "event": "EXIT",
+    "symbol": "TITAN",
+    "action": "BUY",
+    "price": 4801.64,
+    "status": "WIN (PROFIT LOCKED)",
+    "dedupe_key": "EXIT::2026-12-08_TITAN_0947"
   }
 ]
