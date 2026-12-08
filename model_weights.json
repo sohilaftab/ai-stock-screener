@@ -22,11 +22,11 @@
       "net_pnl_inr": -422.61
     },
     "NEWS_CATALYST": {
-      "alpha": 2.0,
+      "alpha": 2.4,
       "beta": 2.0,
-      "trades": 0,
-      "wins": 0,
-      "net_pnl_inr": 0.0
+      "trades": 1,
+      "wins": 1,
+      "net_pnl_inr": 161.35
     },
     "PREMARKET_GAP": {
       "alpha": 2.0,
@@ -45,12 +45,12 @@
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 4.05,
+      "weighted_wins": 5.05,
       "weighted_losses": 6.05,
       "sl_hits": 1,
-      "trades": 6,
+      "trades": 7,
       "sl_mult_adj": 1.0,
-      "score_adj": -2.0
+      "score_adj": -0.9
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -62,14 +62,14 @@
     }
   },
   "shadow_samples_learned": 7,
-  "ml_model_summary": "Collecting samples (13/60)",
+  "ml_model_summary": "Collecting samples (14/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 4,
-      "wins": 0,
-      "net_pnl_inr": -1044.97,
-      "score_adj": 0.0,
-      "win_rate": 0.0
+      "trades": 5,
+      "wins": 1,
+      "net_pnl_inr": -883.62,
+      "score_adj": -7.5,
+      "win_rate": 20.0
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
       "trades": 2,
@@ -121,11 +121,29 @@
       "losses": 1,
       "net_pnl_inr": -458.42,
       "win_rate": 0.0
+    },
+    "ASIANPAINT": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 161.35,
+      "win_rate": 100.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-08 11:21 AM IST",
+      "symbol": "ASIANPAINT",
+      "pnl_inr": 161.35,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BULL_TREND",
+      "arm": "NEWS_CATALYST",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "WINNING EDGE (ASIANPAINT BUY, +\u20b9161 net in 90m): Reinforced NEWS_CATALYST on MOMENTUM_MOVER [BULL_TREND]."
+    },
     {
       "timestamp": "2026-12-08 11:06 AM IST",
       "symbol": "CHOLAFIN",
@@ -196,10 +214,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 26097.5,
-    "nifty_chg_pct": 0.97,
-    "vix_ltp": 14.43,
-    "vix_chg_pct": -3.53,
+    "nifty_ltp": 26109.15,
+    "nifty_chg_pct": 1.02,
+    "vix_ltp": 14.44,
+    "vix_chg_pct": -3.46,
     "fii_net_cr": 683.64,
     "dii_net_cr": 3344.6,
     "buy_adj": 6.0,
@@ -208,12 +226,12 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 89.91,
-      "brent_chg_pct": 0.02,
+      "brent_ltp": 89.84,
+      "brent_chg_pct": -0.06,
       "us10y_yield": 5.0,
       "us10y_bps_chg": -1.8,
-      "usdinr_ltp": 92.5,
-      "usdinr_chg_pct": -0.5,
+      "usdinr_ltp": 92.54,
+      "usdinr_chg_pct": -0.46,
       "nasdaq_chg_pct": -1.49,
       "sp500_chg_pct": -1.02,
       "macro_buy_adj": 0.0,
@@ -229,10 +247,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $89.9 (+0.0%) | US10Y 5.00% (-1.8bps) | USD/INR 92.50 (-0.50%) | Nasdaq -1.49%",
-      "updated_at": "11:16 AM IST"
+      "summary": "NEUTRAL | Brent $89.8 (-0.1%) | US10Y 5.00% (-1.8bps) | USD/INR 92.54 (-0.46%) | Nasdaq -1.49%",
+      "updated_at": "11:21 AM IST"
     },
-    "updated_at": "11:16 AM IST",
+    "updated_at": "11:21 AM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
@@ -241,8 +259,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 148,
-  "last_evaluated_count": 6,
-  "last_updated": "2026-12-08 11:16 AM IST",
-  "learning_notes": "Gen #148 [WARM-UP 6/20 (parameters frozen at priors)] (6 real + 7 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "generation": 149,
+  "last_evaluated_count": 7,
+  "last_updated": "2026-12-08 11:21 AM IST",
+  "learning_notes": "Gen #149 [WARM-UP 7/20 (parameters frozen at priors)] (7 real + 7 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
