@@ -159,8 +159,9 @@
     "stop_loss": 2409.56,
     "conviction": 44.8,
     "skip_reason": "Conviction 44.8 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.938,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-08_HEROMOTOCO_2026-12-08T09:12:01.496931+05:30",
@@ -199,8 +200,9 @@
     "stop_loss": 5332.84,
     "conviction": 53.9,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.46), 15m MTF Bearish & falling VWAP (-0.09%)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 2.375,
+    "shadow_exit_reason": "T1"
   },
   {
     "shadow_id": "SHADOW_2026-12-08_DIXON_2026-12-08T09:47:22.529991+05:30",

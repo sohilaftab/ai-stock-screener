@@ -267,9 +267,9 @@
     "setup_id": "SHADOW_2026-12-08_MPHASIS_2026-12-08T09:12:01.496931+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-08T09:12:01.497001+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -1.938,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 1.48,
@@ -300,9 +300,9 @@
     "setup_id": "SHADOW_2026-12-08_HEROMOTOCO_2026-12-08T09:12:01.496931+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-08T09:12:01.499682+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": 2.375,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 1.3,
