@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-08 10:22:08 IST",
-    "date": "2026-12-08",
-    "mode": "autonomous_cycle",
-    "symbol": "NTPC",
-    "signal": "WATCH",
-    "ltp": 324.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "NTPC Stock And 2 AI Infrastructure Picks for Data Center Power Demand",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-08 10:27:04 IST",
     "date": "2026-12-08",
     "mode": "autonomous_cycle",
@@ -5198,5 +5185,18 @@
     "headline": "Pidilite Industries (NSE: PIDILITIND): Adhesives and Construction Chemicals",
     "decision": "RESEARCH_ONLY",
     "reason": "Low-win-rate session window"
+  },
+  {
+    "timestamp_ist": "2026-12-08 14:31:49 IST",
+    "date": "2026-12-08",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
