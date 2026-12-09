@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-08 14:26:52 IST",
     "date": "2026-12-08",
     "mode": "autonomous_cycle",
-    "symbol": "NTPC",
-    "signal": "WATCH",
-    "ltp": 322.45,
-    "conviction": 26.0,
-    "sentiment": "POSITIVE",
-    "headline": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude oil prices",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-08 14:26:52 IST",
-    "date": "2026-12-08",
-    "mode": "autonomous_cycle",
     "symbol": "ADANIENT",
     "signal": "WATCH",
     "ltp": 2569.0,
@@ -5198,5 +5185,18 @@
     "headline": "Defence Stocks Are Up Today: Shares of Bharat Forge, BEML and Data Patterns Rally Up to 12.5% After ₹15,000 Crore AMCA Project Win",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-09 11:31:43 IST",
+    "date": "2026-12-09",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
   }
 ]
