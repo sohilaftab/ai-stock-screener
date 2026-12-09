@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-08 10:47:15 IST",
     "date": "2026-12-08",
     "mode": "autonomous_cycle",
-    "symbol": "DIXON",
-    "signal": "WATCH",
-    "ltp": 13520.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Dixon Technologies Share Price Today with Sector Context",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.79), Heavy NSE ask wall (OBI -0.44)"
-  },
-  {
-    "timestamp_ist": "2026-12-08 10:47:15 IST",
-    "date": "2026-12-08",
-    "mode": "autonomous_cycle",
     "symbol": "M&M",
     "signal": "WATCH",
     "ltp": 3420.9,
@@ -5198,5 +5185,18 @@
     "headline": "Liqvd Digital India Nine Monthly results",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-09 09:16:26 IST",
+    "date": "2026-12-09",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
