@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-09 10:27:01 IST",
     "date": "2026-12-09",
     "mode": "autonomous_cycle",
-    "symbol": "TECHM",
-    "signal": "WATCH",
-    "ltp": 947.3,
-    "conviction": 40.4,
-    "sentiment": "POSITIVE",
-    "headline": "Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-09 10:27:01 IST",
-    "date": "2026-12-09",
-    "mode": "autonomous_cycle",
     "symbol": "M&M",
     "signal": "WATCH",
     "ltp": 3353.3,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-09 15:31:54 IST",
+    "date": "2026-12-09",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,736.43, Open=0, PF=0.75, ML=Collecting samples (25/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,736.43, Open=0, PF=0.75, ML=Collecting samples (25/60)."
   }
 ]
