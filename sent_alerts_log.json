@@ -798,5 +798,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-09"
+  },
+  {
+    "timestamp_ist": "2026-12-10 13:57:13 IST",
+    "date": "2026-12-10",
+    "event": "ENTRY",
+    "symbol": "DIXON",
+    "action": "SELL (SHORT)",
+    "price": 12553.4,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-10_DIXON_1357"
+  },
+  {
+    "timestamp_ist": "2026-12-10 13:57:14 IST",
+    "date": "2026-12-10",
+    "event": "ENTRY",
+    "symbol": "VBL",
+    "action": "SELL (SHORT)",
+    "price": 422.1,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-10_VBL_1357"
   }
 ]
