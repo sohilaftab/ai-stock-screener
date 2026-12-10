@@ -818,5 +818,15 @@
     "price": 422.1,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-10_VBL_1357"
+  },
+  {
+    "timestamp_ist": "2026-12-10 14:02:20 IST",
+    "date": "2026-12-10",
+    "event": "ENTRY",
+    "symbol": "BHARTIARTL",
+    "action": "SELL (SHORT)",
+    "price": 1994.8,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-10_BHARTIARTL_1402"
   }
 ]
