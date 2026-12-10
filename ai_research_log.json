@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-09 14:27:01 IST",
     "date": "2026-12-09",
     "mode": "autonomous_cycle",
-    "symbol": "TECHM",
-    "signal": "WATCH",
-    "ltp": 968.95,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-09 14:27:01 IST",
-    "date": "2026-12-09",
-    "mode": "autonomous_cycle",
     "symbol": "RELIANCE",
     "signal": "WATCH",
     "ltp": 1310.3,
@@ -5198,5 +5185,18 @@
     "headline": "Persistent Systems Share Price Today Near One-Year High",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-10 11:31:50 IST",
+    "date": "2026-12-10",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
   }
 ]
