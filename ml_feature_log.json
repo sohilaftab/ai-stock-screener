@@ -955,5 +955,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
     }
+  },
+  {
+    "setup_id": "2026-12-10_BHARTIARTL_1402",
+    "source_type": "REAL_TRADE",
+    "logged_iso": "2026-12-10T14:02:16.911716+05:30",
+    "label": null,
+    "sample_weight": 1.0,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": -1.0,
+      "rvol_normalized": 1.5,
+      "vol_accel_5m": 0.76,
+      "vwap_slope_pct": -0.031,
+      "mtf_15m_num": -1.0,
+      "orb_num": -1.0,
+      "clv": -0.833,
+      "rsi": 31.7,
+      "mansfield_rs": -3.08,
+      "sector_chg_pct": -1.12,
+      "sector_alpha": -0.73,
+      "delivery_pct": 67.56,
+      "obi_ratio": 0.147,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 14.46,
+      "fii_net_cr": 3412.23,
+      "brent_chg_pct": -2.37,
+      "us10y_bps_chg": -6.7,
+      "usdinr_chg_pct": 0.16,
+      "nasdaq_chg_pct": 0.16,
+      "is_expiry_num": 0.0,
+      "archetype": "MOMENTUM_MOVER",
+      "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
+    }
   }
 ]
