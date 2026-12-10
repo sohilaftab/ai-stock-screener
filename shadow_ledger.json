@@ -733,8 +733,9 @@
     "stop_loss": 203.82,
     "conviction": 49.7,
     "skip_reason": "Conviction 49.7 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.291,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-10_COFORGE_2026-12-10T13:57:04.745627+05:30",
@@ -773,8 +774,9 @@
     "stop_loss": 2285.0,
     "conviction": 41.3,
     "skip_reason": "Conviction 41.3 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.606,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-10_PERSISTENT_2026-12-10T14:06:51.823649+05:30",
@@ -813,8 +815,9 @@
     "stop_loss": 6430.3,
     "conviction": 51.3,
     "skip_reason": "Conviction 51.3 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.21,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-10_TRENT_2026-12-10T14:16:53.192552+05:30",
@@ -853,8 +856,9 @@
     "stop_loss": 3297.14,
     "conviction": 51.2,
     "skip_reason": "Conviction 51.2 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.32,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-10_HCLTECH_2026-12-10T14:21:57.186385+05:30",
@@ -893,7 +897,8 @@
     "stop_loss": 1597.11,
     "conviction": 46.3,
     "skip_reason": "Conviction 46.3 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.519,
+    "shadow_exit_reason": "NONE"
   }
 ]
