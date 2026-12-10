@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149736.43,
-  "available_cash": 117078.63,
-  "allocated_capital": 32657.8,
-  "total_realized_pnl": -263.57,
-  "total_taxes_paid": 269.35,
+  "current_equity": 149683.24,
+  "available_cash": 149683.24,
+  "allocated_capital": 0,
+  "total_realized_pnl": -316.76,
+  "total_taxes_paid": 302.92,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-54 net): Failed due to RELATIVE_STRENGTH_LEADER on HIGH_VOL_MIDCAP underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (CHOLAFIN BUY, \u20b9-458 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (AXISBANK BUY, \u20b9-89 net): Failed due to gave back +\u20b9275 peak profit.",
     "MISTAKE AUTOPSY (KOTAKBANK BUY, \u20b9-199 net): Failed due to overbought entry RSI 72.0.",
@@ -39,8 +40,8 @@
     },
     {
       "date": "2026-12-10",
-      "equity": 149736.43,
-      "pnl": 0
+      "equity": 149683.24,
+      "pnl": -53.19
     }
   ]
 }

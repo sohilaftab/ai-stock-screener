@@ -894,9 +894,9 @@
     "setup_id": "2026-12-10_DIXON_1357",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-10T13:57:07.982640+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.43,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.08,
@@ -927,7 +927,7 @@
     "setup_id": "2026-12-10_VBL_1357",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-10T13:57:07.997045+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 1.0,
     "pnl_pct": 0.0,
     "features": {
@@ -960,9 +960,9 @@
     "setup_id": "2026-12-10_BHARTIARTL_1402",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-10T14:02:16.911716+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.01,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.5,

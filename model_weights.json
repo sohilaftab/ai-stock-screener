@@ -36,33 +36,33 @@
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
-      "alpha": 2.94,
-      "beta": 4.344,
-      "trades": 4,
-      "wins": 1,
-      "net_pnl_inr": -300.4
+      "alpha": 3.74,
+      "beta": 4.744,
+      "trades": 7,
+      "wins": 3,
+      "net_pnl_inr": -353.59
     }
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 7.1,
+      "weighted_wins": 9.1,
       "weighted_losses": 9.9,
       "sl_hits": 2,
-      "trades": 8,
+      "trades": 10,
       "sl_mult_adj": 1.0,
-      "score_adj": -1.6
+      "score_adj": -0.4
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
-      "weighted_losses": 1.7,
+      "weighted_losses": 2.7,
       "sl_hits": 0,
-      "trades": 0,
+      "trades": 1,
       "sl_mult_adj": 1.0,
-      "score_adj": -2.6
+      "score_adj": -4.6
     }
   },
   "shadow_samples_learned": 22,
-  "ml_model_summary": "Collecting samples (30/60)",
+  "ml_model_summary": "Collecting samples (33/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 6,
@@ -72,11 +72,11 @@
       "win_rate": 33.3
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
-      "trades": 2,
-      "wins": 2,
-      "net_pnl_inr": 321.96,
-      "score_adj": 0.0,
-      "win_rate": 100.0
+      "trades": 5,
+      "wins": 4,
+      "net_pnl_inr": 268.77,
+      "score_adj": 7.5,
+      "win_rate": 80.0
     }
   },
   "ticker_memory": {
@@ -135,11 +135,65 @@
       "losses": 0,
       "net_pnl_inr": 161.35,
       "win_rate": 100.0
+    },
+    "DIXON": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -54.05,
+      "win_rate": 0.0
+    },
+    "VBL": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 0.11,
+      "win_rate": 100.0
+    },
+    "BHARTIARTL": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 0.75,
+      "win_rate": 100.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-10 03:16 PM IST",
+      "symbol": "BHARTIARTL",
+      "pnl_inr": 0.75,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "WINNING EDGE (BHARTIARTL SELL (SHORT), +\u20b91 net in 74m): Reinforced RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER [BEAR_TREND]."
+    },
+    {
+      "timestamp": "2026-12-10 03:16 PM IST",
+      "symbol": "VBL",
+      "pnl_inr": 0.11,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "WINNING EDGE (VBL SELL (SHORT), +\u20b90 net in 80m): Reinforced RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER [BEAR_TREND]."
+    },
+    {
+      "timestamp": "2026-12-10 03:16 PM IST",
+      "symbol": "DIXON",
+      "pnl_inr": -54.05,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "HIGH_VOL_MIDCAP",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-54 net): Failed due to RELATIVE_STRENGTH_LEADER on HIGH_VOL_MIDCAP underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND]."
+    },
     {
       "timestamp": "2026-12-08 02:11 PM IST",
       "symbol": "TITAN",
@@ -232,10 +286,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25738.95,
-    "nifty_chg_pct": -0.67,
-    "vix_ltp": 14.54,
-    "vix_chg_pct": 0.62,
+    "nifty_ltp": 25735.0,
+    "nifty_chg_pct": -0.68,
+    "vix_ltp": 14.48,
+    "vix_chg_pct": 0.22,
     "fii_net_cr": 3412.23,
     "dii_net_cr": -654.44,
     "buy_adj": -5.0,
@@ -248,8 +302,8 @@
       "brent_chg_pct": 0.31,
       "us10y_yield": 4.94,
       "us10y_bps_chg": -6.7,
-      "usdinr_ltp": 92.74,
-      "usdinr_chg_pct": 0.21,
+      "usdinr_ltp": 92.71,
+      "usdinr_chg_pct": 0.18,
       "nasdaq_chg_pct": 0.16,
       "sp500_chg_pct": 0.01,
       "macro_buy_adj": 0.0,
@@ -265,10 +319,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $90.0 (+0.3%) | US10Y 4.94% (-6.7bps) | USD/INR 92.74 (+0.21%) | Nasdaq +0.16%",
-      "updated_at": "03:11 PM IST"
+      "summary": "NEUTRAL | Brent $90.0 (+0.3%) | US10Y 4.94% (-6.7bps) | USD/INR 92.71 (+0.18%) | Nasdaq +0.16%",
+      "updated_at": "03:16 PM IST"
     },
-    "updated_at": "03:11 PM IST",
+    "updated_at": "03:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -277,8 +331,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 355,
-  "last_evaluated_count": 8,
-  "last_updated": "2026-12-10 03:11 PM IST",
-  "learning_notes": "Gen #355 [WARM-UP 8/20 (parameters frozen at priors)] (8 real + 22 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "generation": 356,
+  "last_evaluated_count": 11,
+  "last_updated": "2026-12-10 03:16 PM IST",
+  "learning_notes": "Gen #356 [WARM-UP 11/20 (parameters frozen at priors)] (11 real + 22 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
