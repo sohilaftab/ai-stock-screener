@@ -828,5 +828,35 @@
     "price": 1994.8,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-10_BHARTIARTL_1402"
+  },
+  {
+    "timestamp_ist": "2026-12-10 15:16:50 IST",
+    "date": "2026-12-10",
+    "event": "EXIT",
+    "symbol": "DIXON",
+    "action": "SELL (SHORT)",
+    "price": 12594.61,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-10_DIXON_1357"
+  },
+  {
+    "timestamp_ist": "2026-12-10 15:16:50 IST",
+    "date": "2026-12-10",
+    "event": "EXIT",
+    "symbol": "VBL",
+    "action": "SELL (SHORT)",
+    "price": 421.64,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-10_VBL_1357"
+  },
+  {
+    "timestamp_ist": "2026-12-10 15:16:51 IST",
+    "date": "2026-12-10",
+    "event": "EXIT",
+    "symbol": "BHARTIARTL",
+    "action": "SELL (SHORT)",
+    "price": 1992.69,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-10_BHARTIARTL_1402"
   }
 ]
