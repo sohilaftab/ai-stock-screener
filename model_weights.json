@@ -298,8 +298,8 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "RISK_OFF",
-      "brent_ltp": 88.46,
-      "brent_chg_pct": -1.38,
+      "brent_ltp": 88.5,
+      "brent_chg_pct": -1.34,
       "us10y_yield": 4.93,
       "us10y_bps_chg": -0.8,
       "usdinr_ltp": 92.66,
@@ -319,10 +319,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": -2.5
       },
-      "summary": "RISK_OFF | Brent $88.5 (-1.4%) | US10Y 4.93% (-0.8bps) | USD/INR 92.66 (+0.17%) | Nasdaq -3.03%",
-      "updated_at": "08:31 AM IST"
+      "summary": "RISK_OFF | Brent $88.5 (-1.3%) | US10Y 4.93% (-0.8bps) | USD/INR 92.66 (+0.17%) | Nasdaq -3.03%",
+      "updated_at": "08:33 AM IST"
     },
-    "updated_at": "08:32 AM IST",
+    "updated_at": "08:33 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
