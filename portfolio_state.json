@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149683.24,
-  "available_cash": 116038.65,
-  "allocated_capital": 33644.59,
-  "total_realized_pnl": -316.76,
-  "total_taxes_paid": 302.92,
+  "current_equity": 149754.37,
+  "available_cash": 149754.37,
+  "allocated_capital": 0,
+  "total_realized_pnl": -245.63,
+  "total_taxes_paid": 338.3,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (TMPV BUY, \u20b9-27 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ').",
     "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-54 net): Failed due to RELATIVE_STRENGTH_LEADER on HIGH_VOL_MIDCAP underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (CHOLAFIN BUY, \u20b9-458 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (AXISBANK BUY, \u20b9-89 net): Failed due to gave back +\u20b9275 peak profit.",
@@ -45,8 +46,8 @@
     },
     {
       "date": "2026-12-11",
-      "equity": 149683.24,
-      "pnl": 0
+      "equity": 149754.37,
+      "pnl": 71.13
     }
   ]
 }

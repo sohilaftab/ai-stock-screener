@@ -15,11 +15,11 @@
   "learned_max_hold_mins": 180.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 4.016,
-      "beta": 4.894,
-      "trades": 3,
-      "wins": 2,
-      "net_pnl_inr": -124.52
+      "alpha": 4.416,
+      "beta": 5.294,
+      "trades": 5,
+      "wins": 3,
+      "net_pnl_inr": -80.22
     },
     "NEWS_CATALYST": {
       "alpha": 2.4,
@@ -36,21 +36,21 @@
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
-      "alpha": 3.74,
+      "alpha": 4.14,
       "beta": 4.884,
-      "trades": 7,
-      "wins": 3,
-      "net_pnl_inr": -353.59
+      "trades": 8,
+      "wins": 4,
+      "net_pnl_inr": -326.76
     }
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 9.45,
-      "weighted_losses": 10.25,
+      "weighted_wins": 11.45,
+      "weighted_losses": 11.25,
       "sl_hits": 2,
-      "trades": 10,
+      "trades": 13,
       "sl_mult_adj": 1.0,
-      "score_adj": -0.4
+      "score_adj": 0.1
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -62,7 +62,7 @@
     }
   },
   "shadow_samples_learned": 24,
-  "ml_model_summary": "Collecting samples (35/60)",
+  "ml_model_summary": "Collecting samples (38/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 6,
@@ -72,11 +72,11 @@
       "win_rate": 33.3
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
-      "trades": 5,
-      "wins": 4,
-      "net_pnl_inr": 268.77,
-      "score_adj": 7.5,
-      "win_rate": 80.0
+      "trades": 8,
+      "wins": 6,
+      "net_pnl_inr": 339.9,
+      "score_adj": 6.2,
+      "win_rate": 75.0
     }
   },
   "ticker_memory": {
@@ -88,11 +88,11 @@
       "win_rate": 0.0
     },
     "AXISBANK": {
-      "trades": 1,
-      "wins": 0,
+      "trades": 2,
+      "wins": 1,
       "losses": 1,
-      "net_pnl_inr": -88.84,
-      "win_rate": 0.0
+      "net_pnl_inr": -62.01,
+      "win_rate": 50.0
     },
     "KOTAKBANK": {
       "trades": 1,
@@ -156,11 +156,58 @@
       "losses": 0,
       "net_pnl_inr": 0.75,
       "win_rate": 100.0
+    },
+    "BPCL": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 70.82,
+      "win_rate": 100.0
+    },
+    "TMPV": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -26.52,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-11 03:16 PM IST",
+      "symbol": "AXISBANK",
+      "pnl_inr": 26.83,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BULL_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "WINNING EDGE (AXISBANK BUY, +\u20b927 net in 100m): Reinforced RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER [BULL_TREND]."
+    },
+    {
+      "timestamp": "2026-12-11 03:16 PM IST",
+      "symbol": "TMPV",
+      "pnl_inr": -26.52,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BULL_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEGATIVE",
+      "lesson": "MISTAKE AUTOPSY (TMPV BUY, \u20b9-27 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ')."
+    },
+    {
+      "timestamp": "2026-12-11 03:16 PM IST",
+      "symbol": "BPCL",
+      "pnl_inr": 70.82,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BULL_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "WINNING EDGE (BPCL BUY, +\u20b971 net in 104m): Reinforced MOMENTUM_BREAKOUT on MOMENTUM_MOVER [BULL_TREND]."
+    },
     {
       "timestamp": "2026-12-10 03:16 PM IST",
       "symbol": "BHARTIARTL",
@@ -286,10 +333,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 25909.5,
-    "nifty_chg_pct": 0.73,
-    "vix_ltp": 14.77,
-    "vix_chg_pct": 1.76,
+    "nifty_ltp": 25914.6,
+    "nifty_chg_pct": 0.75,
+    "vix_ltp": 14.93,
+    "vix_chg_pct": 2.81,
     "fii_net_cr": 4985.56,
     "dii_net_cr": 3944.39,
     "buy_adj": 5.0,
@@ -298,12 +345,12 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "RISK_OFF",
-      "brent_ltp": 84.05,
-      "brent_chg_pct": -6.8,
+      "brent_ltp": 83.98,
+      "brent_chg_pct": -6.88,
       "us10y_yield": 4.93,
       "us10y_bps_chg": -0.8,
-      "usdinr_ltp": 92.48,
-      "usdinr_chg_pct": -0.02,
+      "usdinr_ltp": 92.51,
+      "usdinr_chg_pct": 0.01,
       "nasdaq_chg_pct": -3.03,
       "sp500_chg_pct": -2.91,
       "macro_buy_adj": -4.0,
@@ -319,10 +366,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": -2.5
       },
-      "summary": "RISK_OFF | Brent $84.1 (-6.8%) | US10Y 4.93% (-0.8bps) | USD/INR 92.48 (-0.02%) | Nasdaq -3.03%",
-      "updated_at": "03:11 PM IST"
+      "summary": "RISK_OFF | Brent $84.0 (-6.9%) | US10Y 4.93% (-0.8bps) | USD/INR 92.51 (+0.01%) | Nasdaq -3.03%",
+      "updated_at": "03:16 PM IST"
     },
-    "updated_at": "03:11 PM IST",
+    "updated_at": "03:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -331,8 +378,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 436,
-  "last_evaluated_count": 11,
-  "last_updated": "2026-12-11 03:11 PM IST",
-  "learning_notes": "Gen #436 [WARM-UP 11/20 (parameters frozen at priors)] (11 real + 24 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "generation": 437,
+  "last_evaluated_count": 14,
+  "last_updated": "2026-12-11 03:16 PM IST",
+  "learning_notes": "Gen #437 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 24 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
