@@ -1224,9 +1224,9 @@
     "setup_id": "SHADOW_2026-12-11_PERSISTENT_2026-12-11T13:41:51.732192+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-11T13:41:51.732265+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.075,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 0.78,
