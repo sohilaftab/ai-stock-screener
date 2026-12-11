@@ -908,5 +908,35 @@
     "price": 1459.02,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-11_AXISBANK_1336"
+  },
+  {
+    "timestamp_ist": "2026-12-11 15:16:46 IST",
+    "date": "2026-12-11",
+    "event": "EXIT",
+    "symbol": "BPCL",
+    "action": "BUY",
+    "price": 305.04,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-11_BPCL_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-11 15:16:46 IST",
+    "date": "2026-12-11",
+    "event": "EXIT",
+    "symbol": "TMPV",
+    "action": "BUY",
+    "price": 265.61,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-11_TMPV_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-11 15:16:47 IST",
+    "date": "2026-12-11",
+    "event": "EXIT",
+    "symbol": "AXISBANK",
+    "action": "BUY",
+    "price": 1464.97,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-11_AXISBANK_1336"
   }
 ]
