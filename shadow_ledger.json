@@ -1061,8 +1061,9 @@
     "stop_loss": 262.26,
     "conviction": 67.0,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-0.63% alpha), Heavy NSE ask wall (OBI -0.47)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.0,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-14_MPHASIS_2026-12-14T09:11:35.363152+05:30",
@@ -1101,8 +1102,9 @@
     "stop_loss": 2362.09,
     "conviction": 42.0,
     "skip_reason": "Bear Critic Veto: Bearish upper-wick rejection (CLV -0.78), 15m MTF Bearish & falling VWAP (-0.09%)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 1.025,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-14_ADANIENT_2026-12-14T09:11:35.363152+05:30",
@@ -1141,8 +1143,9 @@
     "stop_loss": 2442.05,
     "conviction": 49.3,
     "skip_reason": "Conviction 49.3 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.223,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-14_TVSMOTOR_2026-12-14T09:11:35.363152+05:30",
@@ -1181,8 +1184,9 @@
     "stop_loss": 4414.67,
     "conviction": 53.3,
     "skip_reason": "Bear Critic Veto: Lagging Nifty 50 (-2.67% alpha), Heavy NSE ask wall (OBI -0.50)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -2.504,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-14_BANKBARODA_2026-12-14T09:11:35.363152+05:30",
@@ -1221,7 +1225,8 @@
     "stop_loss": 296.67,
     "conviction": 40.6,
     "skip_reason": "Bear Critic Veto: Overbought RSI (74.6), Lagging Nifty 50 (-1.86% alpha), Heavy NSE ask wall (OBI -0.54)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.538,
+    "shadow_exit_reason": "SL"
   }
 ]
