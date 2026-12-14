@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-14 10:21:57 IST",
-    "date": "2026-12-14",
-    "mode": "autonomous_cycle",
-    "symbol": "ABB",
-    "signal": "WATCH",
-    "ltp": 7430.0,
-    "conviction": 10.0,
-    "sentiment": "NEUTRAL",
-    "headline": "No major news catalyst in the last 48 hours.",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-14 10:26:41 IST",
     "date": "2026-12-14",
     "mode": "autonomous_cycle",
@@ -5198,5 +5185,18 @@
     "headline": "State Bank of India (SBIN.NS) Stock Price, News, Quote & History",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-14 14:32:08 IST",
+    "date": "2026-12-14",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
