@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-15 10:27:11 IST",
     "date": "2026-12-15",
     "mode": "autonomous_cycle",
-    "symbol": "TMPV",
-    "signal": "WATCH",
-    "ltp": 260.8,
-    "conviction": 57.8,
-    "sentiment": "NEGATIVE",
-    "headline": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin Futures:",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-15 10:27:11 IST",
-    "date": "2026-12-15",
-    "mode": "autonomous_cycle",
     "symbol": "HAL",
     "signal": "WATCH",
     "ltp": 5418.5,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-15 15:32:02 IST",
+    "date": "2026-12-15",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,754.37, Open=0, PF=0.78, ML=Collecting samples (44/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,754.37, Open=0, PF=0.78, ML=Collecting samples (44/60)."
   }
 ]
