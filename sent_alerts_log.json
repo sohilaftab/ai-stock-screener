@@ -998,5 +998,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-15"
+  },
+  {
+    "timestamp_ist": "2026-12-16 09:46:58 IST",
+    "date": "2026-12-16",
+    "event": "ENTRY",
+    "symbol": "TRENT",
+    "action": "SELL (SHORT)",
+    "price": 3119.91,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-16_TRENT_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-16 09:46:59 IST",
+    "date": "2026-12-16",
+    "event": "ENTRY",
+    "symbol": "BANKBARODA",
+    "action": "SELL (SHORT)",
+    "price": 289.55,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-16_BANKBARODA_0946"
   }
 ]
