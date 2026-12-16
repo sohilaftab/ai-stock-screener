@@ -3,14 +3,16 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149734.27,
-  "available_cash": 98412.11,
-  "allocated_capital": 51322.16,
-  "total_realized_pnl": -265.73,
-  "total_taxes_paid": 362.49,
+  "current_equity": 149633.91,
+  "available_cash": 149633.91,
+  "allocated_capital": 0,
+  "total_realized_pnl": -366.09,
+  "total_taxes_paid": 416.69,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (INFY SELL (SHORT), \u20b9-62 net): Failed due to sudden POSITIVE news ('Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rule').",
+    "MISTAKE AUTOPSY (TCS SELL (SHORT), \u20b9-40 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (CANBK SELL (SHORT), \u20b9-16 net): Failed due to sudden POSITIVE news ('Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart - U').",
     "MISTAKE AUTOPSY (TRENT SELL (SHORT), \u20b9-38 net): Failed due to sudden POSITIVE news ('Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty ').",
     "MISTAKE AUTOPSY (TMPV BUY, \u20b9-27 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ').",
@@ -63,8 +65,8 @@
     },
     {
       "date": "2026-12-16",
-      "equity": 149734.27,
-      "pnl": -20.1
+      "equity": 149633.91,
+      "pnl": -120.46
     }
   ]
 }

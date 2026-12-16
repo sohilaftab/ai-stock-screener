@@ -1,25 +1,25 @@
 {
-  "volume_weight": 0.28,
-  "sentiment_weight": 0.28,
-  "premarket_weight": 0.22,
-  "momentum_weight": 0.22,
+  "volume_weight": 0.277,
+  "sentiment_weight": 0.282,
+  "premarket_weight": 0.223,
+  "momentum_weight": 0.218,
   "risk_per_trade_pct": 1.0,
   "min_conviction_threshold": 52.0,
-  "atr_sl_multiplier": 0.55,
-  "atr_tp_multiplier": 0.95,
-  "buy_rsi_ceiling": 72.0,
+  "atr_sl_multiplier": 0.52,
+  "atr_tp_multiplier": 0.85,
+  "buy_rsi_ceiling": 66.0,
   "short_rsi_floor": 28.0,
   "buy_bias_bonus": 0.0,
   "short_bias_bonus": 0.0,
   "max_profit_giveback_pct": 35.0,
-  "learned_max_hold_mins": 180.0,
+  "learned_max_hold_mins": 180.9,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 5.186,
-      "beta": 6.051,
-      "trades": 6,
+      "beta": 6.451,
+      "trades": 7,
       "wins": 4,
-      "net_pnl_inr": -46.73
+      "net_pnl_inr": -86.45
     },
     "NEWS_CATALYST": {
       "alpha": 2.4,
@@ -36,21 +36,21 @@
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
-      "alpha": 4.14,
-      "beta": 6.04,
-      "trades": 10,
-      "wins": 4,
-      "net_pnl_inr": -380.35
+      "alpha": 4.54,
+      "beta": 6.44,
+      "trades": 12,
+      "wins": 5,
+      "net_pnl_inr": -440.99
     }
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 13.15,
-      "weighted_losses": 14.65,
+      "weighted_wins": 14.15,
+      "weighted_losses": 16.65,
       "sl_hits": 4,
-      "trades": 16,
+      "trades": 19,
       "sl_mult_adj": 1.0,
-      "score_adj": -0.5
+      "score_adj": -0.8
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -62,7 +62,7 @@
     }
   },
   "shadow_samples_learned": 30,
-  "ml_model_summary": "Collecting samples (47/60)",
+  "ml_model_summary": "Collecting samples (50/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 9,
@@ -72,11 +72,11 @@
       "win_rate": 33.3
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
-      "trades": 8,
-      "wins": 6,
-      "net_pnl_inr": 339.9,
-      "score_adj": 6.2,
-      "win_rate": 75.0
+      "trades": 11,
+      "wins": 7,
+      "net_pnl_inr": 239.54,
+      "score_adj": 3.4,
+      "win_rate": 63.6
     }
   },
   "ticker_memory": {
@@ -184,11 +184,65 @@
       "losses": 1,
       "net_pnl_inr": -15.53,
       "win_rate": 0.0
+    },
+    "SBIN": {
+      "trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "net_pnl_inr": 1.19,
+      "win_rate": 100.0
+    },
+    "TCS": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -39.72,
+      "win_rate": 0.0
+    },
+    "INFY": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -61.83,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-16 03:16 PM IST",
+      "symbol": "INFY",
+      "pnl_inr": -61.83,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (INFY SELL (SHORT), \u20b9-62 net): Failed due to sudden POSITIVE news ('Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rule')."
+    },
+    {
+      "timestamp": "2026-12-16 03:16 PM IST",
+      "symbol": "TCS",
+      "pnl_inr": -39.72,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (TCS SELL (SHORT), \u20b9-40 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND]."
+    },
+    {
+      "timestamp": "2026-12-16 03:16 PM IST",
+      "symbol": "SBIN",
+      "pnl_inr": 1.19,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "WINNING EDGE (SBIN SELL (SHORT), +\u20b91 net in 104m): Reinforced RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER [BEAR_TREND]."
+    },
     {
       "timestamp": "2026-12-16 01:16 PM IST",
       "symbol": "CANBK",
@@ -380,10 +434,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25673.9,
-    "nifty_chg_pct": -1.02,
-    "vix_ltp": 14.53,
-    "vix_chg_pct": -2.96,
+    "nifty_ltp": 25658.9,
+    "nifty_chg_pct": -1.08,
+    "vix_ltp": 14.56,
+    "vix_chg_pct": -2.72,
     "fii_net_cr": 1068.2,
     "dii_net_cr": -2475.95,
     "buy_adj": -8.0,
@@ -392,31 +446,31 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 81.96,
-      "brent_chg_pct": -1.45,
+      "brent_ltp": 82.03,
+      "brent_chg_pct": -1.37,
       "us10y_yield": 4.86,
       "us10y_bps_chg": -2.4,
-      "usdinr_ltp": 92.08,
-      "usdinr_chg_pct": -0.11,
-      "nasdaq_chg_pct": 0.0,
-      "sp500_chg_pct": -1.15,
+      "usdinr_ltp": 92.06,
+      "usdinr_chg_pct": -0.13,
+      "nasdaq_chg_pct": -1.18,
+      "sp500_chg_pct": 0.0,
       "macro_buy_adj": 0.0,
       "macro_short_adj": 0.0,
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
-        "^CNXIT": 0.0,
+        "^CNXIT": -3.5,
         "^NSEBANK": 0.0,
         "^CNXPSUBANK": 0.0,
         "^CNXREALTY": 0.0,
         "^CNXAUTO": 0.0,
         "^CNXENERGY": 0.0,
         "^CNXPHARMA": 0.0,
-        "^CNXMETAL": -2.5
+        "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $82.0 (-1.5%) | US10Y 4.86% (-2.4bps) | USD/INR 92.08 (-0.11%) | Nasdaq +0.00%",
-      "updated_at": "03:11 PM IST"
+      "summary": "NEUTRAL | Brent $82.0 (-1.4%) | US10Y 4.86% (-2.4bps) | USD/INR 92.06 (-0.13%) | Nasdaq -1.18%",
+      "updated_at": "03:16 PM IST"
     },
-    "updated_at": "03:11 PM IST",
+    "updated_at": "03:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -425,8 +479,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 678,
-  "last_evaluated_count": 17,
-  "last_updated": "2026-12-16 03:11 PM IST",
-  "learning_notes": "Gen #678 [WARM-UP 17/20 (parameters frozen at priors)] (17 real + 30 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "generation": 679,
+  "last_evaluated_count": 20,
+  "last_updated": "2026-12-16 03:16 PM IST",
+  "learning_notes": "Gen #679 [LEARNING] (20 real + 30 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
