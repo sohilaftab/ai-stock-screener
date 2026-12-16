@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-15 10:46:45 IST",
-    "date": "2026-12-15",
-    "mode": "autonomous_cycle",
-    "symbol": "INFY",
-    "signal": "WATCH",
-    "ltp": 1175.2,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "India stocks lower at close of trade; Nifty 50 down 0.14%",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-15 10:51:53 IST",
     "date": "2026-12-15",
     "mode": "autonomous_cycle",
@@ -5198,5 +5185,18 @@
     "headline": "Indian Hotels Company Re-appoints Anupam Narayan as Independent Director for Second Term",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-16 09:16:39 IST",
+    "date": "2026-12-16",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
