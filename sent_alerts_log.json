@@ -1028,5 +1028,15 @@
     "price": 126.31,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-16_CANBK_0951"
+  },
+  {
+    "timestamp_ist": "2026-12-16 12:51:48 IST",
+    "date": "2026-12-16",
+    "event": "EXIT",
+    "symbol": "TRENT",
+    "action": "SELL (SHORT)",
+    "price": 3135.49,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-16_TRENT_0946"
   }
 ]
