@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-16 08:32:02 IST",
-    "date": "2026-12-16",
-    "mode": "morning_prep",
-    "symbol": "RELIANCE",
-    "signal": "WATCH",
-    "ltp": 1274.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Reliance Industries shares climb 3 percent as Jio Platforms sets IPO price band",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Pre-market research only (entries open at 09:15 IST)"
-  },
-  {
     "timestamp_ist": "2026-12-16 09:02:41 IST",
     "date": "2026-12-16",
     "mode": "premarket_research",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-16 12:56:30 IST",
+    "date": "2026-12-16",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
+  },
+  {
+    "timestamp_ist": "2026-12-16 13:01:59 IST",
     "date": "2026-12-16",
     "mode": "risk_gate",
     "symbol": "HEARTBEAT",
