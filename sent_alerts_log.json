@@ -1118,5 +1118,15 @@
     "price": 1123.69,
     "status": "INTRADAY SQUARE-OFF",
     "dedupe_key": "EXIT::2026-12-16_INFY_1337"
+  },
+  {
+    "timestamp_ist": "2026-12-16 15:32:01 IST",
+    "date": "2026-12-16",
+    "event": "EOD",
+    "symbol": "PORTFOLIO",
+    "action": "EOD_SUMMARY",
+    "price": 0.0,
+    "status": "EOD",
+    "dedupe_key": "EOD::2026-12-16"
   }
 ]
