@@ -37,20 +37,20 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 4.14,
-      "beta": 5.24,
-      "trades": 8,
+      "beta": 5.64,
+      "trades": 9,
       "wins": 4,
-      "net_pnl_inr": -326.76
+      "net_pnl_inr": -364.82
     }
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
       "weighted_wins": 12.15,
-      "weighted_losses": 12.65,
+      "weighted_losses": 13.65,
       "sl_hits": 4,
-      "trades": 13,
+      "trades": 14,
       "sl_mult_adj": 1.0,
-      "score_adj": -0.2
+      "score_adj": -0.6
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -62,14 +62,14 @@
     }
   },
   "shadow_samples_learned": 30,
-  "ml_model_summary": "Collecting samples (44/60)",
+  "ml_model_summary": "Collecting samples (45/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 6,
+      "trades": 7,
       "wins": 2,
-      "net_pnl_inr": -585.53,
-      "score_adj": -4.2,
-      "win_rate": 33.3
+      "net_pnl_inr": -623.59,
+      "score_adj": -5.4,
+      "win_rate": 28.6
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
       "trades": 8,
@@ -170,11 +170,29 @@
       "losses": 1,
       "net_pnl_inr": -26.52,
       "win_rate": 0.0
+    },
+    "TRENT": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -38.06,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-16 12:51 PM IST",
+      "symbol": "TRENT",
+      "pnl_inr": -38.06,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (TRENT SELL (SHORT), \u20b9-38 net): Failed due to sudden POSITIVE news ('Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty ')."
+    },
     {
       "timestamp": "2026-12-11 03:16 PM IST",
       "symbol": "AXISBANK",
@@ -333,10 +351,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25696.3,
-    "nifty_chg_pct": -0.94,
-    "vix_ltp": 14.62,
-    "vix_chg_pct": -2.35,
+    "nifty_ltp": 25685.45,
+    "nifty_chg_pct": -0.98,
+    "vix_ltp": 14.64,
+    "vix_chg_pct": -2.22,
     "fii_net_cr": 1068.2,
     "dii_net_cr": -2475.95,
     "buy_adj": -8.0,
@@ -345,8 +363,8 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 82.29,
-      "brent_chg_pct": -1.06,
+      "brent_ltp": 82.33,
+      "brent_chg_pct": -1.01,
       "us10y_yield": 4.86,
       "us10y_bps_chg": -2.4,
       "usdinr_ltp": 91.97,
@@ -366,10 +384,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": -2.5
       },
-      "summary": "NEUTRAL | Brent $82.3 (-1.1%) | US10Y 4.86% (-2.4bps) | USD/INR 91.97 (-0.23%) | Nasdaq -1.18%",
-      "updated_at": "12:46 PM IST"
+      "summary": "NEUTRAL | Brent $82.3 (-1.0%) | US10Y 4.86% (-2.4bps) | USD/INR 91.97 (-0.23%) | Nasdaq -1.18%",
+      "updated_at": "12:51 PM IST"
     },
-    "updated_at": "12:46 PM IST",
+    "updated_at": "12:51 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -378,8 +396,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 649,
-  "last_evaluated_count": 14,
-  "last_updated": "2026-12-16 12:46 PM IST",
-  "learning_notes": "Gen #649 [WARM-UP 14/20 (parameters frozen at priors)] (14 real + 30 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "generation": 650,
+  "last_evaluated_count": 15,
+  "last_updated": "2026-12-16 12:51 PM IST",
+  "learning_notes": "Gen #650 [WARM-UP 15/20 (parameters frozen at priors)] (15 real + 30 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }

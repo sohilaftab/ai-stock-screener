@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149754.37,
-  "available_cash": 126528.52,
-  "allocated_capital": 23225.85,
-  "total_realized_pnl": -245.63,
-  "total_taxes_paid": 338.3,
+  "current_equity": 149716.31,
+  "available_cash": 132730.28,
+  "allocated_capital": 16986.03,
+  "total_realized_pnl": -283.69,
+  "total_taxes_paid": 345.2,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (TRENT SELL (SHORT), \u20b9-38 net): Failed due to sudden POSITIVE news ('Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty ').",
     "MISTAKE AUTOPSY (TMPV BUY, \u20b9-27 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ').",
     "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-54 net): Failed due to RELATIVE_STRENGTH_LEADER on HIGH_VOL_MIDCAP underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (CHOLAFIN BUY, \u20b9-458 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
@@ -61,8 +62,8 @@
     },
     {
       "date": "2026-12-16",
-      "equity": 149754.37,
-      "pnl": 0
+      "equity": 149716.31,
+      "pnl": -38.06
     }
   ]
 }
