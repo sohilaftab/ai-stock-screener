@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-16 10:26:52 IST",
     "date": "2026-12-16",
     "mode": "autonomous_cycle",
-    "symbol": "WIPRO",
-    "signal": "WATCH",
-    "ltp": 192.03,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Infosys Share Price Falls Over 2% Intraday While Wipro and TCS Lead Recovery in IT Stocks",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-16 10:26:52 IST",
-    "date": "2026-12-16",
-    "mode": "autonomous_cycle",
     "symbol": "PERSISTENT",
     "signal": "WATCH",
     "ltp": 6300.5,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-16 15:31:57 IST",
+    "date": "2026-12-16",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,633.91, Open=0, PF=0.71, ML=Collecting samples (50/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,633.91, Open=0, PF=0.71, ML=Collecting samples (50/60)."
   }
 ]
