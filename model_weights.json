@@ -15,11 +15,11 @@
   "learned_max_hold_mins": 180.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
-      "alpha": 4.786,
+      "alpha": 5.186,
       "beta": 6.051,
-      "trades": 5,
-      "wins": 3,
-      "net_pnl_inr": -80.22
+      "trades": 6,
+      "wins": 4,
+      "net_pnl_inr": -46.73
     },
     "NEWS_CATALYST": {
       "alpha": 2.4,
@@ -37,20 +37,20 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 4.14,
-      "beta": 5.64,
-      "trades": 9,
+      "beta": 6.04,
+      "trades": 10,
       "wins": 4,
-      "net_pnl_inr": -364.82
+      "net_pnl_inr": -380.35
     }
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 12.15,
-      "weighted_losses": 13.65,
+      "weighted_wins": 13.15,
+      "weighted_losses": 14.65,
       "sl_hits": 4,
-      "trades": 14,
+      "trades": 16,
       "sl_mult_adj": 1.0,
-      "score_adj": -0.6
+      "score_adj": -0.5
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -62,14 +62,14 @@
     }
   },
   "shadow_samples_learned": 30,
-  "ml_model_summary": "Collecting samples (45/60)",
+  "ml_model_summary": "Collecting samples (47/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 7,
-      "wins": 2,
-      "net_pnl_inr": -623.59,
-      "score_adj": -5.4,
-      "win_rate": 28.6
+      "trades": 9,
+      "wins": 3,
+      "net_pnl_inr": -605.63,
+      "score_adj": -4.2,
+      "win_rate": 33.3
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
       "trades": 8,
@@ -109,10 +109,10 @@
       "win_rate": 100.0
     },
     "BANKBARODA": {
-      "trades": 1,
-      "wins": 1,
+      "trades": 2,
+      "wins": 2,
       "losses": 0,
-      "net_pnl_inr": 286.15,
+      "net_pnl_inr": 319.64,
       "win_rate": 100.0
     },
     "TITAN": {
@@ -177,11 +177,40 @@
       "losses": 1,
       "net_pnl_inr": -38.06,
       "win_rate": 0.0
+    },
+    "CANBK": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -15.53,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-16 01:16 PM IST",
+      "symbol": "CANBK",
+      "pnl_inr": -15.53,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (CANBK SELL (SHORT), \u20b9-16 net): Failed due to sudden POSITIVE news ('Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart - U')."
+    },
+    {
+      "timestamp": "2026-12-16 01:16 PM IST",
+      "symbol": "BANKBARODA",
+      "pnl_inr": 33.49,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "WINNING EDGE (BANKBARODA SELL (SHORT), +\u20b933 net in 210m): Reinforced MOMENTUM_BREAKOUT on MOMENTUM_MOVER [BEAR_TREND]."
+    },
     {
       "timestamp": "2026-12-16 12:51 PM IST",
       "symbol": "TRENT",
@@ -351,10 +380,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25724.3,
-    "nifty_chg_pct": -0.83,
-    "vix_ltp": 14.55,
-    "vix_chg_pct": -2.82,
+    "nifty_ltp": 25736.6,
+    "nifty_chg_pct": -0.78,
+    "vix_ltp": 14.51,
+    "vix_chg_pct": -3.07,
     "fii_net_cr": 1068.2,
     "dii_net_cr": -2475.95,
     "buy_adj": -8.0,
@@ -363,12 +392,12 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 82.42,
-      "brent_chg_pct": -0.9,
+      "brent_ltp": 82.28,
+      "brent_chg_pct": -1.07,
       "us10y_yield": 4.86,
       "us10y_bps_chg": -2.4,
       "usdinr_ltp": 91.96,
-      "usdinr_chg_pct": -0.25,
+      "usdinr_chg_pct": -0.24,
       "nasdaq_chg_pct": -1.18,
       "sp500_chg_pct": -1.15,
       "macro_buy_adj": 0.0,
@@ -384,10 +413,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": -2.5
       },
-      "summary": "NEUTRAL | Brent $82.4 (-0.9%) | US10Y 4.86% (-2.4bps) | USD/INR 91.96 (-0.25%) | Nasdaq -1.18%",
-      "updated_at": "01:11 PM IST"
+      "summary": "NEUTRAL | Brent $82.3 (-1.1%) | US10Y 4.86% (-2.4bps) | USD/INR 91.96 (-0.24%) | Nasdaq -1.18%",
+      "updated_at": "01:16 PM IST"
     },
-    "updated_at": "01:11 PM IST",
+    "updated_at": "01:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -396,8 +425,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 654,
-  "last_evaluated_count": 15,
-  "last_updated": "2026-12-16 01:11 PM IST",
-  "learning_notes": "Gen #654 [WARM-UP 15/20 (parameters frozen at priors)] (15 real + 30 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "generation": 655,
+  "last_evaluated_count": 17,
+  "last_updated": "2026-12-16 01:16 PM IST",
+  "learning_notes": "Gen #655 [WARM-UP 17/20 (parameters frozen at priors)] (17 real + 30 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }

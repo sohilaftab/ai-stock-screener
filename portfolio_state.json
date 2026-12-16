@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149716.31,
-  "available_cash": 132730.28,
-  "allocated_capital": 16986.03,
-  "total_realized_pnl": -283.69,
-  "total_taxes_paid": 345.2,
+  "current_equity": 149734.27,
+  "available_cash": 149734.27,
+  "allocated_capital": 0,
+  "total_realized_pnl": -265.73,
+  "total_taxes_paid": 362.49,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (CANBK SELL (SHORT), \u20b9-16 net): Failed due to sudden POSITIVE news ('Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart - U').",
     "MISTAKE AUTOPSY (TRENT SELL (SHORT), \u20b9-38 net): Failed due to sudden POSITIVE news ('Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty ').",
     "MISTAKE AUTOPSY (TMPV BUY, \u20b9-27 net): Failed due to sudden NEGATIVE news ('Tata Motors PV shares plunge 9% after Q2 results; brokerages cut ').",
     "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-54 net): Failed due to RELATIVE_STRENGTH_LEADER on HIGH_VOL_MIDCAP underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
@@ -62,8 +63,8 @@
     },
     {
       "date": "2026-12-16",
-      "equity": 149716.31,
-      "pnl": -38.06
+      "equity": 149734.27,
+      "pnl": -20.1
     }
   ]
 }

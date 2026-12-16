@@ -1488,9 +1488,9 @@
     "setup_id": "2026-12-16_BANKBARODA_0946",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-16T09:46:54.894323+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.4,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.41,
@@ -1521,9 +1521,9 @@
     "setup_id": "2026-12-16_CANBK_0951",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-16T09:51:43.540310+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.18,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.59,
