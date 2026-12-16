@@ -1058,5 +1058,25 @@
     "price": 126.41,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-16_CANBK_0951"
+  },
+  {
+    "timestamp_ist": "2026-12-16 13:32:22 IST",
+    "date": "2026-12-16",
+    "event": "ENTRY",
+    "symbol": "SBIN",
+    "action": "SELL (SHORT)",
+    "price": 1078.44,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-16_SBIN_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-16 13:32:22 IST",
+    "date": "2026-12-16",
+    "event": "ENTRY",
+    "symbol": "TCS",
+    "action": "SELL (SHORT)",
+    "price": 2573.0,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-16_TCS_1332"
   }
 ]
