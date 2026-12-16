@@ -1088,5 +1088,35 @@
     "price": 1120.12,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-16_INFY_1337"
+  },
+  {
+    "timestamp_ist": "2026-12-16 15:16:45 IST",
+    "date": "2026-12-16",
+    "event": "EXIT",
+    "symbol": "SBIN",
+    "action": "SELL (SHORT)",
+    "price": 1077.25,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-16_SBIN_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-16 15:16:46 IST",
+    "date": "2026-12-16",
+    "event": "EXIT",
+    "symbol": "TCS",
+    "action": "SELL (SHORT)",
+    "price": 2575.2,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-16_TCS_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-16 15:16:46 IST",
+    "date": "2026-12-16",
+    "event": "EXIT",
+    "symbol": "INFY",
+    "action": "SELL (SHORT)",
+    "price": 1123.69,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-16_INFY_1337"
   }
 ]
