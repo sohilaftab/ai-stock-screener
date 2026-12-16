@@ -1038,5 +1038,25 @@
     "price": 3135.49,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-16_TRENT_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-16 13:16:38 IST",
+    "date": "2026-12-16",
+    "event": "EXIT",
+    "symbol": "BANKBARODA",
+    "action": "SELL (SHORT)",
+    "price": 288.1,
+    "status": "WIN (PROFIT LOCKED)",
+    "dedupe_key": "EXIT::2026-12-16_BANKBARODA_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-16 13:16:39 IST",
+    "date": "2026-12-16",
+    "event": "EXIT",
+    "symbol": "CANBK",
+    "action": "SELL (SHORT)",
+    "price": 126.41,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-16_CANBK_0951"
   }
 ]
