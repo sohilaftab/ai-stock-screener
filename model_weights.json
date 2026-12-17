@@ -434,10 +434,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25544.0,
-    "nifty_chg_pct": -0.42,
-    "vix_ltp": 14.57,
-    "vix_chg_pct": -0.07,
+    "nifty_ltp": 25585.0,
+    "nifty_chg_pct": -0.26,
+    "vix_ltp": 14.51,
+    "vix_chg_pct": -0.51,
     "fii_net_cr": 1984.41,
     "dii_net_cr": -426.36,
     "buy_adj": -2.0,
@@ -468,9 +468,9 @@
         "^CNXMETAL": 2.0
       },
       "summary": "INFLATION_RATE_SHOCK | Brent $86.2 (+3.6%) | US10Y 4.89% (+5.6bps) | USD/INR 92.27 (+0.29%) | Nasdaq +1.48%",
-      "updated_at": "10:32 AM IST"
+      "updated_at": "10:36 AM IST"
     },
-    "updated_at": "10:32 AM IST",
+    "updated_at": "10:36 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -479,8 +479,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 702,
+  "generation": 703,
   "last_evaluated_count": 20,
-  "last_updated": "2026-12-17 10:32 AM IST",
-  "learning_notes": "Gen #702 [LEARNING] (20 real + 31 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-17 10:36 AM IST",
+  "learning_notes": "Gen #703 [LEARNING] (20 real + 31 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
