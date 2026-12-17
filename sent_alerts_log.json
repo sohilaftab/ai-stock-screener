@@ -1168,5 +1168,15 @@
     "price": 1111.02,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-17_INFY_0952"
+  },
+  {
+    "timestamp_ist": "2026-12-17 11:56:45 IST",
+    "date": "2026-12-17",
+    "event": "EXIT",
+    "symbol": "ITC",
+    "action": "SELL (SHORT)",
+    "price": 297.11,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-17_ITC_0946"
   }
 ]
