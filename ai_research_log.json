@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-17 09:02:26 IST",
     "date": "2026-12-17",
     "mode": "premarket_research",
-    "symbol": "TRENT",
-    "signal": "WATCH",
-    "ltp": 3154.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Trent among weaker Nifty constituents as retail shares fall",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Bear Critic Veto: Bullish lower-wick bounce (CLV +0.38), 15m MTF Bullish & rising VWAP (+0.10%)"
-  },
-  {
-    "timestamp_ist": "2026-12-17 09:02:26 IST",
-    "date": "2026-12-17",
-    "mode": "premarket_research",
     "symbol": "LT",
     "signal": "WATCH",
     "ltp": 4279.9,
@@ -5198,5 +5185,18 @@
     "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
     "decision": "HEARTBEAT",
     "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
+  },
+  {
+    "timestamp_ist": "2026-12-17 14:31:45 IST",
+    "date": "2026-12-17",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
