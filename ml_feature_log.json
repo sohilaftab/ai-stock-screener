@@ -1686,9 +1686,9 @@
     "setup_id": "SHADOW_2026-12-17_HDFCBANK_2026-12-17T09:46:54.242027+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-17T09:46:54.242120+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.815,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 0.9,
@@ -1719,9 +1719,9 @@
     "setup_id": "SHADOW_2026-12-17_INFY_2026-12-17T09:46:54.242027+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-17T09:46:54.245007+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.169,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 0.86,
