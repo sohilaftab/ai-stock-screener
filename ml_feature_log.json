@@ -1884,9 +1884,9 @@
     "setup_id": "SHADOW_2026-12-17_PIDILITIND_2026-12-17T10:12:04.572606+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-17T10:12:04.572693+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.38,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 0.75,
