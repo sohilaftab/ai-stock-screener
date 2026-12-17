@@ -1785,9 +1785,9 @@
     "setup_id": "2026-12-17_ITC_0946",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-17T09:46:57.662627+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -1.02,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 2.01,

@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149633.91,
-  "available_cash": 124769.66,
-  "allocated_capital": 24864.25,
-  "total_realized_pnl": -366.09,
-  "total_taxes_paid": 416.69,
+  "current_equity": 149540.41,
+  "available_cash": 133802.25,
+  "allocated_capital": 15738.16,
+  "total_realized_pnl": -459.59,
+  "total_taxes_paid": 425.87,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (ITC SELL (SHORT), \u20b9-94 net): Failed due to sudden POSITIVE news ('ITC Share Price Falls as ITC Infotech Acquires 11% Stake in Happi').",
     "MISTAKE AUTOPSY (INFY SELL (SHORT), \u20b9-62 net): Failed due to sudden POSITIVE news ('Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rule').",
     "MISTAKE AUTOPSY (TCS SELL (SHORT), \u20b9-40 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (CANBK SELL (SHORT), \u20b9-16 net): Failed due to sudden POSITIVE news ('Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart - U').",
@@ -70,8 +71,8 @@
     },
     {
       "date": "2026-12-17",
-      "equity": 149633.91,
-      "pnl": 0
+      "equity": 149540.41,
+      "pnl": -93.5
     }
   ]
 }
