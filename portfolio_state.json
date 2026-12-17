@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149480.21,
-  "available_cash": 140592.05,
-  "allocated_capital": 8888.16,
-  "total_realized_pnl": -519.79,
-  "total_taxes_paid": 433.25,
+  "current_equity": 149437.16,
+  "available_cash": 149437.16,
+  "allocated_capital": 0,
+  "total_realized_pnl": -562.84,
+  "total_taxes_paid": 442.22,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (INFY SELL (SHORT), \u20b9-43 net): Failed due to sudden POSITIVE news ('Infosys Share Price Falls: Fundamentals and Sector View - Univest').",
     "MISTAKE AUTOPSY (M&M SELL (SHORT), \u20b9-60 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (ITC SELL (SHORT), \u20b9-94 net): Failed due to sudden POSITIVE news ('ITC Share Price Falls as ITC Infotech Acquires 11% Stake in Happi').",
     "MISTAKE AUTOPSY (INFY SELL (SHORT), \u20b9-62 net): Failed due to sudden POSITIVE news ('Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rule').",
@@ -72,8 +73,8 @@
     },
     {
       "date": "2026-12-17",
-      "equity": 149480.21,
-      "pnl": -153.7
+      "equity": 149437.16,
+      "pnl": -196.75
     }
   ]
 }
