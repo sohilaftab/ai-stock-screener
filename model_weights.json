@@ -16,7 +16,7 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 5.186,
-      "beta": 6.451,
+      "beta": 6.817,
       "trades": 7,
       "wins": 4,
       "net_pnl_inr": -86.45
@@ -46,11 +46,11 @@
   "archetype_memory": {
     "MOMENTUM_MOVER": {
       "weighted_wins": 14.15,
-      "weighted_losses": 17.7,
-      "sl_hits": 4,
+      "weighted_losses": 18.05,
+      "sl_hits": 5,
       "trades": 19,
       "sl_mult_adj": 1.0,
-      "score_adj": -1.1
+      "score_adj": -1.2
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -61,8 +61,8 @@
       "score_adj": -4.6
     }
   },
-  "shadow_samples_learned": 33,
-  "ml_model_summary": "Collecting samples (53/60)",
+  "shadow_samples_learned": 34,
+  "ml_model_summary": "Collecting samples (54/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 9,
@@ -434,8 +434,8 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25577.25,
-    "nifty_chg_pct": -0.29,
+    "nifty_ltp": 25571.95,
+    "nifty_chg_pct": -0.31,
     "vix_ltp": 14.47,
     "vix_chg_pct": -0.79,
     "fii_net_cr": 1984.41,
@@ -446,12 +446,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 86.43,
-      "brent_chg_pct": 0.29,
+      "brent_ltp": 86.32,
+      "brent_chg_pct": 0.16,
       "us10y_yield": 4.89,
       "us10y_bps_chg": 5.6,
-      "usdinr_ltp": 92.22,
-      "usdinr_chg_pct": 0.23,
+      "usdinr_ltp": 92.19,
+      "usdinr_chg_pct": 0.2,
       "nasdaq_chg_pct": 1.48,
       "sp500_chg_pct": 1.17,
       "macro_buy_adj": 0.0,
@@ -467,10 +467,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 2.0
       },
-      "summary": "NEUTRAL | Brent $86.4 (+0.3%) | US10Y 4.89% (+5.6bps) | USD/INR 92.22 (+0.23%) | Nasdaq +1.48%",
-      "updated_at": "11:06 AM IST"
+      "summary": "NEUTRAL | Brent $86.3 (+0.2%) | US10Y 4.89% (+5.6bps) | USD/INR 92.19 (+0.20%) | Nasdaq +1.48%",
+      "updated_at": "11:11 AM IST"
     },
-    "updated_at": "11:06 AM IST",
+    "updated_at": "11:11 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -479,8 +479,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 709,
+  "generation": 710,
   "last_evaluated_count": 20,
-  "last_updated": "2026-12-17 11:06 AM IST",
-  "learning_notes": "Gen #709 [LEARNING] (20 real + 33 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-17 11:11 AM IST",
+  "learning_notes": "Gen #710 [LEARNING] (20 real + 34 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
