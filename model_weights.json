@@ -452,8 +452,8 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25644.65,
-    "nifty_chg_pct": -0.03,
+    "nifty_ltp": 25632.85,
+    "nifty_chg_pct": -0.07,
     "vix_ltp": 14.26,
     "vix_chg_pct": -2.19,
     "fii_net_cr": 1984.41,
@@ -464,19 +464,19 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 86.37,
-      "brent_chg_pct": 0.22,
+      "brent_ltp": 86.22,
+      "brent_chg_pct": 0.05,
       "us10y_yield": 4.89,
       "us10y_bps_chg": 5.6,
-      "usdinr_ltp": 92.17,
-      "usdinr_chg_pct": 0.17,
-      "nasdaq_chg_pct": 0.0,
+      "usdinr_ltp": 92.14,
+      "usdinr_chg_pct": 0.14,
+      "nasdaq_chg_pct": 1.48,
       "sp500_chg_pct": 1.17,
       "macro_buy_adj": 0.0,
       "macro_short_adj": 0.0,
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
-        "^CNXIT": 0.0,
+        "^CNXIT": 3.0,
         "^NSEBANK": 0.0,
         "^CNXPSUBANK": 0.0,
         "^CNXREALTY": 0.0,
@@ -485,10 +485,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 2.0
       },
-      "summary": "NEUTRAL | Brent $86.4 (+0.2%) | US10Y 4.89% (+5.6bps) | USD/INR 92.17 (+0.17%) | Nasdaq +0.00%",
-      "updated_at": "12:11 PM IST"
+      "summary": "NEUTRAL | Brent $86.2 (+0.0%) | US10Y 4.89% (+5.6bps) | USD/INR 92.14 (+0.14%) | Nasdaq +1.48%",
+      "updated_at": "12:16 PM IST"
     },
-    "updated_at": "12:11 PM IST",
+    "updated_at": "12:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -497,8 +497,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 722,
+  "generation": 723,
   "last_evaluated_count": 21,
-  "last_updated": "2026-12-17 12:11 PM IST",
-  "learning_notes": "Gen #722 [LEARNING] (21 real + 35 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-17 12:16 PM IST",
+  "learning_notes": "Gen #723 [LEARNING] (21 real + 35 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
