@@ -433,32 +433,32 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "BEAR_TREND",
-    "nifty_ltp": 25472.2,
-    "nifty_chg_pct": -0.7,
-    "vix_ltp": 14.76,
-    "vix_chg_pct": 1.22,
+    "regime": "SIDEWAYS_CHOP",
+    "nifty_ltp": 25515.4,
+    "nifty_chg_pct": -0.53,
+    "vix_ltp": 14.72,
+    "vix_chg_pct": 0.94,
     "fii_net_cr": 1984.41,
     "dii_net_cr": -426.36,
-    "buy_adj": -8.0,
-    "short_adj": 5.0,
-    "size_multiplier": 0.77,
-    "sl_multiplier_adj": 1.05,
+    "buy_adj": -2.0,
+    "short_adj": -3.0,
+    "size_multiplier": 0.72,
+    "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "INFLATION_RATE_SHOCK",
-      "brent_ltp": 86.4,
-      "brent_chg_pct": 3.88,
+      "brent_ltp": 86.43,
+      "brent_chg_pct": 3.92,
       "us10y_yield": 4.89,
       "us10y_bps_chg": 5.6,
-      "usdinr_ltp": 92.39,
-      "usdinr_chg_pct": 0.41,
-      "nasdaq_chg_pct": 0.0,
+      "usdinr_ltp": 92.36,
+      "usdinr_chg_pct": 0.38,
+      "nasdaq_chg_pct": 1.48,
       "sp500_chg_pct": 1.17,
       "macro_buy_adj": -3.0,
       "macro_short_adj": 2.0,
       "macro_size_multiplier": 0.9,
       "sector_macro_adjustments": {
-        "^CNXIT": 2.0,
+        "^CNXIT": 5.0,
         "^NSEBANK": -2.0,
         "^CNXPSUBANK": -2.0,
         "^CNXREALTY": -2.3,
@@ -467,10 +467,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 2.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $86.4 (+3.9%) | US10Y 4.89% (+5.6bps) | USD/INR 92.39 (+0.41%) | Nasdaq +0.00%",
-      "updated_at": "10:01 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $86.4 (+3.9%) | US10Y 4.89% (+5.6bps) | USD/INR 92.36 (+0.38%) | Nasdaq +1.48%",
+      "updated_at": "10:06 AM IST"
     },
-    "updated_at": "10:01 AM IST",
+    "updated_at": "10:06 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -479,8 +479,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 696,
+  "generation": 697,
   "last_evaluated_count": 20,
-  "last_updated": "2026-12-17 10:01 AM IST",
-  "learning_notes": "Gen #696 [LEARNING] (20 real + 31 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-17 10:06 AM IST",
+  "learning_notes": "Gen #697 [LEARNING] (20 real + 31 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
