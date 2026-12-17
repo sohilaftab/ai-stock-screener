@@ -1178,5 +1178,15 @@
     "price": 297.11,
     "status": "EARLY CUT (LOSS MINIMIZED)",
     "dedupe_key": "EXIT::2026-12-17_ITC_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-17 12:51:47 IST",
+    "date": "2026-12-17",
+    "event": "EXIT",
+    "symbol": "M&M",
+    "action": "SELL (SHORT)",
+    "price": 3451.41,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-17_M&M_0946"
   }
 ]
