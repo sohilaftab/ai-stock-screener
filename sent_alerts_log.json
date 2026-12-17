@@ -1158,5 +1158,15 @@
     "price": 294.39,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-17_ITC_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-17 09:52:15 IST",
+    "date": "2026-12-17",
+    "event": "ENTRY",
+    "symbol": "INFY",
+    "action": "SELL (SHORT)",
+    "price": 1111.02,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-17_INFY_0952"
   }
 ]
