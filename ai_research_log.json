@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-18 10:26:43 IST",
-    "date": "2026-12-18",
-    "mode": "autonomous_cycle",
-    "symbol": "KOTAKBANK",
-    "signal": "WATCH",
-    "ltp": 520.95,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Zee Business. . STOCK OF THE DAY \n\nBuy BSE Futures:\n\nSL 3925 Tgt 4025, 4075, 4150\nChanges in transaction charges is big positive\nBSE has shown competitive strength against NSE in F&O segment\n\n#StockOf",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-18 10:32:14 IST",
     "date": "2026-12-18",
     "mode": "autonomous_cycle",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-18 15:31:59 IST",
+    "date": "2026-12-18",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,389.01, Open=0, PF=0.6, ML=LightGBM | n=61 | WF AUC=0.53 | WF WR=27.8%.",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,389.01, Open=0, PF=0.6, ML=LightGBM | n=61 | WF AUC=0.53 | WF WR=27.8%."
+  },
+  {
+    "timestamp_ist": "2026-12-18 15:43:19 IST",
     "date": "2026-12-18",
     "mode": "eod",
     "symbol": "HEARTBEAT",
