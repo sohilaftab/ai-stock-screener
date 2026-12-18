@@ -1248,5 +1248,35 @@
     "price": 937.81,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-18_HINDALCO_1422"
+  },
+  {
+    "timestamp_ist": "2026-12-18 15:16:42 IST",
+    "date": "2026-12-18",
+    "event": "EXIT",
+    "symbol": "SUNPHARMA",
+    "action": "BUY",
+    "price": 2166.28,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-18_SUNPHARMA_1417"
+  },
+  {
+    "timestamp_ist": "2026-12-18 15:16:43 IST",
+    "date": "2026-12-18",
+    "event": "EXIT",
+    "symbol": "CIPLA",
+    "action": "BUY",
+    "price": 1584.09,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-18_CIPLA_1417"
+  },
+  {
+    "timestamp_ist": "2026-12-18 15:16:43 IST",
+    "date": "2026-12-18",
+    "event": "EXIT",
+    "symbol": "HINDALCO",
+    "action": "BUY",
+    "price": 938.04,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-18_HINDALCO_1422"
   }
 ]
