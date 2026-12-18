@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-17 09:52:11 IST",
     "date": "2026-12-17",
     "mode": "autonomous_cycle",
-    "symbol": "HDFCBANK",
-    "signal": "WATCH",
-    "ltp": 866.6,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Conviction 48.1 < 52.0"
-  },
-  {
-    "timestamp_ist": "2026-12-17 09:52:11 IST",
-    "date": "2026-12-17",
-    "mode": "autonomous_cycle",
     "symbol": "LT",
     "signal": "WATCH",
     "ltp": 4247.8,
@@ -5198,5 +5185,18 @@
     "headline": "Mohite Industries Nine Monthly Results, Nine Monthly Earnings for Mohite Industries",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-18 09:16:35 IST",
+    "date": "2026-12-18",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
