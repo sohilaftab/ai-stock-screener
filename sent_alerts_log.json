@@ -1238,5 +1238,15 @@
     "price": 1584.71,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-18_CIPLA_1417"
+  },
+  {
+    "timestamp_ist": "2026-12-18 14:22:14 IST",
+    "date": "2026-12-18",
+    "event": "ENTRY",
+    "symbol": "HINDALCO",
+    "action": "BUY",
+    "price": 937.81,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-18_HINDALCO_1422"
   }
 ]
