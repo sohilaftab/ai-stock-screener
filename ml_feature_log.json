@@ -1978,5 +1978,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
     }
+  },
+  {
+    "setup_id": "2026-12-18_HINDALCO_1422",
+    "source_type": "REAL_TRADE",
+    "logged_iso": "2026-12-18T14:22:11.104367+05:30",
+    "label": null,
+    "sample_weight": 1.0,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": 1.0,
+      "rvol_normalized": 1.32,
+      "vol_accel_5m": 1.09,
+      "vwap_slope_pct": 0.058,
+      "mtf_15m_num": 1.0,
+      "orb_num": 1.0,
+      "clv": 1.0,
+      "rsi": 53.6,
+      "mansfield_rs": 1.96,
+      "sector_chg_pct": 0.75,
+      "sector_alpha": 1.8,
+      "delivery_pct": 60.95,
+      "obi_ratio": 0.127,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 13.57,
+      "fii_net_cr": 1472.66,
+      "brent_chg_pct": -2.88,
+      "us10y_bps_chg": 7.6,
+      "usdinr_chg_pct": 0.41,
+      "nasdaq_chg_pct": 4.14,
+      "is_expiry_num": 0.0,
+      "archetype": "MOMENTUM_MOVER",
+      "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
+    }
   }
 ]
