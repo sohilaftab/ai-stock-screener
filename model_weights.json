@@ -1,9 +1,9 @@
 {
-  "volume_weight": 0.276,
-  "sentiment_weight": 0.285,
-  "premarket_weight": 0.227,
-  "momentum_weight": 0.212,
-  "risk_per_trade_pct": 0.9,
+  "volume_weight": 0.273,
+  "sentiment_weight": 0.288,
+  "premarket_weight": 0.23,
+  "momentum_weight": 0.209,
+  "risk_per_trade_pct": 0.83,
   "min_conviction_threshold": 52.0,
   "atr_sl_multiplier": 0.52,
   "atr_tp_multiplier": 0.85,
@@ -37,20 +37,20 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 4.54,
-      "beta": 7.224,
-      "trades": 13,
+      "beta": 8.424,
+      "trades": 16,
       "wins": 5,
-      "net_pnl_inr": -484.04
+      "net_pnl_inr": -532.19
     }
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
       "weighted_wins": 14.15,
-      "weighted_losses": 21.4,
+      "weighted_losses": 24.4,
       "sl_hits": 5,
-      "trades": 22,
+      "trades": 25,
       "sl_mult_adj": 1.0,
-      "score_adj": -2.0
+      "score_adj": -2.7
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -62,7 +62,7 @@
     }
   },
   "shadow_samples_learned": 35,
-  "ml_model_summary": "Collecting samples (58/60)",
+  "ml_model_summary": "LightGBM | n=61 | WF AUC=0.53 | WF WR=27.8%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 12,
@@ -72,11 +72,11 @@
       "win_rate": 25.0
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
-      "trades": 11,
+      "trades": 14,
       "wins": 7,
-      "net_pnl_inr": 239.54,
-      "score_adj": 3.4,
-      "win_rate": 63.6
+      "net_pnl_inr": 191.39,
+      "score_adj": 0.0,
+      "win_rate": 50.0
     }
   },
   "ticker_memory": {
@@ -219,11 +219,65 @@
       "losses": 1,
       "net_pnl_inr": -93.5,
       "win_rate": 0.0
+    },
+    "SUNPHARMA": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -18.36,
+      "win_rate": 0.0
+    },
+    "CIPLA": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -20.74,
+      "win_rate": 0.0
+    },
+    "HINDALCO": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -9.05,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-18 03:16 PM IST",
+      "symbol": "HINDALCO",
+      "pnl_inr": -9.05,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BULL_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (HINDALCO BUY, \u20b9-9 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in AFTERNOON_MOVE (13:30-15:00) [BULL_TREND]."
+    },
+    {
+      "timestamp": "2026-12-18 03:16 PM IST",
+      "symbol": "CIPLA",
+      "pnl_inr": -20.74,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BULL_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "POSITIVE",
+      "lesson": "MISTAKE AUTOPSY (CIPLA BUY, \u20b9-21 net): Failed due to overbought entry RSI 78.3."
+    },
+    {
+      "timestamp": "2026-12-18 03:16 PM IST",
+      "symbol": "SUNPHARMA",
+      "pnl_inr": -18.36,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BULL_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (SUNPHARMA BUY, \u20b9-18 net): Failed due to overbought entry RSI 71.3."
+    },
     {
       "timestamp": "2026-12-17 12:56 PM IST",
       "symbol": "INFY",
@@ -481,10 +535,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BULL_TREND",
-    "nifty_ltp": 25805.85,
+    "nifty_ltp": 25805.1,
     "nifty_chg_pct": 0.56,
-    "vix_ltp": 13.44,
-    "vix_chg_pct": -5.07,
+    "vix_ltp": 13.4,
+    "vix_chg_pct": -5.38,
     "fii_net_cr": 1472.66,
     "dii_net_cr": 1350.49,
     "buy_adj": 6.0,
@@ -493,12 +547,12 @@
     "sl_multiplier_adj": 1.0,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 86.72,
-      "brent_chg_pct": -3.28,
+      "brent_ltp": 86.81,
+      "brent_chg_pct": -3.18,
       "us10y_yield": 4.97,
       "us10y_bps_chg": 7.6,
-      "usdinr_ltp": 0.0,
-      "usdinr_chg_pct": 0.0,
+      "usdinr_ltp": 92.32,
+      "usdinr_chg_pct": 0.24,
       "nasdaq_chg_pct": 4.14,
       "sp500_chg_pct": 3.19,
       "macro_buy_adj": 0.0,
@@ -514,10 +568,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 2.0
       },
-      "summary": "NEUTRAL | Brent $86.7 (-3.3%) | US10Y 4.97% (+7.6bps) | USD/INR 0.00 (+0.00%) | Nasdaq +4.14%",
-      "updated_at": "03:11 PM IST"
+      "summary": "NEUTRAL | Brent $86.8 (-3.2%) | US10Y 4.97% (+7.6bps) | USD/INR 92.32 (+0.24%) | Nasdaq +4.14%",
+      "updated_at": "03:16 PM IST"
     },
-    "updated_at": "03:11 PM IST",
+    "updated_at": "03:16 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -526,8 +580,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 840,
-  "last_evaluated_count": 23,
-  "last_updated": "2026-12-18 03:11 PM IST",
-  "learning_notes": "Gen #840 [LEARNING] (23 real + 35 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "generation": 841,
+  "last_evaluated_count": 26,
+  "last_updated": "2026-12-18 03:16 PM IST",
+  "learning_notes": "Gen #841 [LEARNING] (26 real + 35 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
