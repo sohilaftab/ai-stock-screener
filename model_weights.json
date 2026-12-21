@@ -580,8 +580,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 868,
+  "generation": 869,
   "last_evaluated_count": 26,
-  "last_updated": "2026-12-21 10:46 AM IST",
-  "learning_notes": "Gen #868 [LEARNING] (26 real + 43 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-21 10:51 AM IST",
+  "learning_notes": "Gen #869 [LEARNING] (26 real + 43 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
