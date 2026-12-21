@@ -1799,8 +1799,9 @@
     "stop_loss": 2315.62,
     "conviction": 47.0,
     "skip_reason": "Bear Critic Veto: Bullish lower-wick bounce (CLV +0.46), Oversold RSI (3.5), Heavy NSE bid wall (OBI +0.52)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.075,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_DRREDDY_2026-12-21T09:47:04.630700+05:30",
@@ -1839,8 +1840,9 @@
     "stop_loss": 1363.93,
     "conviction": 59.7,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.644,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_VBL_2026-12-21T09:47:04.630700+05:30",
@@ -1879,8 +1881,9 @@
     "stop_loss": 435.37,
     "conviction": 68.3,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.482,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_PFC_2026-12-21T09:47:04.630700+05:30",
@@ -1919,8 +1922,9 @@
     "stop_loss": 312.68,
     "conviction": 63.3,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.265,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_CANBK_2026-12-21T09:47:04.630700+05:30",
@@ -1959,8 +1963,9 @@
     "stop_loss": 128.17,
     "conviction": 66.8,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.55,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_GAIL_2026-12-21T09:47:04.630700+05:30",
@@ -1999,8 +2004,9 @@
     "stop_loss": 189.39,
     "conviction": 66.6,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.189,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_SBIN_2026-12-21T09:47:04.630700+05:30",
@@ -2039,7 +2045,8 @@
     "stop_loss": 1108.29,
     "conviction": 61.8,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.377,
+    "shadow_exit_reason": "NONE"
   }
 ]
