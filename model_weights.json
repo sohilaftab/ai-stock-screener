@@ -37,7 +37,7 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 4.54,
-      "beta": 8.424,
+      "beta": 8.728,
       "trades": 16,
       "wins": 5,
       "net_pnl_inr": -532.19
@@ -46,8 +46,8 @@
   "archetype_memory": {
     "MOMENTUM_MOVER": {
       "weighted_wins": 14.15,
-      "weighted_losses": 24.4,
-      "sl_hits": 5,
+      "weighted_losses": 24.75,
+      "sl_hits": 6,
       "trades": 25,
       "sl_mult_adj": 1.0,
       "score_adj": -2.7
@@ -61,8 +61,8 @@
       "score_adj": -4.6
     }
   },
-  "shadow_samples_learned": 35,
-  "ml_model_summary": "LightGBM | n=61 | WF AUC=0.53 | WF WR=27.8%",
+  "shadow_samples_learned": 36,
+  "ml_model_summary": "LightGBM | n=62 | WF AUC=0.52 | WF WR=27.0%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 12,
@@ -580,8 +580,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 856,
+  "generation": 857,
   "last_evaluated_count": 26,
-  "last_updated": "2026-12-21 09:46 AM IST",
-  "learning_notes": "Gen #856 [LEARNING] (26 real + 35 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-21 09:51 AM IST",
+  "learning_notes": "Gen #857 [LEARNING] (26 real + 36 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }

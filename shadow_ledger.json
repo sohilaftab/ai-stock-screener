@@ -1471,8 +1471,9 @@
     "stop_loss": 1566.24,
     "conviction": 90.3,
     "skip_reason": "Bear Critic Veto: Chasing exhausted >2.1x ATR spike, Overbought RSI (78.9)",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.37,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-21_LUPIN_2026-12-21T09:12:07.785267+05:30",
