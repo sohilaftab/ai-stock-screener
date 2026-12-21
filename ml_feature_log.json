@@ -2572,5 +2572,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
     }
+  },
+  {
+    "setup_id": "2026-12-21_PNB_1337",
+    "source_type": "REAL_TRADE",
+    "logged_iso": "2026-12-21T13:37:22.886875+05:30",
+    "label": null,
+    "sample_weight": 1.0,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": -1.0,
+      "rvol_normalized": 0.77,
+      "vol_accel_5m": 0.41,
+      "vwap_slope_pct": -0.051,
+      "mtf_15m_num": -1.0,
+      "orb_num": -1.0,
+      "clv": -0.997,
+      "rsi": 39.6,
+      "mansfield_rs": -2.72,
+      "sector_chg_pct": -3.46,
+      "sector_alpha": -1.01,
+      "delivery_pct": 51.22,
+      "obi_ratio": -0.34,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 13.72,
+      "fii_net_cr": 4126.17,
+      "brent_chg_pct": -2.82,
+      "us10y_bps_chg": 0.8,
+      "usdinr_chg_pct": 0.11,
+      "nasdaq_chg_pct": 1.92,
+      "is_expiry_num": 0.0,
+      "archetype": "MOMENTUM_MOVER",
+      "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
+    }
   }
 ]
