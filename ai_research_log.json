@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-18 14:27:38 IST",
     "date": "2026-12-18",
     "mode": "autonomous_cycle",
-    "symbol": "HAL",
-    "signal": "BUY",
-    "ltp": 5523.0,
-    "conviction": 66.0,
-    "sentiment": "NEUTRAL",
-    "headline": "News feed unavailable.",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-18 14:27:38 IST",
-    "date": "2026-12-18",
-    "mode": "autonomous_cycle",
     "symbol": "LT",
     "signal": "WATCH",
     "ltp": 4342.1,
@@ -5198,5 +5185,18 @@
     "headline": "No major news catalyst in the last 48 hours.",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-21 11:32:00 IST",
+    "date": "2026-12-21",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
   }
 ]
