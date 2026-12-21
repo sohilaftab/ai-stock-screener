@@ -535,10 +535,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25549.8,
-    "nifty_chg_pct": -1.0,
+    "nifty_ltp": 25546.0,
+    "nifty_chg_pct": -1.02,
     "vix_ltp": 13.62,
-    "vix_chg_pct": 1.74,
+    "vix_chg_pct": 1.76,
     "fii_net_cr": 4126.17,
     "dii_net_cr": -150.79,
     "buy_adj": -2.0,
@@ -547,19 +547,19 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "RISK_ON",
-      "brent_ltp": 87.4,
-      "brent_chg_pct": -2.91,
+      "brent_ltp": 87.29,
+      "brent_chg_pct": -3.03,
       "us10y_yield": 4.98,
       "us10y_bps_chg": 0.8,
-      "usdinr_ltp": 92.37,
-      "usdinr_chg_pct": 0.08,
-      "nasdaq_chg_pct": 1.92,
+      "usdinr_ltp": 92.4,
+      "usdinr_chg_pct": 0.12,
+      "nasdaq_chg_pct": 0.0,
       "sp500_chg_pct": 1.46,
       "macro_buy_adj": 3.0,
       "macro_short_adj": -2.5,
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
-        "^CNXIT": 3.0,
+        "^CNXIT": 0.0,
         "^NSEBANK": 1.5,
         "^CNXPSUBANK": 1.5,
         "^CNXREALTY": 1.7,
@@ -568,10 +568,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 2.0
       },
-      "summary": "RISK_ON | Brent $87.4 (-2.9%) | US10Y 4.98% (+0.8bps) | USD/INR 92.37 (+0.08%) | Nasdaq +1.92%",
-      "updated_at": "02:36 PM IST"
+      "summary": "RISK_ON | Brent $87.3 (-3.0%) | US10Y 4.98% (+0.8bps) | USD/INR 92.40 (+0.12%) | Nasdaq +0.00%",
+      "updated_at": "02:41 PM IST"
     },
-    "updated_at": "02:36 PM IST",
+    "updated_at": "02:41 PM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -580,8 +580,8 @@
     },
     "fii_data_age_days": 3
   },
-  "generation": 914,
+  "generation": 915,
   "last_evaluated_count": 26,
-  "last_updated": "2026-12-21 02:36 PM IST",
-  "learning_notes": "Gen #914 [LEARNING] (26 real + 50 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-21 02:41 PM IST",
+  "learning_notes": "Gen #915 [LEARNING] (26 real + 50 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
