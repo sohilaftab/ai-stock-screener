@@ -12,6 +12,7 @@ import pandas as pd
 import streamlit as st
 
 from audit_dashboard_panel import render_audit_tab
+from swing_candidates import fetch_read_only_swing_candidates
 from trade_engine import AdaptiveTradeEngine
 
 # ==============================================================================
@@ -1121,3 +1122,29 @@ if st.session_state.get("auto_live_sync", True):
     render_live_app_synced()
 else:
     _render_dashboard_body()
+
+with t_watchlist:
+    st.divider()
+    with st.expander("BTST / 3-Day Swing Research Watchlist (Read-Only)", expanded=False):
+        st.caption("Read-only research watchlist ? does not execute trades or modify trade_engine.py state.")
+        col1, col2 = st.columns([3, 1])
+        with col1:
+            setup_filter = st.radio(
+                "Filter",
+                ["All", "BTST (1D)", "SWING (3D)"],
+                horizontal=True,
+                key="swing_watchlist_filter",
+            )
+        with col2:
+            if st.button("Refresh Watchlist", key="refresh_swing_watchlist"):
+                fetch_read_only_swing_candidates.clear()
+
+        swing_df, nifty_up = fetch_read_only_swing_candidates()
+        st.write(f"Nifty 50 Daily Trend (> EMA20): **{'BULLISH' if nifty_up else 'CAUTION / NON-BULLISH'}**")
+
+        if swing_df.empty:
+            st.info("No BTST or 3-day swing candidates meet the current daily filters.")
+        else:
+            if setup_filter != "All":
+                swing_df = swing_df[swing_df["Setup"].str.contains(setup_filter.split()[0], regex=False)]
+            st.dataframe(swing_df, use_container_width=True, hide_index=True)
