@@ -1,0 +1,92 @@
+﻿name: Weekly Rotation Research (Read-Only)
+
+on:
+  schedule:
+    # Sundays 11:30 UTC (17:00 IST) — ahead of Monday NSE open
+    - cron: "30 11 * * 0"
+  workflow_dispatch:
+    inputs:
+      period:
+        description: "Lookback period for yfinance daily bars"
+        required: true
+        default: "2y"
+      rebalance_days:
+        description: "Rebalance cadence in trading days"
+        required: true
+        default: "10"
+      top_k:
+        description: "Number of top ETF/equity slots"
+        required: true
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rotation-research-main
+  cancel-in-progress: true
+
+jobs:
+  research-report:
+    runs-on: ubuntu-latest
+    env:
+      PULSEAI_EXECUTION_MODE: "RESEARCH_ONLY"
+      PULSEAI_LIVE_TRADING_ENABLED: "false"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install research dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          pip install yfinance pandas numpy
+
+      - name: Guard against accidental trade_engine execution
+        run: |
+          python - <<'PY'
+          import pathlib
+          wf = pathlib.Path(".github/workflows/rotation_research.yml").read_text(encoding="utf-8")
+          forbidden = ["trade_engine.py", "manage_live_positions", "record_recommendations"]
+          hits = [tok for tok in forbidden if tok in wf]
+          assert not hits, f"Forbidden execution tokens in workflow: {hits}"
+          print("Execution guard OK: research-only workflow verified.")
+          PY
+
+      - name: Run 2-year NSE ETF & large-cap rotation sweep
+        run: |
+          PERIOD="${{ inputs.period || '2y' }}"
+          REBAL="${{ inputs.rebalance_days || '10' }}"
+          TOPK="${{ inputs.top_k || '2' }}"
+          python rotation_research.py --period "$PERIOD" --rebalance-days "$REBAL" --top-k "$TOPK" --out backtest_output
+
+      - name: Verify rotation_report.json schema and locked gate
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("backtest_output/rotation_report.json")
+          assert p.exists(), "rotation_report.json was not created"
+          data = json.loads(p.read_text(encoding="utf-8"))
+          for key in ("etf_rotation", "large_cap_delivery_rotation", "promotion_gate"):
+              assert key in data, f"Missing key: {key}"
+          print("ETF PF:", data["etf_rotation"]["promotion_gate"].get("profit_factor"))
+          print("Gate approved:", data["promotion_gate"].get("approved"))
+          PY
+
+      - name: Publish rotation_report.json to main (report only)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f backtest_output/rotation_report.json
+          if git diff --cached --quiet; then
+            echo "No changes to rotation_report.json; skipping commit."
+            exit 0
+          fi
+          git commit -m "chore(research): refresh rotation_report.json [skip ci]"
+          git push origin HEAD:main
