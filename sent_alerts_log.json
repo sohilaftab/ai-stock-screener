@@ -1438,5 +1438,15 @@
     "price": 301.91,
     "status": "INTRADAY SQUARE-OFF",
     "dedupe_key": "EXIT::2026-12-22_PFC_1336"
+  },
+  {
+    "timestamp_ist": "2026-12-22 15:30:51 IST",
+    "date": "2026-12-22",
+    "event": "EOD",
+    "symbol": "PORTFOLIO",
+    "action": "EOD_SUMMARY",
+    "price": 0.0,
+    "status": "EOD",
+    "dedupe_key": "EOD::2026-12-22"
   }
 ]
