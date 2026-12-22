@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-22 10:27:10 IST",
     "date": "2026-12-22",
     "mode": "autonomous_cycle",
-    "symbol": "MAZDOCK",
-    "signal": "WATCH",
-    "ltp": 1882.3,
-    "conviction": 10.0,
-    "sentiment": "NEUTRAL",
-    "headline": "No major news catalyst in the last 48 hours.",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Low-win-rate session window"
-  },
-  {
-    "timestamp_ist": "2026-12-22 10:27:10 IST",
-    "date": "2026-12-22",
-    "mode": "autonomous_cycle",
     "symbol": "BAJFINANCE",
     "signal": "WATCH",
     "ltp": 1073.5,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-22 15:30:48 IST",
+    "date": "2026-12-22",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.149,242.83, Open=0, PF=0.58, ML=LightGBM | n=97 | WF AUC=0.48 | WF WR=18.8%.",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.149,242.83, Open=0, PF=0.58, ML=LightGBM | n=97 | WF AUC=0.48 | WF WR=18.8%."
   }
 ]
