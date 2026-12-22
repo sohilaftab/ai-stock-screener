@@ -13,6 +13,7 @@ import streamlit as st
 
 from audit_dashboard_panel import render_audit_tab
 from swing_candidates import fetch_read_only_swing_candidates
+from quant_gates import live_execution_gate_status
 from trade_engine import AdaptiveTradeEngine
 
 # ==============================================================================
@@ -1148,3 +1149,28 @@ with t_watchlist:
             if setup_filter != "All":
                 swing_df = swing_df[swing_df["Setup"].str.contains(setup_filter.split()[0], regex=False)]
             st.dataframe(swing_df, use_container_width=True, hide_index=True)
+
+    with st.expander("Cross-Sectional ETF / Large-Cap Rotation (Qlib-Style Read-Only)", expanded=False):
+        gate_status = live_execution_gate_status()
+        st.caption(
+            f"Execution Gate: **{'OPEN' if gate_status['live_allowed'] else 'LOCKED (PAPER/RESEARCH ONLY)'}** "
+            f"({gate_status['reason']})"
+        )
+        report_file = Path("backtest_output/rotation_report.json")
+        if report_file.exists():
+            rot_report = json.loads(report_file.read_text(encoding="utf-8"))
+            c1, c2 = st.columns(2)
+            with c1:
+                st.markdown("**ETF Rotation (0.001% Sell STT)**")
+                st.json(rot_report.get("etf_rotation", {}).get("promotion_gate", {}))
+                etf_cands = pd.DataFrame(rot_report.get("etf_rotation", {}).get("latest_candidates", []))
+                if not etf_cands.empty:
+                    st.dataframe(etf_cands, use_container_width=True, hide_index=True)
+            with c2:
+                st.markdown("**Large-Cap Delivery Rotation**")
+                st.json(rot_report.get("large_cap_delivery_rotation", {}).get("promotion_gate", {}))
+                eq_cands = pd.DataFrame(rot_report.get("large_cap_delivery_rotation", {}).get("latest_candidates", []))
+                if not eq_cands.empty:
+                    st.dataframe(eq_cands, use_container_width=True, hide_index=True)
+        else:
+            st.info("Run `python rotation_research.py --period 2y` to generate the OOS rotation report.")
