@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-22 10:22:12 IST",
-    "date": "2026-12-22",
-    "mode": "autonomous_cycle",
-    "symbol": "PNB",
-    "signal": "WATCH",
-    "ltp": 139.24,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-22 10:27:10 IST",
     "date": "2026-12-22",
     "mode": "autonomous_cycle",
@@ -5198,5 +5185,18 @@
     "headline": "Motilal Oswal bets on this medtech stock to tap India's $32 billion opportunity, sees 25% upside",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-22 14:31:52 IST",
+    "date": "2026-12-22",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
