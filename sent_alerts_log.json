@@ -1418,5 +1418,25 @@
     "price": 123.16,
     "status": "EARLY CUT (LOSS MINIMIZED)",
     "dedupe_key": "EXIT::2026-12-22_CANBK_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-22 15:16:53 IST",
+    "date": "2026-12-22",
+    "event": "EXIT",
+    "symbol": "LUPIN",
+    "action": "SELL (SHORT)",
+    "price": 2145.0,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-22_LUPIN_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-22 15:16:53 IST",
+    "date": "2026-12-22",
+    "event": "EXIT",
+    "symbol": "PFC",
+    "action": "SELL (SHORT)",
+    "price": 301.91,
+    "status": "INTRADAY SQUARE-OFF",
+    "dedupe_key": "EXIT::2026-12-22_PFC_1336"
   }
 ]
