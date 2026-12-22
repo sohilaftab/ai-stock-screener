@@ -3,14 +3,15 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149482.02,
-  "available_cash": 120926.47,
-  "allocated_capital": 28555.55,
-  "total_realized_pnl": -517.98,
-  "total_taxes_paid": 523.07,
+  "current_equity": 149317.53,
+  "available_cash": 130830.71,
+  "allocated_capital": 18486.82,
+  "total_realized_pnl": -682.47,
+  "total_taxes_paid": 534.01,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (CANBK SELL (SHORT), \u20b9-164 net): Failed due to sudden POSITIVE news ('Canara Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV ').",
     "MISTAKE AUTOPSY (LUPIN SELL (SHORT), \u20b9-25 net): Failed due to sudden POSITIVE news ('Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra s').",
     "MISTAKE AUTOPSY (HINDALCO BUY, \u20b9-9 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in AFTERNOON_MOVE (13:30-15:00) [BULL_TREND].",
     "MISTAKE AUTOPSY (CIPLA BUY, \u20b9-21 net): Failed due to overbought entry RSI 78.3.",
@@ -92,8 +93,8 @@
     },
     {
       "date": "2026-12-22",
-      "equity": 149482.02,
-      "pnl": 0
+      "equity": 149317.53,
+      "pnl": -164.49
     }
   ]
 }
