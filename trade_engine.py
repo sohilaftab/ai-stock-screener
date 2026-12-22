@@ -76,8 +76,8 @@ class AdaptiveTradeEngine:
             return
         self.weights.update({
             "volume_weight": 0.28, "sentiment_weight": 0.28, "premarket_weight": 0.22, "momentum_weight": 0.22,
-            "atr_sl_multiplier": 0.45, "atr_tp_multiplier": 0.65, "max_profit_giveback_pct": 28.0,
-            "learned_max_hold_mins": 90.0, "min_conviction_threshold": 62.0, "buy_rsi_ceiling": 68.0,
+            "atr_sl_multiplier": 0.45, "atr_tp_multiplier": 0.65, "max_profit_giveback_pct": 25.0,
+            "learned_max_hold_mins": 60.0, "min_conviction_threshold": 62.0, "buy_rsi_ceiling": 68.0,
             "risk_per_trade_pct": 1.0, "buy_bias_bonus": 0.0, "short_bias_bonus": 0.0,
             "blacklisted_tickers": [], "preferred_tickers": [],
         })
@@ -1538,8 +1538,10 @@ class AdaptiveTradeEngine:
             exit_triggered, exit_status, raw_exit_price, exit_note = False, "", ltp, ""
 
             if bar_hit == "SL":
+                is_trail_win = (sl > entry * 1.001) if is_buy_side else (sl < entry * 0.999)
                 is_be = (sl >= entry) if is_buy_side else (sl <= entry)
-                exit_triggered, exit_status, raw_exit_price = True, ("BREAKEVEN EXIT" if is_be else "LOSS (SL HIT)"), float(barrier["exit_px"])
+                sl_label = "WIN (TRAILING SL)" if is_trail_win else ("BREAKEVEN EXIT" if is_be else "LOSS (SL HIT)")
+                exit_triggered, exit_status, raw_exit_price = True, sl_label, float(barrier["exit_px"])
                 exit_note = "Stop touched on 5m bars after entry" + (" (gapped through the stop)." if barrier.get("gap") else ".")
             elif stale_trade and force_eod_close and bar_hit != "T1":
                 stale_px = float(day_bars[-1]["close"]) if day_bars else ltp
@@ -1567,26 +1569,31 @@ class AdaptiveTradeEngine:
                 else:
                     exit_triggered, exit_status, raw_exit_price, exit_note = True, "WIN (TARGET HIT)", t1, "AI booked full target profit."
             elif (side == "BUY" and ltp <= sl) or (side.startswith("SELL") and ltp >= sl):
+                is_trail_win = (sl > entry * 1.001) if is_buy_side else (sl < entry * 0.999)
                 is_be = (sl >= entry) if side == "BUY" else (sl <= entry)
-                exit_triggered, exit_status, raw_exit_price, exit_note = True, ("BREAKEVEN EXIT" if is_be else "LOSS (SL HIT)"), worse_stop_fill(side == "BUY", sl, ltp), "Exited at dynamic Stop-Loss (filled at stop or worse)."
-            elif peak_pnl >= (risk_unit * qty * 0.55) and unrealized_inr > 0 and (((peak_pnl - unrealized_inr) / max(peak_pnl, 1.0)) * 100.0) >= min(giveback_limit_pct, 28.0):
+                sl_label = "WIN (TRAILING SL)" if is_trail_win else ("BREAKEVEN EXIT" if is_be else "LOSS (SL HIT)")
+                exit_triggered, exit_status, raw_exit_price, exit_note = True, sl_label, worse_stop_fill(side == "BUY", sl, ltp), "Exited at dynamic Trailing/Stop-Loss."
+            elif peak_pnl >= (risk_unit * qty * 0.40) and unrealized_inr > 0 and ((is_buy_side and ltp < vwap) or (not is_buy_side and ltp > vwap)):
+                exit_triggered, exit_status, raw_exit_price = True, "WIN (VWAP MOMENTUM LOCK)", ltp
+                exit_note = f"Locked profit after losing VWAP (₹{vwap}) from peak ₹{peak_pnl:,.0f}."
+            elif peak_pnl >= (risk_unit * qty * 0.50) and unrealized_inr > 0 and (((peak_pnl - unrealized_inr) / max(peak_pnl, 1.0)) * 100.0) >= min(giveback_limit_pct, 25.0):
                 giveback_pct = ((peak_pnl - unrealized_inr) / max(peak_pnl, 1.0)) * 100.0
                 exit_triggered, exit_status, raw_exit_price = True, "WIN (PROFIT LOCKED)", ltp
                 exit_note = f"AI locked profit after {giveback_pct:.0f}% pullback from peak ₹{peak_pnl:,.0f}."
             elif r_multiple <= -0.60 and ((side == "BUY" and ltp < vwap) or (side.startswith("SELL") and ltp > vwap)):
                 exit_triggered, exit_status, raw_exit_price, exit_note = True, "EARLY CUT (LOSS MINIMIZED)", ltp, f"Cut early against VWAP (₹{vwap})."
-            elif hold_mins >= min(max_hold_mins, 90.0) and r_multiple < 0.20:
+            elif hold_mins >= min(max_hold_mins, 60.0) and r_multiple < 0.20:
                 exit_triggered, exit_status, raw_exit_price, exit_note = True, "STAGNATION EXIT (AI TIMING)", ltp, f"Exited dead trade after {hold_mins:.0f}m ({r_multiple:+.2f}R)."
             else:
-                # Stepped Profit-Locking Trailing Stop-Loss (locks gains early like top NSE bots)
+                # Stepped Profit-Locking Trailing Stop-Loss (AI-trader style profit banking)
                 peak_r = (peak_pnl / max(risk_unit * qty, 1.0))
                 eff_r = max(r_multiple, peak_r)
                 desired_sl = None
                 if eff_r >= 1.15:
                     desired_sl = round(entry + (0.80 * risk_unit), 2) if is_buy_side else round(entry - (0.80 * risk_unit), 2)
                 elif eff_r >= 0.80:
-                    desired_sl = round(entry + (0.40 * risk_unit), 2) if is_buy_side else round(entry - (0.40 * risk_unit), 2)
-                elif eff_r >= 0.45:
+                    desired_sl = round(entry + (0.45 * risk_unit), 2) if is_buy_side else round(entry - (0.45 * risk_unit), 2)
+                elif eff_r >= 0.40:
                     # Breakeven + 0.25% buffer to cover NSE taxes & slippage
                     desired_sl = round(entry * 1.0025, 2) if is_buy_side else round(entry * 0.9975, 2)
                 if desired_sl is not None:
@@ -1750,7 +1757,7 @@ class AdaptiveTradeEngine:
 
             if "SL HIT" in status_str:
                 sl_hits += 1
-            elif "TARGET" in status_str or "PROFIT LOCKED" in status_str:
+            elif "TARGET" in status_str or "PROFIT LOCKED" in status_str or "TRAILING SL" in status_str or "MOMENTUM LOCK" in status_str:
                 target_hits += 1
 
             direction = 1.0 if pnl_inr > 0 else (-1.25 if pnl_inr < 0 else 0.0)
