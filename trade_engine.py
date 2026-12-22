@@ -40,7 +40,7 @@ MAX_SECTOR_EXPOSURE_PCT = 0.40
 
 # ---- Risk & learning controls (edit here) -------------------------------------------
 EARLIEST_ENTRY_MIN = 9 * 60 + 45          # wait for opening surge (09:15-09:45) to settle
-LATEST_ENTRY_MIN = 14 * 60 + 30           # no new entries after 14:30 IST (square-off is 15:15)
+LATEST_ENTRY_MIN = 14 * 60 + 0            # no new entries after 14:00 IST (need 75m+ runway before 15:15)
 MAX_ENTRIES_PER_DAY = 8
 MAX_ENTRIES_PER_CYCLE = 2                 # stagger entries instead of opening 5 at once
 MAX_SAME_SIDE_POSITIONS = 3               # cap one-directional (all-long / all-short) exposure
@@ -76,8 +76,8 @@ class AdaptiveTradeEngine:
             return
         self.weights.update({
             "volume_weight": 0.28, "sentiment_weight": 0.28, "premarket_weight": 0.22, "momentum_weight": 0.22,
-            "atr_sl_multiplier": 0.55, "atr_tp_multiplier": 0.95, "max_profit_giveback_pct": 35.0,
-            "learned_max_hold_mins": 180.0, "min_conviction_threshold": 52.0, "buy_rsi_ceiling": 72.0,
+            "atr_sl_multiplier": 0.45, "atr_tp_multiplier": 0.65, "max_profit_giveback_pct": 28.0,
+            "learned_max_hold_mins": 90.0, "min_conviction_threshold": 62.0, "buy_rsi_ceiling": 68.0,
             "risk_per_trade_pct": 1.0, "buy_bias_bonus": 0.0, "short_bias_bonus": 0.0,
             "blacklisted_tickers": [], "preferred_tickers": [],
         })
@@ -481,7 +481,7 @@ class AdaptiveTradeEngine:
         p = max(0.35, min(0.85, float(win_prob)))
         full_kelly = p - ((1.0 - p) / payoff_b)
         half_kelly = 0.5 * max(0.0, full_kelly)
-        return round(max(0.08, min(0.25, half_kelly)), 4), round(payoff_b, 2)
+        return round(max(0.15, min(0.25, half_kelly)), 4), round(payoff_b, 2)
 
     def _load_shadow_ledger(self):
         return safe_load_json(SHADOW_LEDGER_FILE, [], list, critical=False)
@@ -917,7 +917,7 @@ class AdaptiveTradeEngine:
         current_session = self._get_session_bucket()
         session_mem = self.weights.get("session_memory", {}).get(current_session, {})
         session_adj = float(session_mem.get("score_adj", 0.0))
-        session_blocked = session_mem.get("trades", 0) >= 4 and session_mem.get("win_rate", 50.0) < 30.0
+        session_blocked = False  # Use soft session_adj instead of permanent session deadlock
 
         candidate_syms = enriched_df["symbol"].tolist()
         mansfield_rs_map = self._batch_compute_mansfield_rs(candidate_syms)
@@ -1012,6 +1012,25 @@ class AdaptiveTradeEngine:
             if side.startswith("SELL") and lower_cp > 0 and ltp <= (lower_cp * 1.015):
                 continue
 
+            # Hard profit-edge filters: never chase overbought/oversold, extended VWAP, or counter-sector moves
+            if side == "BUY" and (rsi > 68.0 or rsi < 45.0):
+                continue
+            if side.startswith("SELL") and (rsi < 32.0 or rsi > 55.0):
+                continue
+            if side == "BUY" and (mtf_15m_trend != "BULLISH" or float(mansfield_rs_map.get(sym, 0.0)) < -0.5):
+                continue
+            if side.startswith("SELL") and (mtf_15m_trend != "BEARISH" or float(mansfield_rs_map.get(sym, 0.0)) > 0.5):
+                continue
+            if rvol_norm < 1.15:
+                continue
+            if (side == "BUY" and sec_chg_pct < -0.25) or (side.startswith("SELL") and sec_chg_pct > 0.25):
+                continue
+            atr_pct_day = (atr / ltp) * 100.0 if ltp > 0 else 2.0
+            if atr > 0 and abs(ltp - vwap) > (0.65 * atr):
+                continue
+            if abs(chg) > (1.35 * atr_pct_day):
+                continue
+
             archetype = self._classify_stock_archetype(ltp, atr)
             arch_stats = archetype_memory.get(archetype, {})
             arch_score_adj = float(arch_stats.get("score_adj", 0.0))
@@ -1033,7 +1052,7 @@ class AdaptiveTradeEngine:
 
             deliv_mult = 1.20 if delivery_pct >= 50.0 else (0.75 if (0 < delivery_pct < 22.0) else 1.0)
             accel_bonus = 8.0 if vol_accel_5m >= 1.5 else 0.0
-            vol_score = min(100.0, ((rvol_norm / 2.4) * 100.0 * deliv_mult) + accel_bonus)
+            vol_score = min(95.0, ((rvol_norm / 3.5) * 90.0 * deliv_mult) + accel_bonus)
 
             if (side == "BUY" and raw_sent == "POSITIVE") or (side.startswith("SELL") and raw_sent == "NEGATIVE"):
                 sent_score = 65.0 + (ai_conf * 35.0)
@@ -1100,10 +1119,13 @@ class AdaptiveTradeEngine:
                 1
             )
 
-            effective_sl_mult = base_atr_sl_mult * arch_sl_adj
-            intraday_risk_per_share = max(round(atr * effective_sl_mult, 2), round(ltp * 0.006, 2))
-            reward_1_per_share = round(intraday_risk_per_share * (atr_tp_mult / max(effective_sl_mult, 0.3)), 2)
-            reward_2_per_share = round(intraday_risk_per_share * ((atr_tp_mult + 1.0) / max(effective_sl_mult, 0.3)), 2)
+            mins_left = max(45.0, (15 * 60 + 15) - mins_now)
+            time_vol_scale = max(0.42, min(1.0, (mins_left / 330.0) ** 0.5))
+            intraday_atr = atr * time_vol_scale
+            effective_sl_mult = min(0.55, max(0.38, base_atr_sl_mult * arch_sl_adj))
+            intraday_risk_per_share = max(round(intraday_atr * effective_sl_mult, 2), round(ltp * 0.0045, 2))
+            reward_1_per_share = round(intraday_risk_per_share * 1.40, 2)
+            reward_2_per_share = round(intraday_risk_per_share * 2.40, 2)
 
             entry_price = round(ltp, 2)
             if side == "BUY":
@@ -1505,8 +1527,13 @@ class AdaptiveTradeEngine:
             stale_trade = trade.get("date") != today_str_live
             t_bars = bars_map.get(trade.get("trade_id") or sym) or []
             day_bars = [b for b in t_bars if b["date"] == trade.get("date")]
-            barrier = resolve_barrier_outcome(is_buy_side, day_bars, sl, t1) if day_bars else {"reason": "NONE", "exit_px": None}
+            barrier = resolve_barrier_outcome(is_buy_side, day_bars, sl, t1) if day_bars else {"reason": "NONE", "exit_px": None, "peak_favorable_px": None}
             bar_hit = barrier["reason"]
+            if barrier.get("peak_favorable_px") is not None:
+                bar_fav_pnl = ((float(barrier["peak_favorable_px"]) - entry) * qty) if is_buy_side else ((entry - float(barrier["peak_favorable_px"])) * qty)
+                if bar_fav_pnl > peak_pnl:
+                    peak_pnl = round(bar_fav_pnl, 2)
+                    trade["peak_pnl_inr"] = peak_pnl
 
             exit_triggered, exit_status, raw_exit_price, exit_note = False, "", ltp, ""
 
@@ -1542,18 +1569,31 @@ class AdaptiveTradeEngine:
             elif (side == "BUY" and ltp <= sl) or (side.startswith("SELL") and ltp >= sl):
                 is_be = (sl >= entry) if side == "BUY" else (sl <= entry)
                 exit_triggered, exit_status, raw_exit_price, exit_note = True, ("BREAKEVEN EXIT" if is_be else "LOSS (SL HIT)"), worse_stop_fill(side == "BUY", sl, ltp), "Exited at dynamic Stop-Loss (filled at stop or worse)."
-            elif peak_pnl >= (risk_unit * qty * 0.75) and unrealized_inr > 0:
-                giveback_pct = ((peak_pnl - unrealized_inr) / peak_pnl) * 100.0
-                if giveback_pct >= giveback_limit_pct:
-                    exit_triggered, exit_status, raw_exit_price = True, "WIN (PROFIT LOCKED)", ltp
-                    exit_note = f"AI locked profit after {giveback_pct:.0f}% pullback from peak ₹{peak_pnl:,.0f}."
-            elif r_multiple <= -0.65 and ((side == "BUY" and ltp < vwap) or (side.startswith("SELL") and ltp > vwap)):
+            elif peak_pnl >= (risk_unit * qty * 0.55) and unrealized_inr > 0 and (((peak_pnl - unrealized_inr) / max(peak_pnl, 1.0)) * 100.0) >= min(giveback_limit_pct, 28.0):
+                giveback_pct = ((peak_pnl - unrealized_inr) / max(peak_pnl, 1.0)) * 100.0
+                exit_triggered, exit_status, raw_exit_price = True, "WIN (PROFIT LOCKED)", ltp
+                exit_note = f"AI locked profit after {giveback_pct:.0f}% pullback from peak ₹{peak_pnl:,.0f}."
+            elif r_multiple <= -0.60 and ((side == "BUY" and ltp < vwap) or (side.startswith("SELL") and ltp > vwap)):
                 exit_triggered, exit_status, raw_exit_price, exit_note = True, "EARLY CUT (LOSS MINIMIZED)", ltp, f"Cut early against VWAP (₹{vwap})."
-            elif hold_mins >= max_hold_mins and unrealized_inr <= 0:
-                exit_triggered, exit_status, raw_exit_price, exit_note = True, "STAGNATION EXIT (AI TIMING)", ltp, f"Exited after {hold_mins:.0f}m without follow-through."
-            elif r_multiple >= 0.80 and ((side == "BUY" and sl < entry) or (side.startswith("SELL") and sl > entry)):
-                trade["stop_loss"] = entry
-                trade["trade_management_note"] = f"SL trailed to breakeven ₹{entry}."
+            elif hold_mins >= min(max_hold_mins, 90.0) and r_multiple < 0.20:
+                exit_triggered, exit_status, raw_exit_price, exit_note = True, "STAGNATION EXIT (AI TIMING)", ltp, f"Exited dead trade after {hold_mins:.0f}m ({r_multiple:+.2f}R)."
+            else:
+                # Stepped Profit-Locking Trailing Stop-Loss (locks gains early like top NSE bots)
+                peak_r = (peak_pnl / max(risk_unit * qty, 1.0))
+                eff_r = max(r_multiple, peak_r)
+                desired_sl = None
+                if eff_r >= 1.15:
+                    desired_sl = round(entry + (0.80 * risk_unit), 2) if is_buy_side else round(entry - (0.80 * risk_unit), 2)
+                elif eff_r >= 0.80:
+                    desired_sl = round(entry + (0.40 * risk_unit), 2) if is_buy_side else round(entry - (0.40 * risk_unit), 2)
+                elif eff_r >= 0.45:
+                    # Breakeven + 0.25% buffer to cover NSE taxes & slippage
+                    desired_sl = round(entry * 1.0025, 2) if is_buy_side else round(entry * 0.9975, 2)
+                if desired_sl is not None:
+                    improved = (desired_sl > sl) if is_buy_side else (desired_sl < sl)
+                    if improved:
+                        trade["stop_loss"] = desired_sl
+                        trade["trade_management_note"] = f"Trailing SL ratcheted to ₹{desired_sl} (Peak {eff_r:.2f}R)."
 
             if not exit_triggered:
                 # next cycle only needs bars from here on (skip the partial bar, avoid re-judging with moved levels)
@@ -1611,7 +1651,7 @@ class AdaptiveTradeEngine:
         arch_used = trade.get("archetype", "MOMENTUM_MOVER")
         hold_mins = float(trade.get("hold_minutes", 0.0))
 
-        news_ctx = pre_fetched_news or self._analyze_live_news_emotion(sym)
+        news_ctx = pre_fetched_news or {"emotion": "NEUTRAL", "top_headline": "Technical exit"}
         latest_headline = news_ctx.get("top_headline", "No new headline")
         latest_emotion = news_ctx.get("emotion", "NEUTRAL")
 
