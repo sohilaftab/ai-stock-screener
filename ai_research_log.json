@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-21 10:47:09 IST",
-    "date": "2026-12-21",
-    "mode": "autonomous_cycle",
-    "symbol": "VBL",
-    "signal": "WATCH",
-    "ltp": 428.85,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Milky Mist Dairy Food Limited Share Price - Live NSE: MILKYMIST Stock Price & Chart",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Low-win-rate session window"
-  },
-  {
     "timestamp_ist": "2026-12-21 10:52:00 IST",
     "date": "2026-12-21",
     "mode": "autonomous_cycle",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-22 09:16:39 IST",
+    "date": "2026-12-22",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-22 09:21:57 IST",
     "date": "2026-12-22",
     "mode": "manage_only",
     "symbol": "HEARTBEAT",
