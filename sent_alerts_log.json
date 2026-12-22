@@ -1408,5 +1408,15 @@
     "price": 300.74,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-22_PFC_1336"
+  },
+  {
+    "timestamp_ist": "2026-12-22 14:36:58 IST",
+    "date": "2026-12-22",
+    "event": "EXIT",
+    "symbol": "CANBK",
+    "action": "SELL (SHORT)",
+    "price": 123.16,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-22_CANBK_1332"
   }
 ]
