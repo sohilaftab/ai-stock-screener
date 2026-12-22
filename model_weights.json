@@ -589,24 +589,24 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25553.4,
+    "nifty_ltp": 25553.7,
     "nifty_chg_pct": -0.99,
     "vix_ltp": 13.62,
     "vix_chg_pct": 1.72,
-    "fii_net_cr": 0.0,
-    "dii_net_cr": 0.0,
-    "buy_adj": -8.0,
-    "short_adj": 6.0,
+    "fii_net_cr": -9429.67,
+    "dii_net_cr": 7654.64,
+    "buy_adj": -11.0,
+    "short_adj": 9.0,
     "size_multiplier": 0.85,
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 88.57,
-      "brent_chg_pct": -1.61,
+      "brent_ltp": 88.38,
+      "brent_chg_pct": -1.82,
       "us10y_yield": 5.01,
       "us10y_bps_chg": 3.1,
-      "usdinr_ltp": 92.3,
-      "usdinr_chg_pct": 0.01,
+      "usdinr_ltp": 92.42,
+      "usdinr_chg_pct": 0.13,
       "nasdaq_chg_pct": 0.52,
       "sp500_chg_pct": 0.66,
       "macro_buy_adj": 0.0,
@@ -622,20 +622,20 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $88.6 (-1.6%) | US10Y 5.01% (+3.1bps) | USD/INR 92.30 (+0.01%) | Nasdaq +0.52%",
-      "updated_at": "08:32 AM IST"
+      "summary": "NEUTRAL | Brent $88.4 (-1.8%) | US10Y 5.01% (+3.1bps) | USD/INR 92.42 (+0.13%) | Nasdaq +0.52%",
+      "updated_at": "09:02 AM IST"
     },
-    "updated_at": "08:32 AM IST",
+    "updated_at": "09:02 AM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": false,
       "is_expiry_day": true,
       "note": "Nifty weekly expiry day - expect index-linked volatility"
     },
-    "fii_data_age_days": null
+    "fii_data_age_days": 1
   },
-  "generation": 926,
+  "generation": 927,
   "last_evaluated_count": 29,
-  "last_updated": "2026-12-21 03:41 PM IST",
-  "learning_notes": "Gen #926 [LEARNING] (29 real + 50 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-22 09:01 AM IST",
+  "learning_notes": "Gen #927 [LEARNING] (29 real + 50 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
