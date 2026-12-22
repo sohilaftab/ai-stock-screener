@@ -2610,9 +2610,9 @@
     "setup_id": "SHADOW_2026-12-22_LUPIN_2026-12-22T09:46:52.999104+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-22T09:46:52.999170+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.634,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 7.53,
