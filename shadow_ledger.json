@@ -2126,8 +2126,9 @@
     "stop_loss": 306.26,
     "conviction": 65.8,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.348,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_JIOFIN_2026-12-22T09:46:52.999104+05:30",
@@ -2166,8 +2167,9 @@
     "stop_loss": 205.16,
     "conviction": 67.7,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.657,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_LODHA_2026-12-22T09:46:52.999104+05:30",
@@ -2206,8 +2208,9 @@
     "stop_loss": 1263.32,
     "conviction": 65.8,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.032,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_POLYCAB_2026-12-22T09:46:52.999104+05:30",
@@ -2246,8 +2249,9 @@
     "stop_loss": 7355.51,
     "conviction": 62.3,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.087,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_BAJAJFINSV_2026-12-22T09:46:52.999104+05:30",
@@ -2286,8 +2290,9 @@
     "stop_loss": 1849.74,
     "conviction": 59.3,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.163,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_COFORGE_2026-12-22T09:46:52.999104+05:30",
@@ -2326,8 +2331,9 @@
     "stop_loss": 2323.79,
     "conviction": 55.0,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.242,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_DLF_2026-12-22T09:46:52.999104+05:30",
@@ -2366,8 +2372,9 @@
     "stop_loss": 787.07,
     "conviction": 58.5,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.649,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_JSWSTEEL_2026-12-22T09:46:52.999104+05:30",
@@ -2406,8 +2413,9 @@
     "stop_loss": 1317.82,
     "conviction": 46.4,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.81,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_TMPV_2026-12-22T09:46:52.999104+05:30",
@@ -2446,8 +2454,9 @@
     "stop_loss": 252.53,
     "conviction": 65.0,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.349,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_VBL_2026-12-22T09:46:52.999104+05:30",
@@ -2486,8 +2495,9 @@
     "stop_loss": 435.14,
     "conviction": 49.3,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_WIN",
+    "shadow_pnl_pct": 0.347,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_KOTAKBANK_2026-12-22T09:46:52.999104+05:30",
@@ -2526,8 +2536,9 @@
     "stop_loss": 521.34,
     "conviction": 55.0,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.492,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_MAZDOCK_2026-12-22T09:46:52.999104+05:30",
@@ -2566,8 +2577,9 @@
     "stop_loss": 1897.23,
     "conviction": 60.5,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.178,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_BEL_2026-12-22T09:46:52.999104+05:30",
@@ -2606,8 +2618,9 @@
     "stop_loss": 427.22,
     "conviction": 43.7,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.32,
+    "shadow_exit_reason": "NONE"
   },
   {
     "shadow_id": "SHADOW_2026-12-22_CHOLAFIN_2026-12-22T09:46:52.999104+05:30",
@@ -2646,7 +2659,8 @@
     "stop_loss": 1748.43,
     "conviction": 54.0,
     "skip_reason": "Low-win-rate session window",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.163,
+    "shadow_exit_reason": "NONE"
   }
 ]

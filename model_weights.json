@@ -16,7 +16,7 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 5.326,
-      "beta": 9.817,
+      "beta": 11.3,
       "trades": 10,
       "wins": 4,
       "net_pnl_inr": -265.1
@@ -29,15 +29,15 @@
       "net_pnl_inr": 161.35
     },
     "PREMARKET_GAP": {
-      "alpha": 2.14,
-      "beta": 2.749,
+      "alpha": 2.28,
+      "beta": 2.934,
       "trades": 0,
       "wins": 0,
       "net_pnl_inr": 0.0
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 5.491,
-      "beta": 10.106,
+      "beta": 10.539,
       "trades": 18,
       "wins": 7,
       "net_pnl_inr": -414.23
@@ -45,12 +45,12 @@
   },
   "archetype_memory": {
     "MOMENTUM_MOVER": {
-      "weighted_wins": 16.85,
-      "weighted_losses": 29.95,
+      "weighted_wins": 17.2,
+      "weighted_losses": 34.5,
       "sl_hits": 10,
       "trades": 28,
       "sl_mult_adj": 1.0,
-      "score_adj": -2.8
+      "score_adj": -3.3
     },
     "HIGH_VOL_MIDCAP": {
       "weighted_wins": 1.0,
@@ -61,8 +61,8 @@
       "score_adj": -4.6
     }
   },
-  "shadow_samples_learned": 50,
-  "ml_model_summary": "LightGBM | n=79 | WF AUC=0.42 | WF WR=25.0%",
+  "shadow_samples_learned": 64,
+  "ml_model_summary": "LightGBM | n=93 | WF AUC=0.55 | WF WR=20.0%",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 12,
@@ -634,8 +634,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 951,
+  "generation": 952,
   "last_evaluated_count": 29,
-  "last_updated": "2026-12-22 11:01 AM IST",
-  "learning_notes": "Gen #951 [LEARNING] (29 real + 50 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
+  "last_updated": "2026-12-22 11:06 AM IST",
+  "learning_notes": "Gen #952 [LEARNING] (29 real + 64 shadow): Top Arm=NEWS_CATALYST (55%), Min Conv=52.0"
 }
