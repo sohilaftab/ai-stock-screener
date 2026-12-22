@@ -1398,5 +1398,15 @@
     "price": 121.31,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-22_CANBK_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-22 13:37:03 IST",
+    "date": "2026-12-22",
+    "event": "ENTRY",
+    "symbol": "PFC",
+    "action": "SELL (SHORT)",
+    "price": 300.74,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-22_PFC_1336"
   }
 ]
