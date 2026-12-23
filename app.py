@@ -12,15 +12,15 @@ import pandas as pd
 import streamlit as st
 
 from audit_dashboard_panel import render_audit_tab
-from swing_candidates import fetch_read_only_swing_candidates
 from quant_gates import live_execution_gate_status
+from swing_candidates import fetch_read_only_swing_candidates
 from trade_engine import AdaptiveTradeEngine
 
 # ==============================================================================
-# PAGE CONFIGURATION & ENTERPRISE THEME
+# PAGE CONFIGURATION & CALM ENTERPRISE THEME
 # ==============================================================================
 st.set_page_config(
-    page_title="PulseAI – Enterprise NSE Intraday Terminal",
+    page_title="PulseAI — Calm NSE Research Terminal",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -32,36 +32,39 @@ DEFAULT_REPO = "sohilaftab/ai-stock-screener"
 
 ENTERPRISE_CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-    --bg-canvas: #090D16;
-    --bg-surface: #111827;
-    --bg-elevated: #161F30;
-    --border-subtle: #1F2937;
-    --border-strong: #334155;
-    --text-primary: #F3F4F6;
-    --text-secondary: #94A3B8;
-    --accent-sky: #38BDF8;
-    --accent-emerald: #10B981;
-    --accent-rose: #F43F5E;
-    --accent-amber: #F59E0B;
+    --bg-canvas: #0B111B;
+    --bg-surface: #121B2A;
+    --bg-elevated: #172234;
+    --border-subtle: rgba(148, 163, 184, 0.14);
+    --border-strong: rgba(148, 163, 184, 0.28);
+    --text-primary: #E6EDF5;
+    --text-secondary: #8FA1B8;
+    --accent-teal: #2DD4BF;
+    --accent-sky: #60A5FA;
+    --accent-rose: #F87171;
+    --accent-amber: #FBBF24;
 }
 
 html, body, [class*="css"] {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: var(--bg-canvas);
     color: var(--text-primary);
 }
 
 .stApp {
-    background-color: var(--bg-canvas);
+    background:
+        radial-gradient(circle at 12% 0%, rgba(45, 212, 191, 0.05), transparent 36%),
+        radial-gradient(circle at 88% 0%, rgba(96, 165, 250, 0.06), transparent 40%),
+        var(--bg-canvas);
 }
 
 .block-container {
-    padding-top: 1.25rem !important;
-    padding-bottom: 2.5rem !important;
-    max-width: 1560px !important;
+    padding-top: 1.35rem !important;
+    padding-bottom: 2.75rem !important;
+    max-width: 1520px !important;
 }
 
 .mono, code, pre {
@@ -69,92 +72,97 @@ html, body, [class*="css"] {
     font-variant-numeric: tabular-nums;
 }
 
-/* Institutional Top Header */
+/* Header & Posture Bar */
 .pulse-header {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: 1rem 1.25rem;
-    background: linear-gradient(180deg, #111827 0%, #0D1320 100%);
+    padding: 1.15rem 1.4rem;
+    background: linear-gradient(180deg, rgba(18, 27, 42, 0.96) 0%, rgba(13, 20, 32, 0.96) 100%);
     border: 1px solid var(--border-subtle);
-    border-radius: 12px;
-    margin-bottom: 0.75rem;
+    border-radius: 16px;
+    margin-bottom: 0.7rem;
 }
 
 .pulse-brand {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.85rem;
 }
 
 .pulse-logo {
-    width: 38px;
-    height: 38px;
-    border-radius: 10px;
-    background: linear-gradient(135deg, #0EA5E9 0%, #4F46E5 100%);
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(45, 212, 191, 0.22), rgba(96, 165, 250, 0.25));
+    border: 1px solid rgba(45, 212, 191, 0.35);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.15rem;
-    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.25);
 }
 
 .pulse-title {
-    font-size: 1.15rem;
+    font-size: 1.18rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    color: #FFFFFF;
+    color: #F8FAFC;
     margin: 0;
 }
 
 .pulse-subtitle {
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: var(--text-secondary);
-    margin: 0.1rem 0 0 0;
+    margin: 0.15rem 0 0 0;
 }
 
 .pill-badge {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    padding: 0.22rem 0.6rem;
-    border-radius: 9999px;
+    padding: 0.28rem 0.72rem;
+    border-radius: 999px;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
+    font-size: 0.72rem;
+    font-weight: 500;
     border: 1px solid var(--border-strong);
-    background: rgba(30, 41, 59, 0.7);
-    color: #E2E8F0;
+    background: rgba(23, 34, 52, 0.85);
+    color: #DCE6F2;
 }
 
 .pill-live {
-    border-color: rgba(16, 185, 129, 0.35);
-    background: rgba(16, 185, 129, 0.12);
-    color: #34D399;
+    border-color: rgba(45, 212, 191, 0.35);
+    background: rgba(45, 212, 191, 0.12);
+    color: #5EEAD4;
 }
 
 .pill-closed {
-    border-color: rgba(148, 163, 184, 0.3);
-    background: rgba(148, 163, 184, 0.1);
-    color: #CBD5E1;
+    border-color: rgba(148, 163, 184, 0.22);
+    background: rgba(148, 163, 184, 0.08);
+    color: #B6C3D4;
 }
 
-/* Macro Tape */
+.pill-guard {
+    border-color: rgba(251, 191, 36, 0.32);
+    background: rgba(251, 191, 36, 0.11);
+    color: #FCD34D;
+}
+
+/* Macro Strip */
 .macro-tape {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem 1.5rem;
-    padding: 0.65rem 1.15rem;
+    padding: 0.72rem 1.2rem;
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
-    border-radius: 10px;
-    margin-bottom: 1rem;
-    font-size: 0.78rem;
+    border-radius: 14px;
+    margin-bottom: 1.05rem;
+    font-size: 0.8rem;
 }
 
 .macro-item {
@@ -166,108 +174,105 @@ html, body, [class*="css"] {
 .macro-label {
     color: var(--text-secondary);
     font-weight: 600;
-    font-size: 0.7rem;
+    font-size: 0.69rem;
     text-transform: uppercase;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.06em;
 }
 
 .macro-val {
     font-family: 'JetBrains Mono', monospace;
     font-weight: 600;
-    color: #F8FAFC;
-    font-variant-numeric: tabular-nums;
+    color: #F1F5F9;
 }
 
-/* KPI Cards */
+/* KPI Ribbon */
 .kpi-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 0.75rem;
-    margin-bottom: 1.15rem;
+    grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
 }
 
 .kpi-card {
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
-    border-radius: 12px;
-    padding: 0.95rem 1.1rem;
-    transition: border-color 0.15s ease;
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .kpi-card:hover {
     border-color: var(--border-strong);
+    transform: translateY(-1px);
 }
 
 .kpi-label {
     font-size: 0.7rem;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.06em;
     color: var(--text-secondary);
     margin-bottom: 0.45rem;
 }
 
 .kpi-value {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 1.35rem;
-    font-weight: 700;
-    color: #FFFFFF;
-    font-variant-numeric: tabular-nums;
+    font-size: 1.38rem;
+    font-weight: 600;
+    color: #F8FAFC;
     line-height: 1.2;
 }
 
 .kpi-sub {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     color: var(--text-secondary);
-    margin-top: 0.35rem;
+    margin-top: 0.4rem;
     font-family: 'JetBrains Mono', monospace;
-    font-variant-numeric: tabular-nums;
 }
 
-.pos-text { color: #34D399 !important; }
-.neg-text { color: #FB7185 !important; }
-.warn-text { color: #FBBF24 !important; }
-.sky-text { color: #38BDF8 !important; }
+.pos-text { color: #5EEAD4 !important; }
+.neg-text { color: #FCA5A5 !important; }
+.warn-text { color: #FCD34D !important; }
+.sky-text { color: #93C5FD !important; }
 
-/* Filter Summary Box */
+/* Filter Summary */
 .filter-summary-box {
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
-    border-radius: 10px;
-    padding: 0.85rem 1.1rem;
-    margin: 0.6rem 0 1rem 0;
+    border-radius: 14px;
+    padding: 0.9rem 1.2rem;
+    margin: 0.7rem 0 1.05rem 0;
 }
 
 .filter-summary-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.85rem;
 }
 
 .filter-summary-item .fs-label {
-    font-size: 0.68rem;
+    font-size: 0.69rem;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.06em;
     color: var(--text-secondary);
     font-weight: 600;
 }
 
 .filter-summary-item .fs-val {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 1rem;
-    font-weight: 700;
+    font-size: 1.05rem;
+    font-weight: 600;
     color: #F8FAFC;
-    margin-top: 0.15rem;
-    font-variant-numeric: tabular-nums;
+    margin-top: 0.2rem;
 }
 
-/* Enterprise Trade Cards */
+/* Trade Cards */
 .trade-card {
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
-    border-radius: 12px;
-    padding: 1rem 1.15rem;
-    margin-bottom: 0.75rem;
+    border-radius: 14px;
+    padding: 1.05rem 1.2rem;
+    margin-bottom: 0.8rem;
 }
 
 .trade-card-head {
@@ -276,68 +281,68 @@ html, body, [class*="css"] {
     justify-content: space-between;
     align-items: center;
     gap: 0.5rem;
-    padding-bottom: 0.65rem;
-    border-bottom: 1px solid rgba(31, 41, 55, 0.8);
-    margin-bottom: 0.75rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid var(--border-subtle);
+    margin-bottom: 0.8rem;
 }
 
 .trade-metrics-row {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 0.65rem;
-    font-size: 0.78rem;
+    grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+    gap: 0.7rem;
+    font-size: 0.8rem;
 }
 
 .tm-label {
     font-size: 0.68rem;
     color: var(--text-secondary);
     text-transform: uppercase;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.05em;
 }
 
 .tm-val {
     font-family: 'JetBrains Mono', monospace;
     font-weight: 600;
-    color: #F1F5F9;
-    margin-top: 0.15rem;
-    font-variant-numeric: tabular-nums;
+    color: #E6EDF5;
+    margin-top: 0.18rem;
 }
 
 .trade-note {
-    margin-top: 0.75rem;
-    padding: 0.55rem 0.75rem;
-    background: rgba(15, 23, 42, 0.85);
-    border-left: 3px solid var(--accent-sky);
-    border-radius: 6px;
-    font-size: 0.76rem;
-    color: #CBD5E1;
+    margin-top: 0.8rem;
+    padding: 0.65rem 0.85rem;
+    background: rgba(11, 17, 27, 0.72);
+    border-left: 3px solid rgba(96, 165, 250, 0.65);
+    border-radius: 8px;
+    font-size: 0.78rem;
+    color: #C7D4E4;
+    line-height: 1.45;
 }
 
-/* Streamlit Tabs Polish */
+/* Tabs */
 .stTabs [data-baseweb="tab-list"] {
     gap: 0.35rem;
     background-color: var(--bg-surface);
-    padding: 0.35rem;
-    border-radius: 10px;
+    padding: 0.38rem;
+    border-radius: 14px;
     border: 1px solid var(--border-subtle);
 }
 
 .stTabs [data-baseweb="tab"] {
-    border-radius: 7px;
-    padding: 0.45rem 0.9rem;
-    font-size: 0.82rem;
+    border-radius: 10px;
+    padding: 0.5rem 0.95rem;
+    font-size: 0.83rem;
     font-weight: 600;
     color: var(--text-secondary);
 }
 
 .stTabs [aria-selected="true"] {
-    background-color: #1E293B !important;
-    color: #38BDF8 !important;
+    background-color: var(--bg-elevated) !important;
+    color: #F8FAFC !important;
+    border: 1px solid var(--border-strong);
 }
 
-/* Sidebar Polish */
 section[data-testid="stSidebar"] {
-    background-color: #0B101B;
+    background-color: #0D1420;
     border-right: 1px solid var(--border-subtle);
 }
 </style>
@@ -479,13 +484,13 @@ def persist_portfolio_to_github(portfolio_dict: dict) -> bool:
 def get_regime_style(regime_name: str):
     reg = str(regime_name or "SIDEWAYS_CHOP").upper()
     if reg == "BULL_TREND":
-        return ("🟢", "BULL TREND", "rgba(16,185,129,0.14)", "#34D399", "rgba(16,185,129,0.35)")
+        return ("🟢", "BULL TREND", "rgba(45,212,191,0.12)", "#5EEAD4", "rgba(45,212,191,0.32)")
     if reg in ("BEAR_TREND", "HIGH_VOLATILITY_PANIC"):
         label = "PANIC / HIGH VOL" if "PANIC" in reg else "BEAR TREND"
-        return ("🔴", label, "rgba(244,63,94,0.14)", "#FB7185", "rgba(244,63,94,0.35)")
+        return ("🔴", label, "rgba(248,113,113,0.12)", "#FCA5A5", "rgba(248,113,113,0.32)")
     if reg == "SIDEWAYS_CHOP":
-        return ("🟡", "SIDEWAYS CHOP", "rgba(245,158,11,0.14)", "#FBBF24", "rgba(245,158,11,0.35)")
-    return ("⚪", reg, "rgba(148,163,184,0.14)", "#CBD5E1", "rgba(148,163,184,0.35)")
+        return ("🟡", "SIDEWAYS CHOP", "rgba(251,191,36,0.12)", "#FCD34D", "rgba(251,191,36,0.32)")
+    return ("⚪", reg, "rgba(148,163,184,0.12)", "#CBD5E1", "rgba(148,163,184,0.28)")
 
 
 def humanize_signal(orb_sig: str, mtf_trend: str) -> str:
@@ -560,6 +565,16 @@ def _fmt_inr(val: float, signed: bool = False) -> str:
     return f"₹{num:,.2f}"
 
 
+def _read_ci_gate_snapshot() -> dict | None:
+    ci_status_path = BASE_DIR / "backtest_output" / "ci_gate_status.json"
+    if not ci_status_path.exists():
+        return None
+    try:
+        return json.loads(ci_status_path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
 # ==============================================================================
 # SESSION STATE & SIDEBAR CONTROLS
 # ==============================================================================
@@ -572,7 +587,7 @@ with st.sidebar:
     show_jargon = st.toggle("Show Technical Quant Codes", value=False, key="show_quant_jargon")
     view_mode = st.radio(
         "Trade Display Style",
-        ["Mobile App Cards", "Compact Table"],
+        ["Calm Cards", "Compact Table"],
         index=0,
         key="view_mode",
     )
@@ -623,7 +638,6 @@ def _render_dashboard_body():
         (9 * 60 + 15) <= mins_now <= (15 * 60 + 30)
     )
 
-    # Extract macro & regime
     regime_info = weights.get("last_market_regime", {}) or {}
     regime_name = regime_info.get("regime", "SIDEWAYS_CHOP")
     reg_emoji, reg_label, reg_bg, reg_hex, reg_border = get_regime_style(regime_name)
@@ -635,7 +649,18 @@ def _render_dashboard_body():
     macro_summary = (regime_info.get("global_macro") or {}).get("summary", "Macro feed synced")
     expiry_note = (regime_info.get("expiry_status") or {}).get("note", "Normal Session")
 
-    # Top Header
+    ci_data = _read_ci_gate_snapshot()
+    ci_decision = str((ci_data or {}).get("decision", "PAPER_RESEARCH_ONLY"))
+    ci_gate = (ci_data or {}).get("execution_gate", {}) or {}
+    ci_reason = str(ci_gate.get("reason", "pending_gate"))
+    ci_news = (ci_data or {}).get("news_check") or {}
+    if isinstance(ci_news, dict) and ci_news.get("ok") is False:
+        ci_news_label = "OFFLINE"
+    elif isinstance(ci_news, dict):
+        ci_news_label = f"{len(ci_news.get('risk_hits', []))} FLAGS"
+    else:
+        ci_news_label = "N/A"
+
     mkt_pill_cls = "pill-live" if market_open_now else "pill-closed"
     mkt_pill_txt = "NSE LIVE SESSION" if market_open_now else "NSE CLOSED / POST-MKT"
     st.markdown(
@@ -644,8 +669,8 @@ def _render_dashboard_body():
             <div class="pulse-brand">
                 <div class="pulse-logo">⚡</div>
                 <div>
-                    <h1 class="pulse-title">PulseAI — Enterprise NSE Intraday Terminal</h1>
-                    <p class="pulse-subtitle">{now_ist_str} · Single-Writer GitHub Actions State</p>
+                    <h1 class="pulse-title">PulseAI — Calm NSE Research Terminal</h1>
+                    <p class="pulse-subtitle">{now_ist_str} · Read-Only Execution Guard Active</p>
                 </div>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
@@ -653,19 +678,19 @@ def _render_dashboard_body():
                 <span class="pill-badge" style="background:{reg_bg}; color:{reg_hex}; border-color:{reg_border};">
                     {reg_emoji} {reg_label} ({size_mult:.2f}x)
                 </span>
+                <span class="pill-badge pill-guard">🛡️ {ci_decision}</span>
             </div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    # Macro Tape
     nifty_cls = "pos-text" if nifty_chg >= 0 else "neg-text"
     fii_cls = "pos-text" if fii_net >= 0 else "neg-text"
     st.markdown(
         f"""
         <div class="macro-tape">
-            <div style="display:flex; flex-wrap:wrap; gap:1.25rem; align-items:center;">
+            <div style="display:flex; flex-wrap:wrap; gap:1.3rem; align-items:center;">
                 <span class="macro-item">
                     <span class="macro-label">Nifty 50</span>
                     <span class="macro-val">{nifty_ltp:,.2f}</span>
@@ -683,14 +708,17 @@ def _render_dashboard_body():
                     <span class="macro-label">Expiry</span>
                     <span class="macro-val">{expiry_note}</span>
                 </span>
+                <span class="macro-item">
+                    <span class="macro-label">News Feed</span>
+                    <span class="macro-val">{ci_news_label}</span>
+                </span>
             </div>
-            <div style="color:#94A3B8; font-size:0.74rem;">{macro_summary}</div>
+            <div style="color:#8FA1B8; font-size:0.75rem;">{macro_summary}</div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    # Top KPI Ribbon
     current_equity = float(metrics.get("current_equity", 0.0) or 0.0)
     total_pnl_inr = float(metrics.get("total_pnl_inr", 0.0) or 0.0)
     total_pnl_pct = float(metrics.get("total_pnl_pct", 0.0) or 0.0)
@@ -742,29 +770,27 @@ def _render_dashboard_body():
         unsafe_allow_html=True,
     )
 
-    # Tabs
     t_live, t_history, t_ai, t_watchlist, t_audit = st.tabs(
         [
-            "📊 Live Desk & Positions",
-            "📜 Trade History & Analytics",
-            "🧠 AI Brain & Telemetry",
-            "🔭 Pre-Market & Watchlist",
-            "🛡️ Audit & Live Check",
+            "📊 Live Desk",
+            "📜 Trade Log",
+            "🧠 AI Telemetry",
+            "🔭 Watchlist & Research",
+            "🛡️ Audit & Gates",
         ]
     )
 
     open_trades = [t for t in trades if str(t.get("status", "")).upper() == "OPEN"]
-    settled_trades = [t for t in trades if str(t.get("status", "")).upper() != "OPEN"]
 
     # --------------------------------------------------------------------------
-    # TAB 1: LIVE DESK & POSITIONS
+    # TAB 1: LIVE DESK
     # --------------------------------------------------------------------------
     with t_live:
-        col_pos, col_eq = st.columns([1.65, 1.0], gap="large")
+        col_pos, col_eq = st.columns([1.6, 1.0], gap="large")
         with col_pos:
             st.markdown(f"#### Open Intraday Positions ({len(open_trades)})")
             if not open_trades:
-                st.info("No open intraday positions right now. Waiting for high-conviction NSE setups.")
+                st.info("No open intraday positions right now. Waiting for calm, high-conviction NSE setups.")
             else:
                 for t in open_trades:
                     sym = t.get("symbol", "N/A")
@@ -791,11 +817,11 @@ def _render_dashboard_body():
                         <div class="trade-card">
                             <div class="trade-card-head">
                                 <div>
-                                    <span style="font-size:1rem; font-weight:700; color:#FFF;">{sym}</span>
+                                    <span style="font-size:1rem; font-weight:700; color:#F8FAFC;">{sym}</span>
                                     <span class="pill-badge {act_cls}" style="margin-left:0.4rem;">{act}</span>
-                                    <span style="font-size:0.75rem; color:#94A3B8; margin-left:0.5rem;">{arm}{jargon}</span>
+                                    <span style="font-size:0.76rem; color:#8FA1B8; margin-left:0.5rem;">{arm}{jargon}</span>
                                 </div>
-                                <div class="mono {u_cls}" style="font-size:1rem; font-weight:700;">
+                                <div class="mono {u_cls}" style="font-size:1rem; font-weight:600;">
                                     {_fmt_inr(unr, signed=True)}
                                 </div>
                             </div>
@@ -825,12 +851,12 @@ def _render_dashboard_body():
                     chart = (
                         alt.Chart(eq_df)
                         .mark_area(
-                            line={"color": "#10B981", "strokeWidth": 2.5},
+                            line={"color": "#2DD4BF", "strokeWidth": 2.25},
                             color=alt.Gradient(
                                 gradient="linear",
                                 stops=[
-                                    alt.GradientStop(color="rgba(16,185,129,0.35)", offset=0),
-                                    alt.GradientStop(color="rgba(16,185,129,0.02)", offset=1),
+                                    alt.GradientStop(color="rgba(45,212,191,0.26)", offset=0),
+                                    alt.GradientStop(color="rgba(45,212,191,0.02)", offset=1),
                                 ],
                                 x1=1,
                                 x2=1,
@@ -843,7 +869,7 @@ def _render_dashboard_body():
                             y=alt.Y("equity:Q", title="Equity (₹)", scale=alt.Scale(zero=False)),
                             tooltip=["date", "equity"],
                         )
-                        .properties(height=280)
+                        .properties(height=285)
                     )
                     st.altair_chart(chart, use_container_width=True)
                 else:
@@ -852,14 +878,14 @@ def _render_dashboard_body():
                 st.caption("No daily equity curve points recorded yet.")
 
     # --------------------------------------------------------------------------
-    # TAB 2: TRADE HISTORY & ANALYTICS
+    # TAB 2: TRADE LOG & ANALYTICS
     # --------------------------------------------------------------------------
     with t_history:
         f_col1, f_col2, f_col3, f_col4 = st.columns([1.4, 1.1, 1.3, 0.7])
         with f_col1:
             search_q = st.text_input(
                 "Search stock or sector",
-                placeholder="e.g., TATAMOTORS, Banking, Target...",
+                placeholder="e.g., NIFTYBEES, Banking, Target...",
                 key="search_query",
             )
         with f_col2:
@@ -877,7 +903,7 @@ def _render_dashboard_body():
             )
         with f_col3:
             date_enabled = st.checkbox(
-                "Filter by date range (open calendar to pick From -> To dates)",
+                "Filter by date range",
                 value=False,
                 key="date_filter_enabled",
             )
@@ -1003,12 +1029,12 @@ def _render_dashboard_body():
                     <div class="trade-card">
                         <div class="trade-card-head">
                             <div>
-                                <span style="font-weight:700; color:#FFF;">{t.get('symbol', '')}</span>
+                                <span style="font-weight:700; color:#F8FAFC;">{t.get('symbol', '')}</span>
                                 <span class="pill-badge" style="margin-left:0.35rem;">{t.get('action', '')}</span>
                                 <span class="pill-badge" style="margin-left:0.25rem;">{t.get('status', '')}</span>
-                                <span style="font-size:0.74rem; color:#94A3B8; margin-left:0.4rem;">{_extract_trade_date(t) or ''}</span>
+                                <span style="font-size:0.75rem; color:#8FA1B8; margin-left:0.4rem;">{_extract_trade_date(t) or ''}</span>
                             </div>
-                            <div class="mono {p_cls}" style="font-weight:700;">{_fmt_inr(pnl_v, signed=True)} ({float(t.get('pnl_pct', 0.0) or 0.0):+.2f}%)</div>
+                            <div class="mono {p_cls}" style="font-weight:600;">{_fmt_inr(pnl_v, signed=True)} ({float(t.get('pnl_pct', 0.0) or 0.0):+.2f}%)</div>
                         </div>
                         <div class="trade-metrics-row">
                             <div><div class="tm-label">Entry</div><div class="tm-val">₹{float(t.get('entry_price', 0.0) or 0.0):,.2f}</div></div>
@@ -1023,7 +1049,7 @@ def _render_dashboard_body():
                 )
 
     # --------------------------------------------------------------------------
-    # TAB 3: AI BRAIN & TELEMETRY
+    # TAB 3: AI TELEMETRY
     # --------------------------------------------------------------------------
     with t_ai:
         c_ml, c_bandit = st.columns([1.0, 1.35], gap="large")
@@ -1041,9 +1067,7 @@ def _render_dashboard_body():
                 for item in reversed(lessons[-8:]):
                     pnl_l = float(item.get("pnl_inr", 0.0) or 0.0)
                     badge = "🟢" if pnl_l >= 0 else "🔴"
-                    st.markdown(
-                        f"- {badge} `{item.get('timestamp', '')}` — {item.get('lesson', '')}"
-                    )
+                    st.markdown(f"- {badge} `{item.get('timestamp', '')}` — {item.get('lesson', '')}")
 
         with c_bandit:
             st.markdown("#### Strategy Success Rates (Thompson Sampling)")
@@ -1088,33 +1112,24 @@ def _render_dashboard_body():
             st.caption("No shadow setups recorded yet.")
 
     # --------------------------------------------------------------------------
-    # TAB 4: PRE-MARKET & WATCHLIST
+    # TAB 4: WATCHLIST & RESEARCH (SCOPED SAFELY INSIDE t_watchlist)
     # --------------------------------------------------------------------------
     with t_watchlist:
-        ci_status_path = Path("backtest_output/ci_gate_status.json")
-        if ci_status_path.exists():
-            try:
-                ci_data = json.loads(ci_status_path.read_text(encoding="utf-8"))
-                ci_decision = str(ci_data.get("decision", "UNKNOWN"))
-                ci_ts = str(ci_data.get("timestamp_utc", ""))[:19].replace("T", " ")
-                ci_gate = ci_data.get("execution_gate", {})
-                ci_reason = ci_gate.get("reason", "n/a")
-                ci_news = ci_data.get("news_check") or {}
-                ci_hits = len(ci_news.get("risk_hits", [])) if isinstance(ci_news, dict) else 0
-                banner_msg = (
-                    f"CI Gate: **{ci_decision}** | Reason: `{ci_reason}` "
-                    f"| News flags: **{ci_hits}** | UTC: `{ci_ts or 'n/a'}`"
-                )
-                if ci_decision == "BLOCKED":
-                    st.error(banner_msg)
-                elif ci_decision == "READY_FOR_PAPER_SHADOW":
-                    st.success(banner_msg)
-                else:
-                    st.warning(banner_msg)
-            except Exception as ci_exc:
-                st.caption(f"CI Gate banner unavailable: {ci_exc}")
+        if ci_data is not None:
+            ci_ts = str(ci_data.get("timestamp_utc", ""))[:19].replace("T", " ")
+            banner_msg = (
+                f"CI Gate: **{ci_decision}** · Reason: `{ci_reason}` · "
+                f"News: **{ci_news_label}** · UTC: `{ci_ts or 'n/a'}`"
+            )
+            if ci_decision == "BLOCKED":
+                st.error(banner_msg)
+            elif ci_decision == "READY_FOR_PAPER_SHADOW":
+                st.success(banner_msg)
+            else:
+                st.warning(banner_msg)
         else:
             st.caption("CI Gate: no `backtest_output/ci_gate_status.json` yet (run `python ci_gate.py --with-news`).")
+
         st.markdown("#### Pre-Market & Intraday Watchlist")
         raw_wl = _load_state_json("morning_watchlist.json", [], prefer_remote=True)
         wl_items = raw_wl.get("items", []) if isinstance(raw_wl, dict) else (raw_wl or [])
@@ -1127,8 +1142,64 @@ def _render_dashboard_body():
                 wl_df = wl_df[wl_df["symbol"].astype(str).str.lower().str.contains(q)]
             st.dataframe(wl_df, use_container_width=True, hide_index=True)
 
+        st.divider()
+        with st.expander("BTST / 3-Day Swing Research Watchlist (Read-Only)", expanded=False):
+            st.caption("Read-only research watchlist — does not execute trades or modify trade_engine.py state.")
+            col1, col2 = st.columns([3, 1])
+            with col1:
+                setup_filter = st.radio(
+                    "Filter",
+                    ["All", "BTST (1D)", "SWING (3D)"],
+                    horizontal=True,
+                    key="swing_watchlist_filter",
+                )
+            with col2:
+                if st.button("Refresh Watchlist", key="refresh_swing_watchlist"):
+                    fetch_read_only_swing_candidates.clear()
+
+            swing_df, nifty_up = fetch_read_only_swing_candidates()
+            st.write(f"Nifty 50 Daily Trend (> EMA20): **{'BULLISH' if nifty_up else 'CAUTION / NON-BULLISH'}**")
+
+            if swing_df.empty:
+                st.info("No BTST or 3-day swing candidates meet the current daily filters.")
+            else:
+                if setup_filter != "All":
+                    swing_df = swing_df[swing_df["Setup"].str.contains(setup_filter.split()[0], regex=False)]
+                st.dataframe(swing_df, use_container_width=True, hide_index=True)
+
+        with st.expander("Cross-Sectional ETF / Large-Cap Rotation (Read-Only)", expanded=False):
+            gate_status = live_execution_gate_status()
+            st.caption(
+                f"Execution Gate: **{'OPEN' if gate_status['live_allowed'] else 'LOCKED (PAPER/RESEARCH ONLY)'}** "
+                f"({gate_status['reason']})"
+            )
+            report_file = BASE_DIR / "backtest_output" / "rotation_report.json"
+            if report_file.exists():
+                rot_report = json.loads(report_file.read_text(encoding="utf-8"))
+                c1, c2 = st.columns(2)
+                with c1:
+                    st.markdown("**ETF Rotation (0.001% Sell STT)**")
+                    st.json(rot_report.get("etf_rotation", {}).get("promotion_gate", {}))
+                    etf_cands = pd.DataFrame(
+                        rot_report.get("etf_rotation", {}).get("latest_candidates", [])
+                    )
+                    if not etf_cands.empty:
+                        st.dataframe(etf_cands, use_container_width=True, hide_index=True)
+                with c2:
+                    st.markdown("**Large-Cap Delivery Rotation**")
+                    st.json(
+                        rot_report.get("large_cap_delivery_rotation", {}).get("promotion_gate", {})
+                    )
+                    eq_cands = pd.DataFrame(
+                        rot_report.get("large_cap_delivery_rotation", {}).get("latest_candidates", [])
+                    )
+                    if not eq_cands.empty:
+                        st.dataframe(eq_cands, use_container_width=True, hide_index=True)
+            else:
+                st.info("Run `python rotation_research.py --period 2y` to generate the OOS rotation report.")
+
     # --------------------------------------------------------------------------
-    # TAB 5: AUDIT & LIVE CHECK (PRESERVED SAFEGUARD)
+    # TAB 5: AUDIT & GATES
     # --------------------------------------------------------------------------
     with t_audit:
         render_audit_tab(
@@ -1147,54 +1218,3 @@ if st.session_state.get("auto_live_sync", True):
     render_live_app_synced()
 else:
     _render_dashboard_body()
-
-if 't_watchlist' in locals():
-    st.divider()
-    with st.expander("BTST / 3-Day Swing Research Watchlist (Read-Only)", expanded=False):
-        st.caption("Read-only research watchlist ? does not execute trades or modify trade_engine.py state.")
-        col1, col2 = st.columns([3, 1])
-        with col1:
-            setup_filter = st.radio(
-                "Filter",
-                ["All", "BTST (1D)", "SWING (3D)"],
-                horizontal=True,
-                key="swing_watchlist_filter",
-            )
-        with col2:
-            if st.button("Refresh Watchlist", key="refresh_swing_watchlist"):
-                fetch_read_only_swing_candidates.clear()
-
-        swing_df, nifty_up = fetch_read_only_swing_candidates()
-        st.write(f"Nifty 50 Daily Trend (> EMA20): **{'BULLISH' if nifty_up else 'CAUTION / NON-BULLISH'}**")
-
-        if swing_df.empty:
-            st.info("No BTST or 3-day swing candidates meet the current daily filters.")
-        else:
-            if setup_filter != "All":
-                swing_df = swing_df[swing_df["Setup"].str.contains(setup_filter.split()[0], regex=False)]
-            st.dataframe(swing_df, use_container_width=True, hide_index=True)
-
-    with st.expander("Cross-Sectional ETF / Large-Cap Rotation (Qlib-Style Read-Only)", expanded=False):
-        gate_status = live_execution_gate_status()
-        st.caption(
-            f"Execution Gate: **{'OPEN' if gate_status['live_allowed'] else 'LOCKED (PAPER/RESEARCH ONLY)'}** "
-            f"({gate_status['reason']})"
-        )
-        report_file = Path("backtest_output/rotation_report.json")
-        if report_file.exists():
-            rot_report = json.loads(report_file.read_text(encoding="utf-8"))
-            c1, c2 = st.columns(2)
-            with c1:
-                st.markdown("**ETF Rotation (0.001% Sell STT)**")
-                st.json(rot_report.get("etf_rotation", {}).get("promotion_gate", {}))
-                etf_cands = pd.DataFrame(rot_report.get("etf_rotation", {}).get("latest_candidates", []))
-                if not etf_cands.empty:
-                    st.dataframe(etf_cands, use_container_width=True, hide_index=True)
-            with c2:
-                st.markdown("**Large-Cap Delivery Rotation**")
-                st.json(rot_report.get("large_cap_delivery_rotation", {}).get("promotion_gate", {}))
-                eq_cands = pd.DataFrame(rot_report.get("large_cap_delivery_rotation", {}).get("latest_candidates", []))
-                if not eq_cands.empty:
-                    st.dataframe(eq_cands, use_container_width=True, hide_index=True)
-        else:
-            st.info("Run `python rotation_research.py --period 2y` to generate the OOS rotation report.")
