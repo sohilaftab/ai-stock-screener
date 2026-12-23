@@ -1518,5 +1518,15 @@
     "price": 857.35,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-23_HDFCBANK_1042"
+  },
+  {
+    "timestamp_ist": "2026-12-23 15:31:59 IST",
+    "date": "2026-12-23",
+    "event": "EOD",
+    "symbol": "PORTFOLIO",
+    "action": "EOD_SUMMARY",
+    "price": 0.0,
+    "status": "EOD",
+    "dedupe_key": "EOD::2026-12-23"
   }
 ]
