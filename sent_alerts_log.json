@@ -1498,5 +1498,15 @@
     "price": 12392.33,
     "status": "EARLY CUT (LOSS MINIMIZED)",
     "dedupe_key": "EXIT::2026-12-23_DIXON_1026"
+  },
+  {
+    "timestamp_ist": "2026-12-23 11:32:18 IST",
+    "date": "2026-12-23",
+    "event": "EXIT",
+    "symbol": "MARUTI",
+    "action": "SELL (SHORT)",
+    "price": 13361.35,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-23_MARUTI_1026"
   }
 ]
