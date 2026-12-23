@@ -3,19 +3,21 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 150000.0,
-  "available_cash": 86647.09,
-  "allocated_capital": 63352.91,
-  "total_realized_pnl": 0,
-  "total_taxes_paid": 0,
+  "current_equity": 149632.81,
+  "available_cash": 110723.64,
+  "allocated_capital": 38909.17,
+  "total_realized_pnl": -367.19,
+  "total_taxes_paid": 26.27,
   "win_streak": 0,
   "loss_streak": 0,
-  "mistakes_identified": [],
+  "mistakes_identified": [
+    "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-367 net): Failed due to MOMENTUM_BREAKOUT on HIGH_VOL_MIDCAP underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
+  ],
   "daily_equity_log": [
     {
       "date": "2026-12-23",
-      "equity": 150000.0,
-      "pnl": 0
+      "equity": 149632.81,
+      "pnl": -367.19
     }
   ]
 }

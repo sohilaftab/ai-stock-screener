@@ -4,22 +4,22 @@
   "premarket_weight": 0.22,
   "momentum_weight": 0.22,
   "risk_per_trade_pct": 1.0,
-  "min_conviction_threshold": 62.0,
-  "atr_sl_multiplier": 0.45,
-  "atr_tp_multiplier": 0.65,
-  "buy_rsi_ceiling": 68.0,
+  "min_conviction_threshold": 52.0,
+  "atr_sl_multiplier": 0.55,
+  "atr_tp_multiplier": 0.95,
+  "buy_rsi_ceiling": 72.0,
   "short_rsi_floor": 28.0,
   "buy_bias_bonus": 0.0,
   "short_bias_bonus": 0.0,
-  "max_profit_giveback_pct": 25.0,
-  "learned_max_hold_mins": 60.0,
+  "max_profit_giveback_pct": 35.0,
+  "learned_max_hold_mins": 180.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 2.0,
-      "beta": 2.0,
-      "trades": 0,
+      "beta": 2.85,
+      "trades": 1,
       "wins": 0,
-      "net_pnl_inr": 0.0
+      "net_pnl_inr": -367.19
     },
     "NEWS_CATALYST": {
       "alpha": 2.0,
@@ -43,21 +43,58 @@
       "net_pnl_inr": 0.0
     }
   },
-  "archetype_memory": {},
+  "archetype_memory": {
+    "HIGH_VOL_MIDCAP": {
+      "weighted_wins": 1.0,
+      "weighted_losses": 2.0,
+      "sl_hits": 0,
+      "trades": 1,
+      "sl_mult_adj": 1.0,
+      "score_adj": -3.3
+    }
+  },
   "shadow_samples_learned": 0,
-  "ml_model_summary": "Collecting samples (0/60)",
-  "session_memory": {},
-  "ticker_memory": {},
+  "ml_model_summary": "Collecting samples (1/60)",
+  "session_memory": {
+    "MORNING_TREND (09:45-11:30)": {
+      "trades": 1,
+      "wins": 0,
+      "net_pnl_inr": -367.19,
+      "score_adj": 0.0,
+      "win_rate": 0.0
+    }
+  },
+  "ticker_memory": {
+    "DIXON": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -367.19,
+      "win_rate": 0.0
+    }
+  },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
-  "trade_lessons_log": [],
+  "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-23 11:11 AM IST",
+      "symbol": "DIXON",
+      "pnl_inr": -367.19,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "HIGH_VOL_MIDCAP",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-367 net): Failed due to MOMENTUM_BREAKOUT on HIGH_VOL_MIDCAP underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
+    }
+  ],
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25360.05,
-    "nifty_chg_pct": -0.34,
-    "vix_ltp": 13.32,
-    "vix_chg_pct": -2.17,
+    "nifty_ltp": 25369.6,
+    "nifty_chg_pct": -0.3,
+    "vix_ltp": 13.34,
+    "vix_chg_pct": -2.06,
     "fii_net_cr": -2534.31,
     "dii_net_cr": 3331.44,
     "buy_adj": -5.0,
@@ -66,13 +103,13 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 90.55,
-      "brent_chg_pct": -3.57,
+      "brent_ltp": 90.51,
+      "brent_chg_pct": -3.61,
       "us10y_yield": 5.01,
       "us10y_bps_chg": 0.1,
-      "usdinr_ltp": 92.86,
-      "usdinr_chg_pct": 0.52,
-      "nasdaq_chg_pct": 0.0,
+      "usdinr_ltp": 92.87,
+      "usdinr_chg_pct": 0.53,
+      "nasdaq_chg_pct": 0.52,
       "sp500_chg_pct": 0.66,
       "macro_buy_adj": 0.0,
       "macro_short_adj": 0.0,
@@ -87,10 +124,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $90.6 (-3.6%) | US10Y 5.01% (+0.1bps) | USD/INR 92.86 (+0.52%) | Nasdaq +0.00%",
-      "updated_at": "11:06 AM IST"
+      "summary": "NEUTRAL | Brent $90.5 (-3.6%) | US10Y 5.01% (+0.1bps) | USD/INR 92.87 (+0.53%) | Nasdaq +0.52%",
+      "updated_at": "11:11 AM IST"
     },
-    "updated_at": "11:06 AM IST",
+    "updated_at": "11:11 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -99,8 +136,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 1,
-  "last_evaluated_count": 0,
-  "last_updated": "2026-12-23 09:01",
-  "learning_notes": "Initialized Strict Cash Intraday PulseAI."
+  "generation": 2,
+  "last_evaluated_count": 1,
+  "last_updated": "2026-12-23 11:11 AM IST",
+  "learning_notes": "Gen #2 [WARM-UP 1/20 (parameters frozen at priors)] (1 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
