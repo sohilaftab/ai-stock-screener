@@ -1508,5 +1508,15 @@
     "price": 13361.35,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-23_MARUTI_1026"
+  },
+  {
+    "timestamp_ist": "2026-12-23 11:46:59 IST",
+    "date": "2026-12-23",
+    "event": "EXIT",
+    "symbol": "HDFCBANK",
+    "action": "SELL (SHORT)",
+    "price": 857.35,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-23_HDFCBANK_1042"
   }
 ]
