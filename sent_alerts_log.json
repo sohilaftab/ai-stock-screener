@@ -1478,5 +1478,15 @@
     "price": 13320.67,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-23_MARUTI_1026"
+  },
+  {
+    "timestamp_ist": "2026-12-23 10:42:12 IST",
+    "date": "2026-12-23",
+    "event": "ENTRY",
+    "symbol": "HDFCBANK",
+    "action": "SELL (SHORT)",
+    "price": 852.95,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-23_HDFCBANK_1042"
   }
 ]
