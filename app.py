@@ -470,7 +470,7 @@ def refresh_engine_from_disk(
     return eng
 
 
-def persist_portfolio_to_github(portfolio_dict: dict) -> bool:
+def persist_portfolio_to_github(portfolio_dict: dict) -> tuple[bool, str]:
     token = None
     try:
         if "GITHUB_TOKEN" in st.secrets:
@@ -480,7 +480,7 @@ def persist_portfolio_to_github(portfolio_dict: dict) -> bool:
     if not token:
         token = os.getenv("GITHUB_TOKEN", "").strip()
     if not token:
-        return False
+        return False, "GITHUB_TOKEN is not set in Streamlit Secrets or environment."
 
     repo = _get_repo_slug()
     api_url = f"https://api.github.com/repos/{repo}/contents/portfolio_state.json"
@@ -496,8 +496,8 @@ def persist_portfolio_to_github(portfolio_dict: dict) -> bool:
         with urllib.request.urlopen(get_req, timeout=8) as resp:
             meta = json.loads(resp.read().decode("utf-8"))
             sha = meta.get("sha")
-    except Exception:
-        return False
+    except Exception as exc:
+        return False, f"GitHub GET failed: {exc}"
 
     payload = {
         "message": "chore(user): manual capital deposit via PulseAI app",
@@ -517,9 +517,11 @@ def persist_portfolio_to_github(portfolio_dict: dict) -> bool:
             method="PUT",
         )
         with urllib.request.urlopen(put_req, timeout=10) as resp:
-            return resp.status in (200, 201)
-    except Exception:
-        return False
+            if resp.status in (200, 201):
+                return True, "Synced to GitHub main."
+            return False, f"Unexpected GitHub status: {resp.status}"
+    except Exception as exc:
+        return False, f"GitHub PUT failed: {exc}"
 
 
 # ==============================================================================
@@ -651,16 +653,18 @@ with st.sidebar:
         )
         deposit_note = st.text_input("Note (Optional)", placeholder="e.g., Added trading capital")
         if st.form_submit_button("Deposit Into Wallet", use_container_width=True):
-            eng_tmp = refresh_engine_from_disk(st.session_state.pulse_engine, prefer_remote=True)
+            eng_tmp = refresh_engine_from_disk(st.session_state.pulse_engine, prefer_remote=False)
             updated_port = eng_tmp.add_manual_funds(
                 deposit_amt,
                 note=deposit_note or "Manual deposit via PulseAI App",
                 notify_telegram=True,
             )
-            if persist_portfolio_to_github(updated_port):
-                st.success(f"Deposited ₹{deposit_amt:,.0f} and synced to GitHub.")
+            ok, msg = persist_portfolio_to_github(updated_port)
+            st.session_state.prefer_local_until = time.time() + 120
+            if ok:
+                st.success(f"Deposited ₹{deposit_amt:,.0f}. {msg}")
             else:
-                st.warning(f"Deposited ₹{deposit_amt:,.0f} locally (set GITHUB_TOKEN to sync).")
+                st.warning(f"Deposited ₹{deposit_amt:,.0f} locally only — {msg}")
             st.rerun()
 
 
@@ -668,7 +672,8 @@ with st.sidebar:
 # MAIN DASHBOARD
 # ==============================================================================
 def _render_dashboard_body():
-    engine = refresh_engine_from_disk(st.session_state.pulse_engine, prefer_remote=True)
+    use_remote = time.time() > float(st.session_state.get("prefer_local_until", 0.0))
+    engine = refresh_engine_from_disk(st.session_state.pulse_engine, prefer_remote=use_remote)
     metrics = engine.get_performance_metrics() or {}
     portfolio = engine.portfolio if isinstance(engine.portfolio, dict) else {}
     weights = engine.weights if isinstance(engine.weights, dict) else {}
