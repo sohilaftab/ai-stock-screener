@@ -17,10 +17,10 @@ from swing_candidates import fetch_read_only_swing_candidates
 from trade_engine import AdaptiveTradeEngine
 
 # ==============================================================================
-# PAGE CONFIGURATION & CALM ENTERPRISE THEME
+# PAGE CONFIGURATION & INDUSTRY TERMINAL THEME
 # ==============================================================================
 st.set_page_config(
-    page_title="PulseAI — Calm NSE Research Terminal",
+    page_title="PulseAI — NSE Trading & Research Terminal",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -30,41 +30,48 @@ IST = ZoneInfo("Asia/Kolkata")
 BASE_DIR = Path(__file__).resolve().parent
 DEFAULT_REPO = "sohilaftab/ai-stock-screener"
 
-ENTERPRISE_CSS = """
+TERMINAL_CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 :root {
-    --bg-canvas: #0B111B;
-    --bg-surface: #121B2A;
-    --bg-elevated: #172234;
-    --border-subtle: rgba(148, 163, 184, 0.14);
-    --border-strong: rgba(148, 163, 184, 0.28);
-    --text-primary: #E6EDF5;
-    --text-secondary: #8FA1B8;
-    --accent-teal: #2DD4BF;
-    --accent-sky: #60A5FA;
-    --accent-rose: #F87171;
-    --accent-amber: #FBBF24;
+    --bg-canvas: #070B12;
+    --bg-card: #0E1522;
+    --bg-card-hover: #131C2E;
+    --bg-glass: rgba(14, 21, 34, 0.82);
+    --line-soft: rgba(148, 163, 184, 0.14);
+    --line-accent: rgba(56, 189, 248, 0.34);
+    --ink-primary: #F1F5F9;
+    --ink-secondary: #94A3B8;
+    --ink-muted: #64748B;
+    --mint: #10B981;
+    --mint-soft: rgba(16, 185, 129, 0.13);
+    --coral: #F43F5E;
+    --coral-soft: rgba(244, 63, 94, 0.13);
+    --amber: #F59E0B;
+    --amber-soft: rgba(245, 158, 11, 0.13);
+    --cyan: #38BDF8;
+    --indigo: #818CF8;
 }
 
 html, body, [class*="css"] {
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: var(--bg-canvas);
-    color: var(--text-primary);
+    color: var(--ink-primary);
 }
 
 .stApp {
     background:
-        radial-gradient(circle at 12% 0%, rgba(45, 212, 191, 0.05), transparent 36%),
-        radial-gradient(circle at 88% 0%, rgba(96, 165, 250, 0.06), transparent 40%),
+        radial-gradient(900px 420px at 10% -6%, rgba(56, 189, 248, 0.11), transparent 60%),
+        radial-gradient(820px 380px at 92% -4%, rgba(129, 140, 248, 0.10), transparent 58%),
+        radial-gradient(700px 360px at 50% 100%, rgba(16, 185, 129, 0.05), transparent 65%),
         var(--bg-canvas);
 }
 
 .block-container {
-    padding-top: 1.35rem !important;
-    padding-bottom: 2.75rem !important;
-    max-width: 1520px !important;
+    padding-top: 1.15rem !important;
+    padding-bottom: 3rem !important;
+    max-width: 1560px !important;
 }
 
 .mono, code, pre {
@@ -72,283 +79,320 @@ html, body, [class*="css"] {
     font-variant-numeric: tabular-nums;
 }
 
-/* Header & Posture Bar */
-.pulse-header {
+/* Top Terminal Shell */
+.hero-shell {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: 1.15rem 1.4rem;
-    background: linear-gradient(180deg, rgba(18, 27, 42, 0.96) 0%, rgba(13, 20, 32, 0.96) 100%);
-    border: 1px solid var(--border-subtle);
-    border-radius: 16px;
+    padding: 1.1rem 1.35rem;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(16, 25, 42, 0.96) 0%, rgba(11, 17, 29, 0.96) 100%);
+    border: 1px solid var(--line-soft);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
     margin-bottom: 0.7rem;
 }
 
-.pulse-brand {
+.brand-wrap {
     display: flex;
     align-items: center;
-    gap: 0.85rem;
+    gap: 0.9rem;
 }
 
-.pulse-logo {
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, rgba(45, 212, 191, 0.22), rgba(96, 165, 250, 0.25));
-    border: 1px solid rgba(45, 212, 191, 0.35);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.15rem;
+.brand-mark {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.24), rgba(129, 140, 248, 0.24));
+    border: 1px solid var(--line-accent);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
-.pulse-title {
-    font-size: 1.18rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: #F8FAFC;
+.hero-title {
     margin: 0;
+    font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: #FFFFFF;
 }
 
-.pulse-subtitle {
+.hero-sub {
+    margin: 0.18rem 0 0 0;
     font-size: 0.8rem;
-    color: var(--text-secondary);
-    margin: 0.15rem 0 0 0;
+    color: var(--ink-secondary);
 }
 
-.pill-badge {
+.chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+}
+
+.chip {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    padding: 0.28rem 0.72rem;
+    gap: 0.38rem;
+    padding: 0.32rem 0.72rem;
     border-radius: 999px;
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.72rem;
-    font-weight: 500;
-    border: 1px solid var(--border-strong);
-    background: rgba(23, 34, 52, 0.85);
-    color: #DCE6F2;
+    font-weight: 600;
+    border: 1px solid var(--line-soft);
+    background: rgba(19, 28, 46, 0.9);
+    color: #E2E8F0;
 }
 
-.pill-live {
-    border-color: rgba(45, 212, 191, 0.35);
-    background: rgba(45, 212, 191, 0.12);
-    color: #5EEAD4;
-}
+.chip-mint { background: var(--mint-soft); border-color: rgba(16, 185, 129, 0.35); color: #6EE7B7; }
+.chip-coral { background: var(--coral-soft); border-color: rgba(244, 63, 94, 0.35); color: #FDA4AF; }
+.chip-amber { background: var(--amber-soft); border-color: rgba(245, 158, 11, 0.35); color: #FCD34D; }
+.chip-cyan { background: rgba(56, 189, 248, 0.13); border-color: rgba(56, 189, 248, 0.35); color: #7DD3FC; }
 
-.pill-closed {
-    border-color: rgba(148, 163, 184, 0.22);
-    background: rgba(148, 163, 184, 0.08);
-    color: #B6C3D4;
-}
-
-.pill-guard {
-    border-color: rgba(251, 191, 36, 0.32);
-    background: rgba(251, 191, 36, 0.11);
-    color: #FCD34D;
-}
-
-/* Macro Strip */
-.macro-tape {
+/* Ticker Strip */
+.ticker-bar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem 1.5rem;
-    padding: 0.72rem 1.2rem;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    gap: 0.75rem 1.4rem;
+    padding: 0.72rem 1.15rem;
     border-radius: 14px;
+    background: var(--bg-glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--line-soft);
     margin-bottom: 1.05rem;
+}
+
+.ticker-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1.25rem;
+    align-items: center;
+}
+
+.ticker-cell {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.42rem;
     font-size: 0.8rem;
 }
 
-.macro-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-}
-
-.macro-label {
-    color: var(--text-secondary);
-    font-weight: 600;
-    font-size: 0.69rem;
+.ticker-k {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    color: var(--ink-muted);
 }
 
-.macro-val {
+.ticker-v {
     font-family: 'JetBrains Mono', monospace;
     font-weight: 600;
-    color: #F1F5F9;
+    color: var(--ink-primary);
 }
 
-/* KPI Ribbon */
-.kpi-grid {
+/* Bento KPI Grid */
+.bento-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
-    gap: 0.85rem;
-    margin-bottom: 1.25rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
 }
 
-.kpi-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 14px;
+@media (max-width: 1200px) {
+    .bento-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+    .bento-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.bento-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
     padding: 1rem 1.15rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line-soft);
     transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
-.kpi-card:hover {
-    border-color: var(--border-strong);
-    transform: translateY(-1px);
+.bento-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--card-accent, var(--cyan)), transparent 85%);
+    opacity: 0.85;
 }
 
-.kpi-label {
-    font-size: 0.7rem;
-    font-weight: 600;
+.bento-card:hover {
+    border-color: var(--line-accent);
+    transform: translateY(-2px);
+}
+
+.bento-label {
+    font-size: 0.69rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-secondary);
-    margin-bottom: 0.45rem;
+    color: var(--ink-secondary);
 }
 
-.kpi-value {
+.bento-value {
+    margin-top: 0.45rem;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 1.38rem;
-    font-weight: 600;
-    color: #F8FAFC;
-    line-height: 1.2;
+    font-size: clamp(1.15rem, 1.55vw, 1.45rem);
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.18;
 }
 
-.kpi-sub {
-    font-size: 0.75rem;
-    color: var(--text-secondary);
-    margin-top: 0.4rem;
+.bento-meta {
+    margin-top: 0.42rem;
     font-family: 'JetBrains Mono', monospace;
+    font-size: 0.73rem;
+    color: var(--ink-secondary);
 }
 
-.pos-text { color: #5EEAD4 !important; }
-.neg-text { color: #FCA5A5 !important; }
-.warn-text { color: #FCD34D !important; }
-.sky-text { color: #93C5FD !important; }
+.c-mint { color: #34D399 !important; }
+.c-coral { color: #FB7185 !important; }
+.c-amber { color: #FBBF24 !important; }
+.c-cyan { color: #38BDF8 !important; }
+.c-indigo { color: #A5B4FC !important; }
 
-/* Filter Summary */
-.filter-summary-box {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 14px;
+/* Filter Summary Strip */
+.summary-strip {
+    border-radius: 15px;
     padding: 0.9rem 1.2rem;
-    margin: 0.7rem 0 1.05rem 0;
+    background: var(--bg-card);
+    border: 1px solid var(--line-soft);
+    margin: 0.75rem 0 1rem 0;
 }
 
-.filter-summary-grid {
+.summary-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 0.85rem;
+    gap: 0.9rem;
 }
 
-.filter-summary-item .fs-label {
-    font-size: 0.69rem;
+.summary-k {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-secondary);
-    font-weight: 600;
+    color: var(--ink-muted);
 }
 
-.filter-summary-item .fs-val {
+.summary-v {
+    margin-top: 0.2rem;
     font-family: 'JetBrains Mono', monospace;
     font-size: 1.05rem;
-    font-weight: 600;
-    color: #F8FAFC;
-    margin-top: 0.2rem;
+    font-weight: 700;
+    color: #FFFFFF;
 }
 
-/* Trade Cards */
-.trade-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: 14px;
-    padding: 1.05rem 1.2rem;
-    margin-bottom: 0.8rem;
+/* Position & Trade Cards */
+.pos-card {
+    border-radius: 16px;
+    padding: 1.05rem 1.25rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line-soft);
+    margin-bottom: 0.85rem;
 }
 
-.trade-card-head {
+.pos-head {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     gap: 0.5rem;
-    padding-bottom: 0.7rem;
-    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 0.72rem;
     margin-bottom: 0.8rem;
+    border-bottom: 1px solid var(--line-soft);
 }
 
-.trade-metrics-row {
+.pos-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
     gap: 0.7rem;
-    font-size: 0.8rem;
 }
 
-.tm-label {
-    font-size: 0.68rem;
-    color: var(--text-secondary);
+.pos-k {
+    font-size: 0.67rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    color: var(--ink-muted);
 }
 
-.tm-val {
+.pos-v {
+    margin-top: 0.16rem;
     font-family: 'JetBrains Mono', monospace;
+    font-size: 0.88rem;
     font-weight: 600;
-    color: #E6EDF5;
-    margin-top: 0.18rem;
+    color: #F8FAFC;
 }
 
-.trade-note {
+.pos-note {
     margin-top: 0.8rem;
     padding: 0.65rem 0.85rem;
-    background: rgba(11, 17, 27, 0.72);
-    border-left: 3px solid rgba(96, 165, 250, 0.65);
-    border-radius: 8px;
+    border-radius: 10px;
+    background: rgba(7, 11, 18, 0.68);
+    border-left: 3px solid var(--cyan);
     font-size: 0.78rem;
-    color: #C7D4E4;
-    line-height: 1.45;
+    color: #CBD5E1;
+    line-height: 1.48;
 }
 
 /* Tabs */
 .stTabs [data-baseweb="tab-list"] {
-    gap: 0.35rem;
-    background-color: var(--bg-surface);
-    padding: 0.38rem;
+    gap: 0.4rem;
+    background: var(--bg-card);
+    padding: 0.4rem;
     border-radius: 14px;
-    border: 1px solid var(--border-subtle);
+    border: 1px solid var(--line-soft);
+    margin-bottom: 0.65rem;
 }
 
 .stTabs [data-baseweb="tab"] {
     border-radius: 10px;
-    padding: 0.5rem 0.95rem;
+    padding: 0.52rem 1rem;
     font-size: 0.83rem;
     font-weight: 600;
-    color: var(--text-secondary);
+    color: var(--ink-secondary);
 }
 
 .stTabs [aria-selected="true"] {
-    background-color: var(--bg-elevated) !important;
-    color: #F8FAFC !important;
-    border: 1px solid var(--border-strong);
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(129, 140, 248, 0.16)) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--line-accent) !important;
+}
+
+/* Polish Dataframes & Expanders (helps Audit tab match the terminal) */
+[data-testid="stDataFrame"], [data-testid="stTable"] {
+    border: 1px solid var(--line-soft) !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+}
+
+[data-testid="stExpander"] {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--line-soft) !important;
+    border-radius: 14px !important;
 }
 
 section[data-testid="stSidebar"] {
-    background-color: #0D1420;
-    border-right: 1px solid var(--border-subtle);
+    background: #0A0F19;
+    border-right: 1px solid var(--line-soft);
 }
 </style>
 """
 
-st.markdown(ENTERPRISE_CSS, unsafe_allow_html=True)
+st.markdown(TERMINAL_CSS, unsafe_allow_html=True)
 
 
 # ==============================================================================
@@ -481,16 +525,15 @@ def persist_portfolio_to_github(portfolio_dict: dict) -> bool:
 # ==============================================================================
 # FORMATTING & SIGNAL TRANSLATION HELPERS
 # ==============================================================================
-def get_regime_style(regime_name: str):
+def get_regime_chip(regime_name: str):
     reg = str(regime_name or "SIDEWAYS_CHOP").upper()
     if reg == "BULL_TREND":
-        return ("🟢", "BULL TREND", "rgba(45,212,191,0.12)", "#5EEAD4", "rgba(45,212,191,0.32)")
+        return ("chip-mint", "BULL TREND")
     if reg in ("BEAR_TREND", "HIGH_VOLATILITY_PANIC"):
-        label = "PANIC / HIGH VOL" if "PANIC" in reg else "BEAR TREND"
-        return ("🔴", label, "rgba(248,113,113,0.12)", "#FCA5A5", "rgba(248,113,113,0.32)")
+        return ("chip-coral", "PANIC / HIGH VOL" if "PANIC" in reg else "BEAR TREND")
     if reg == "SIDEWAYS_CHOP":
-        return ("🟡", "SIDEWAYS CHOP", "rgba(251,191,36,0.12)", "#FCD34D", "rgba(251,191,36,0.32)")
-    return ("⚪", reg, "rgba(148,163,184,0.12)", "#CBD5E1", "rgba(148,163,184,0.28)")
+        return ("chip-amber", "SIDEWAYS CHOP")
+    return ("chip-cyan", reg)
 
 
 def humanize_signal(orb_sig: str, mtf_trend: str) -> str:
@@ -502,13 +545,14 @@ def humanize_signal(orb_sig: str, mtf_trend: str) -> str:
         "INSIDE_RANGE": "Inside Opening Range",
     }
     mtf_map = {
-        "BULLISH": "15m Trend Bullish",
-        "BEARISH": "15m Trend Bearish",
-        "NEUTRAL": "15m Trend Neutral",
+        "BULLISH": "15m Bullish",
+        "BEARISH": "15m Bearish",
+        "NEUTRAL": "15m Neutral",
     }
-    o_txt = orb_map.get(str(orb_sig or "").upper(), str(orb_sig or "N/A"))
-    m_txt = mtf_map.get(str(mtf_trend or "").upper(), str(mtf_trend or "N/A"))
-    return f"{o_txt} · {m_txt}"
+    return (
+        f"{orb_map.get(str(orb_sig or '').upper(), str(orb_sig or 'N/A'))} · "
+        f"{mtf_map.get(str(mtf_trend or '').upper(), str(mtf_trend or 'N/A'))}"
+    )
 
 
 def humanize_arm(arm_name: str) -> str:
@@ -537,9 +581,8 @@ def _extract_trade_date(trade: dict) -> date | None:
         raw = trade.get(key)
         if not raw:
             continue
-        s = str(raw).strip()[:10]
         try:
-            return datetime.strptime(s, "%Y-%m-%d").date()
+            return datetime.strptime(str(raw).strip()[:10], "%Y-%m-%d").date()
         except Exception:
             continue
     return None
@@ -566,72 +609,63 @@ def _fmt_inr(val: float, signed: bool = False) -> str:
 
 
 def _read_ci_gate_snapshot() -> dict | None:
-    ci_status_path = BASE_DIR / "backtest_output" / "ci_gate_status.json"
-    if not ci_status_path.exists():
+    p = BASE_DIR / "backtest_output" / "ci_gate_status.json"
+    if not p.exists():
         return None
     try:
-        return json.loads(ci_status_path.read_text(encoding="utf-8"))
+        return json.loads(p.read_text(encoding="utf-8"))
     except Exception:
         return None
 
 
 def _read_rotation_gate_snapshot() -> dict:
-    report_path = BASE_DIR / "backtest_output" / "rotation_report.json"
-    if not report_path.exists():
+    p = BASE_DIR / "backtest_output" / "rotation_report.json"
+    if not p.exists():
         return {}
     try:
-        data = json.loads(report_path.read_text(encoding="utf-8"))
+        data = json.loads(p.read_text(encoding="utf-8"))
         return data if isinstance(data, dict) else {}
     except Exception:
         return {}
 
 
 # ==============================================================================
-# SESSION STATE & SIDEBAR CONTROLS
+# SESSION STATE & SIDEBAR
 # ==============================================================================
 if "pulse_engine" not in st.session_state:
     st.session_state.pulse_engine = AdaptiveTradeEngine()
 
 with st.sidebar:
-    st.markdown("### ⚙️ Terminal Controls")
+    st.markdown("### Terminal Controls")
     auto_sync = st.toggle("Live Auto-Sync (30s)", value=True, key="auto_live_sync")
     show_jargon = st.toggle("Show Technical Quant Codes", value=False, key="show_quant_jargon")
-    view_mode = st.radio(
-        "Trade Display Style",
-        ["Calm Cards", "Compact Table"],
-        index=0,
-        key="view_mode",
-    )
+    view_mode = st.radio("Trade Display Style", ["Cards", "Table"], index=0, key="view_mode")
     if st.button("Refresh Data Now", icon=":material/refresh:", use_container_width=True):
         st.rerun()
 
     st.divider()
-    st.markdown("### 💳 Capital Wallet")
+    st.markdown("### Capital Wallet")
     with st.form("manual_deposit_form", clear_on_submit=True):
         deposit_amt = st.number_input(
             "Amount (₹)", min_value=1000, max_value=10000000, value=25000, step=5000
         )
         deposit_note = st.text_input("Note (Optional)", placeholder="e.g., Added trading capital")
-        submitted = st.form_submit_button("Deposit Into Wallet", use_container_width=True)
-        if submitted:
+        if st.form_submit_button("Deposit Into Wallet", use_container_width=True):
             eng_tmp = refresh_engine_from_disk(st.session_state.pulse_engine, prefer_remote=True)
             updated_port = eng_tmp.add_manual_funds(
                 deposit_amt,
                 note=deposit_note or "Manual deposit via PulseAI App",
                 notify_telegram=True,
             )
-            ok = persist_portfolio_to_github(updated_port)
-            if ok:
+            if persist_portfolio_to_github(updated_port):
                 st.success(f"Deposited ₹{deposit_amt:,.0f} and synced to GitHub.")
             else:
-                st.warning(
-                    f"Deposited ₹{deposit_amt:,.0f} locally (set GITHUB_TOKEN to auto-commit to main)."
-                )
+                st.warning(f"Deposited ₹{deposit_amt:,.0f} locally (set GITHUB_TOKEN to sync).")
             st.rerun()
 
 
 # ==============================================================================
-# MAIN LIVE DASHBOARD FRAGMENT
+# MAIN DASHBOARD
 # ==============================================================================
 def _render_dashboard_body():
     engine = refresh_engine_from_disk(st.session_state.pulse_engine, prefer_remote=True)
@@ -643,15 +677,12 @@ def _render_dashboard_body():
 
     now_ist_dt = datetime.now(IST)
     today_ist_date = now_ist_dt.date()
-    now_ist_str = now_ist_dt.strftime("%d %b %Y • %I:%M %p IST")
+    now_ist_str = now_ist_dt.strftime("%d %b %Y · %I:%M %p IST")
     mins_now = now_ist_dt.hour * 60 + now_ist_dt.minute
-    market_open_now = (now_ist_dt.weekday() < 5) and (
-        (9 * 60 + 15) <= mins_now <= (15 * 60 + 30)
-    )
+    market_open_now = (now_ist_dt.weekday() < 5) and (555 <= mins_now <= 930)
 
     regime_info = weights.get("last_market_regime", {}) or {}
-    regime_name = regime_info.get("regime", "SIDEWAYS_CHOP")
-    reg_emoji, reg_label, reg_bg, reg_hex, reg_border = get_regime_style(regime_name)
+    reg_cls, reg_label = get_regime_chip(regime_info.get("regime", "SIDEWAYS_CHOP"))
     nifty_ltp = float(regime_info.get("nifty_ltp", 0.0) or 0.0)
     nifty_chg = float(regime_info.get("nifty_chg_pct", 0.0) or 0.0)
     vix_ltp = float(regime_info.get("vix_ltp", 0.0) or 0.0)
@@ -667,64 +698,52 @@ def _render_dashboard_body():
     ci_news = (ci_data or {}).get("news_check") or {}
     if isinstance(ci_news, dict) and ci_news.get("ok") is False:
         ci_news_label = "OFFLINE"
+        news_cls = "chip-amber"
     elif isinstance(ci_news, dict):
-        ci_news_label = f"{len(ci_news.get('risk_hits', []))} FLAGS"
+        hits = len(ci_news.get("risk_hits", []))
+        ci_news_label = f"{hits} FLAGS"
+        news_cls = "chip-coral" if hits else "chip-mint"
     else:
         ci_news_label = "N/A"
+        news_cls = "chip-cyan"
 
-    mkt_pill_cls = "pill-live" if market_open_now else "pill-closed"
-    mkt_pill_txt = "NSE LIVE SESSION" if market_open_now else "NSE CLOSED / POST-MKT"
+    mkt_cls = "chip-mint" if market_open_now else "chip-cyan"
+    mkt_txt = "NSE LIVE" if market_open_now else "POST-MKT"
+    gate_cls = "chip-mint" if ci_decision == "READY_FOR_PAPER_SHADOW" else ("chip-coral" if ci_decision == "BLOCKED" else "chip-amber")
+
     st.markdown(
         f"""
-        <div class="pulse-header">
-            <div class="pulse-brand">
-                <div class="pulse-logo">⚡</div>
+        <div class="hero-shell">
+            <div class="brand-wrap">
+                <div class="brand-mark">⚡</div>
                 <div>
-                    <h1 class="pulse-title">PulseAI — Calm NSE Research Terminal</h1>
-                    <p class="pulse-subtitle">{now_ist_str} · Read-Only Execution Guard Active</p>
+                    <h1 class="hero-title">PulseAI Terminal</h1>
+                    <p class="hero-sub">{now_ist_str} · Single-Writer State · Read-Only Live Guard</p>
                 </div>
             </div>
-            <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
-                <span class="pill-badge {mkt_pill_cls}">● {mkt_pill_txt}</span>
-                <span class="pill-badge" style="background:{reg_bg}; color:{reg_hex}; border-color:{reg_border};">
-                    {reg_emoji} {reg_label} ({size_mult:.2f}x)
-                </span>
-                <span class="pill-badge pill-guard">🛡️ {ci_decision}</span>
+            <div class="chip-row">
+                <span class="chip {mkt_cls}">● {mkt_txt}</span>
+                <span class="chip {reg_cls}">{reg_label} · {size_mult:.2f}x</span>
+                <span class="chip {gate_cls}">{ci_decision}</span>
+                <span class="chip {news_cls}">NEWS {ci_news_label}</span>
             </div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    nifty_cls = "pos-text" if nifty_chg >= 0 else "neg-text"
-    fii_cls = "pos-text" if fii_net >= 0 else "neg-text"
+    nifty_c = "c-mint" if nifty_chg >= 0 else "c-coral"
+    fii_c = "c-mint" if fii_net >= 0 else "c-coral"
     st.markdown(
         f"""
-        <div class="macro-tape">
-            <div style="display:flex; flex-wrap:wrap; gap:1.3rem; align-items:center;">
-                <span class="macro-item">
-                    <span class="macro-label">Nifty 50</span>
-                    <span class="macro-val">{nifty_ltp:,.2f}</span>
-                    <span class="macro-val {nifty_cls}">({nifty_chg:+.2f}%)</span>
-                </span>
-                <span class="macro-item">
-                    <span class="macro-label">India VIX</span>
-                    <span class="macro-val">{vix_ltp:.2f}</span>
-                </span>
-                <span class="macro-item">
-                    <span class="macro-label">FII Net</span>
-                    <span class="macro-val {fii_cls}">₹{fii_net:+,.0f} Cr</span>
-                </span>
-                <span class="macro-item">
-                    <span class="macro-label">Expiry</span>
-                    <span class="macro-val">{expiry_note}</span>
-                </span>
-                <span class="macro-item">
-                    <span class="macro-label">News Feed</span>
-                    <span class="macro-val">{ci_news_label}</span>
-                </span>
+        <div class="ticker-bar">
+            <div class="ticker-group">
+                <div class="ticker-cell"><span class="ticker-k">Nifty 50</span><span class="ticker-v">{nifty_ltp:,.2f}</span><span class="ticker-v {nifty_c}">{nifty_chg:+.2f}%</span></div>
+                <div class="ticker-cell"><span class="ticker-k">VIX</span><span class="ticker-v">{vix_ltp:.2f}</span></div>
+                <div class="ticker-cell"><span class="ticker-k">FII</span><span class="ticker-v {fii_c}">₹{fii_net:+,.0f} Cr</span></div>
+                <div class="ticker-cell"><span class="ticker-k">Expiry</span><span class="ticker-v">{expiry_note}</span></div>
             </div>
-            <div style="color:#8FA1B8; font-size:0.75rem;">{macro_summary}</div>
+            <div class="mono" style="font-size:0.72rem; color:#94A3B8;">{macro_summary}</div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -737,44 +756,40 @@ def _render_dashboard_body():
     win_rate = float(metrics.get("win_rate", 0.0) or 0.0)
     avail_cash = float(metrics.get("available_cash", 0.0) or 0.0)
     alloc_cap = float(metrics.get("allocated_capital", 0.0) or 0.0)
-    taxes_paid = float(
-        metrics.get("total_taxes_paid", portfolio.get("total_taxes_paid", 0.0)) or 0.0
-    )
+    taxes_paid = float(metrics.get("total_taxes_paid", portfolio.get("total_taxes_paid", 0.0)) or 0.0)
     gen_num = weights.get("generation", 1)
-    shadow_learned = int(
-        metrics.get("shadow_samples_learned", weights.get("shadow_samples_learned", 0)) or 0
-    )
+    shadow_learned = int(metrics.get("shadow_samples_learned", weights.get("shadow_samples_learned", 0)) or 0)
 
-    pnl_cls = "pos-text" if total_pnl_inr >= 0 else "neg-text"
-    unr_cls = "pos-text" if unrealized_inr >= 0 else "neg-text"
+    pnl_c = "c-mint" if total_pnl_inr >= 0 else "c-coral"
+    unr_c = "c-mint" if unrealized_inr >= 0 else "c-coral"
 
     st.markdown(
         f"""
-        <div class="kpi-grid">
-            <div class="kpi-card">
-                <div class="kpi-label">Total Equity</div>
-                <div class="kpi-value">{_fmt_inr(current_equity)}</div>
-                <div class="kpi-sub">Cash: {_fmt_inr(avail_cash)}</div>
+        <div class="bento-grid">
+            <div class="bento-card" style="--card-accent:#38BDF8;">
+                <div class="bento-label">Total Equity</div>
+                <div class="bento-value">{_fmt_inr(current_equity)}</div>
+                <div class="bento-meta">Cash {_fmt_inr(avail_cash)}</div>
             </div>
-            <div class="kpi-card">
-                <div class="kpi-label">Net Realized P&amp;L</div>
-                <div class="kpi-value {pnl_cls}">{_fmt_inr(total_pnl_inr, signed=True)}</div>
-                <div class="kpi-sub {pnl_cls}">Return: {total_pnl_pct:+.2f}% · Tax: {_fmt_inr(taxes_paid)}</div>
+            <div class="bento-card" style="--card-accent:{'#10B981' if total_pnl_inr >= 0 else '#F43F5E'};">
+                <div class="bento-label">Net Realized P&amp;L</div>
+                <div class="bento-value {pnl_c}">{_fmt_inr(total_pnl_inr, signed=True)}</div>
+                <div class="bento-meta {pnl_c}">{total_pnl_pct:+.2f}% · Tax {_fmt_inr(taxes_paid)}</div>
             </div>
-            <div class="kpi-card">
-                <div class="kpi-label">Live Unrealized MTM</div>
-                <div class="kpi-value {unr_cls}">{_fmt_inr(unrealized_inr, signed=True)}</div>
-                <div class="kpi-sub">Allocated: {_fmt_inr(alloc_cap)}</div>
+            <div class="bento-card" style="--card-accent:{'#10B981' if unrealized_inr >= 0 else '#F43F5E'};">
+                <div class="bento-label">Unrealized MTM</div>
+                <div class="bento-value {unr_c}">{_fmt_inr(unrealized_inr, signed=True)}</div>
+                <div class="bento-meta">Allocated {_fmt_inr(alloc_cap)}</div>
             </div>
-            <div class="kpi-card">
-                <div class="kpi-label">Win Rate</div>
-                <div class="kpi-value sky-text">{win_rate:.1f}%</div>
-                <div class="kpi-sub">Auto Square-Off: 15:15 IST</div>
+            <div class="bento-card" style="--card-accent:#818CF8;">
+                <div class="bento-label">Win Rate</div>
+                <div class="bento-value c-cyan">{win_rate:.1f}%</div>
+                <div class="bento-meta">Square-Off 15:15 IST</div>
             </div>
-            <div class="kpi-card">
-                <div class="kpi-label">AI Brain Generation</div>
-                <div class="kpi-value">Gen {gen_num}</div>
-                <div class="kpi-sub">Shadow Samples: {shadow_learned}</div>
+            <div class="bento-card" style="--card-accent:#F59E0B;">
+                <div class="bento-label">AI Brain</div>
+                <div class="bento-value c-indigo">Gen {gen_num}</div>
+                <div class="bento-meta">Shadow {shadow_learned} samples</div>
             </div>
         </div>
         """,
@@ -783,70 +798,56 @@ def _render_dashboard_body():
 
     t_live, t_history, t_ai, t_watchlist, t_audit = st.tabs(
         [
-            "📊 Live Desk",
-            "📜 Trade Log",
-            "🧠 AI Telemetry",
-            "🔭 Watchlist & Research",
-            "🛡️ Audit & Gates",
+            "Live Desk",
+            "Trade Log",
+            "AI Telemetry",
+            "Watchlist & Research",
+            "Audit & Gates",
         ]
     )
 
     open_trades = [t for t in trades if str(t.get("status", "")).upper() == "OPEN"]
 
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     # TAB 1: LIVE DESK
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     with t_live:
-        col_pos, col_eq = st.columns([1.6, 1.0], gap="large")
+        col_pos, col_eq = st.columns([1.62, 1.0], gap="large")
         with col_pos:
             st.markdown(f"#### Open Intraday Positions ({len(open_trades)})")
             if not open_trades:
-                st.info("No open intraday positions right now. Waiting for calm, high-conviction NSE setups.")
+                st.info("No open intraday positions. Waiting for high-conviction NSE setups.")
             else:
                 for t in open_trades:
                     sym = t.get("symbol", "N/A")
                     act = str(t.get("action", "BUY")).upper()
-                    act_cls = "pos-text" if act == "BUY" else "neg-text"
-                    entry_p = float(t.get("entry_price", 0.0) or 0.0)
-                    sl_p = float(t.get("stop_loss", 0.0) or 0.0)
-                    t1_p = float(t.get("target_1", t.get("initial_target", 0.0)) or 0.0)
-                    qty = int(t.get("qty", 0) or 0)
+                    side_chip = "chip-mint" if act == "BUY" else "chip-coral"
                     unr = float(t.get("unrealized_pnl_inr", 0.0) or 0.0)
-                    conv = float(t.get("conviction", 0.0) or 0.0)
-                    rvol = float(t.get("rvol_normalized", t.get("vol_ratio", 0.0)) or 0.0)
+                    u_cls = "c-mint" if unr >= 0 else "c-coral"
                     arm = humanize_arm(t.get("strategy_arm", ""))
-                    sig_txt = humanize_signal(t.get("orb_signal", ""), t.get("mtf_15m_trend", ""))
-                    note = t.get("trade_management_note") or t.get("headline") or "Active position monitoring."
-                    u_cls = "pos-text" if unr >= 0 else "neg-text"
-                    jargon = (
-                        f" | Arm: {t.get('strategy_arm', '')} | Delivery: {t.get('delivery_pct', 0)}%"
-                        if show_jargon
-                        else ""
-                    )
+                    jargon = f" · {t.get('strategy_arm', '')}" if show_jargon else ""
                     st.markdown(
                         f"""
-                        <div class="trade-card">
-                            <div class="trade-card-head">
+                        <div class="pos-card">
+                            <div class="pos-head">
                                 <div>
-                                    <span style="font-size:1rem; font-weight:700; color:#F8FAFC;">{sym}</span>
-                                    <span class="pill-badge {act_cls}" style="margin-left:0.4rem;">{act}</span>
-                                    <span style="font-size:0.76rem; color:#8FA1B8; margin-left:0.5rem;">{arm}{jargon}</span>
+                                    <strong style="font-size:1.02rem; color:#FFF;">{sym}</strong>
+                                    <span class="chip {side_chip}" style="margin-left:0.45rem;">{act}</span>
+                                    <span style="font-size:0.77rem; color:#94A3B8; margin-left:0.45rem;">{arm}{jargon}</span>
                                 </div>
-                                <div class="mono {u_cls}" style="font-size:1rem; font-weight:600;">
-                                    {_fmt_inr(unr, signed=True)}
-                                </div>
+                                <div class="mono {u_cls}" style="font-size:1rem; font-weight:700;">{_fmt_inr(unr, signed=True)}</div>
                             </div>
-                            <div class="trade-metrics-row">
-                                <div><div class="tm-label">Qty</div><div class="tm-val">{qty}</div></div>
-                                <div><div class="tm-label">Entry</div><div class="tm-val">₹{entry_p:,.2f}</div></div>
-                                <div><div class="tm-label">Stop Loss</div><div class="tm-val neg-text">₹{sl_p:,.2f}</div></div>
-                                <div><div class="tm-label">Target 1</div><div class="tm-val pos-text">₹{t1_p:,.2f}</div></div>
-                                <div><div class="tm-label">Conviction</div><div class="tm-val sky-text">{conv:.1f}/100</div></div>
-                                <div><div class="tm-label">RVOL</div><div class="tm-val">{rvol:.2f}x</div></div>
+                            <div class="pos-grid">
+                                <div><div class="pos-k">Qty</div><div class="pos-v">{int(t.get('qty', 0) or 0)}</div></div>
+                                <div><div class="pos-k">Entry</div><div class="pos-v">₹{float(t.get('entry_price', 0.0) or 0.0):,.2f}</div></div>
+                                <div><div class="pos-k">Stop</div><div class="pos-v c-coral">₹{float(t.get('stop_loss', 0.0) or 0.0):,.2f}</div></div>
+                                <div><div class="pos-k">Target 1</div><div class="pos-v c-mint">₹{float(t.get('target_1', t.get('initial_target', 0.0)) or 0.0):,.2f}</div></div>
+                                <div><div class="pos-k">Conviction</div><div class="pos-v c-cyan">{float(t.get('conviction', 0.0) or 0.0):.1f}/100</div></div>
+                                <div><div class="pos-k">RVOL</div><div class="pos-v">{float(t.get('rvol_normalized', t.get('vol_ratio', 0.0)) or 0.0):.2f}x</div></div>
                             </div>
-                            <div class="trade-note">
-                                <strong>Signal:</strong> {sig_txt}<br/>
-                                <strong>Guard:</strong> {note}
+                            <div class="pos-note">
+                                <strong>Signal:</strong> {humanize_signal(t.get("orb_signal", ""), t.get("mtf_15m_trend", ""))}<br/>
+                                <strong>Guard:</strong> {t.get("trade_management_note") or t.get("headline") or "Active position monitoring."}
                             </div>
                         </div>
                         """,
@@ -858,21 +859,18 @@ def _render_dashboard_body():
             eq_log = portfolio.get("daily_equity_log", []) or []
             if eq_log:
                 eq_df = pd.DataFrame(eq_log)
-                if "date" in eq_df.columns and "equity" in eq_df.columns:
+                if {"date", "equity"}.issubset(eq_df.columns):
                     chart = (
                         alt.Chart(eq_df)
                         .mark_area(
-                            line={"color": "#2DD4BF", "strokeWidth": 2.25},
+                            line={"color": "#38BDF8", "strokeWidth": 2.4},
                             color=alt.Gradient(
                                 gradient="linear",
                                 stops=[
-                                    alt.GradientStop(color="rgba(45,212,191,0.26)", offset=0),
-                                    alt.GradientStop(color="rgba(45,212,191,0.02)", offset=1),
+                                    alt.GradientStop(color="rgba(56,189,248,0.34)", offset=0),
+                                    alt.GradientStop(color="rgba(16,185,129,0.02)", offset=1),
                                 ],
-                                x1=1,
-                                x2=1,
-                                y1=1,
-                                y2=0,
+                                x1=1, x2=1, y1=1, y2=0,
                             ),
                         )
                         .encode(
@@ -880,59 +878,39 @@ def _render_dashboard_body():
                             y=alt.Y("equity:Q", title="Equity (₹)", scale=alt.Scale(zero=False)),
                             tooltip=["date", "equity"],
                         )
-                        .properties(height=285)
+                        .properties(height=290)
                     )
                     st.altair_chart(chart, use_container_width=True)
                 else:
-                    st.caption("Equity log missing `date` or `equity` fields.")
+                    st.caption("Equity log missing `date` or `equity`.")
             else:
                 st.caption("No daily equity curve points recorded yet.")
 
-    # --------------------------------------------------------------------------
-    # TAB 2: TRADE LOG & ANALYTICS
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
+    # TAB 2: TRADE LOG
+    # ----------------------------------------------------------------------
     with t_history:
-        f_col1, f_col2, f_col3, f_col4 = st.columns([1.4, 1.1, 1.3, 0.7])
-        with f_col1:
-            search_q = st.text_input(
-                "Search stock or sector",
-                placeholder="e.g., NIFTYBEES, Banking, Target...",
-                key="search_query",
-            )
-        with f_col2:
+        f1, f2, f3, f4 = st.columns([1.4, 1.1, 1.3, 0.7])
+        with f1:
+            search_q = st.text_input("Search symbol, sector, or note", placeholder="NIFTYBEES, Banking...", key="search_query")
+        with f2:
             quick_f = st.selectbox(
                 "Filter",
-                [
-                    "All Trades",
-                    "Open Only",
-                    "Settled Only",
-                    "Profitable Only",
-                    "BUY Only",
-                    "SELL (SHORT) Only",
-                ],
+                ["All Trades", "Open Only", "Settled Only", "Profitable Only", "BUY Only", "SELL (SHORT) Only"],
                 key="quick_filter",
             )
-        with f_col3:
-            date_enabled = st.checkbox(
-                "Filter by date range",
-                value=False,
-                key="date_filter_enabled",
-            )
+        with f3:
+            date_enabled = st.checkbox("Filter by date range", value=False, key="date_filter_enabled")
             all_dates = [d for d in (_extract_trade_date(t) for t in trades) if d is not None]
             min_d = min(all_dates) if all_dates else today_ist_date
             max_d = max(all_dates) if all_dates else today_ist_date
             start_d, end_d = (None, None)
             if date_enabled:
-                picked = st.date_input(
-                    "Select From and To Dates",
-                    value=(min_d, max_d),
-                    min_value=min_d,
-                    max_value=max(max_d, today_ist_date),
-                )
+                picked = st.date_input("From -> To", value=(min_d, max_d), min_value=min_d, max_value=max(max_d, today_ist_date))
                 start_d, end_d = _normalize_date_range(picked)
-        with f_col4:
+        with f4:
             st.markdown("<div style='height:1.65rem;'></div>", unsafe_allow_html=True)
-            if st.button("Reset Filters", use_container_width=True, key="reset_trade_filters"):
+            if st.button("Reset", use_container_width=True, key="reset_trade_filters"):
                 st.session_state.search_query = ""
                 st.session_state.quick_filter = "All Trades"
                 st.session_state.date_filter_enabled = False
@@ -941,9 +919,7 @@ def _render_dashboard_body():
         def _keep_trade(t: dict) -> bool:
             is_open = str(t.get("status", "")).upper() == "OPEN"
             act = str(t.get("action", "")).upper()
-            pnl_val = float(
-                (t.get("unrealized_pnl_inr") if is_open else t.get("pnl_inr")) or 0.0
-            )
+            pnl_val = float((t.get("unrealized_pnl_inr") if is_open else t.get("pnl_inr")) or 0.0)
             if quick_f == "Open Only" and not is_open:
                 return False
             if quick_f == "Settled Only" and is_open:
@@ -959,47 +935,25 @@ def _render_dashboard_body():
                 if td is None or not (start_d <= td <= end_d):
                     return False
             if search_q:
-                hay = " ".join(
-                    str(t.get(k, ""))
-                    for k in ("symbol", "sector", "headline", "status", "mistake_diagnosis")
-                ).lower()
+                hay = " ".join(str(t.get(k, "")) for k in ("symbol", "sector", "headline", "status", "mistake_diagnosis")).lower()
                 if search_q.strip().lower() not in hay:
                     return False
             return True
 
         filtered_trades = [t for t in trades if _keep_trade(t)]
-        f_pnl = sum(
-            float(
-                (
-                    t.get("unrealized_pnl_inr")
-                    if str(t.get("status", "")).upper() == "OPEN"
-                    else t.get("pnl_inr")
-                )
-                or 0.0
-            )
-            for t in filtered_trades
-        )
+        f_pnl = sum(float((t.get("unrealized_pnl_inr") if str(t.get("status", "")).upper() == "OPEN" else t.get("pnl_inr")) or 0.0) for t in filtered_trades)
         f_settled = [t for t in filtered_trades if str(t.get("status", "")).upper() != "OPEN"]
         f_wins = sum(1 for t in f_settled if float(t.get("pnl_inr", 0.0) or 0.0) > 0)
         f_wr = (f_wins / len(f_settled) * 100.0) if f_settled else 0.0
-        f_pnl_cls = "pos-text" if f_pnl >= 0 else "neg-text"
+        f_pnl_c = "c-mint" if f_pnl >= 0 else "c-coral"
 
         st.markdown(
             f"""
-            <div class="filter-summary-box">
-                <div class="filter-summary-grid">
-                    <div class="filter-summary-item">
-                        <div class="fs-label">Matching Trades</div>
-                        <div class="fs-val">{len(filtered_trades)}</div>
-                    </div>
-                    <div class="filter-summary-item">
-                        <div class="fs-label">Filtered Net P&amp;L</div>
-                        <div class="fs-val {f_pnl_cls}">{_fmt_inr(f_pnl, signed=True)}</div>
-                    </div>
-                    <div class="filter-summary-item">
-                        <div class="fs-label">Settled Win Rate</div>
-                        <div class="fs-val">{f_wr:.1f}% ({f_wins}/{len(f_settled)})</div>
-                    </div>
+            <div class="summary-strip">
+                <div class="summary-grid">
+                    <div><div class="summary-k">Matching Trades</div><div class="summary-v">{len(filtered_trades)}</div></div>
+                    <div><div class="summary-k">Filtered Net P&amp;L</div><div class="summary-v {f_pnl_c}">{_fmt_inr(f_pnl, signed=True)}</div></div>
+                    <div><div class="summary-k">Settled Win Rate</div><div class="summary-v c-cyan">{f_wr:.1f}% ({f_wins}/{len(f_settled)})</div></div>
                 </div>
             </div>
             """,
@@ -1008,60 +962,54 @@ def _render_dashboard_body():
 
         if not filtered_trades:
             st.info("No trades match the active filters.")
-        elif view_mode == "Compact Table":
-            rows = []
-            for t in reversed(filtered_trades):
-                is_open = str(t.get("status", "")).upper() == "OPEN"
-                rows.append(
-                    {
-                        "Date": str(_extract_trade_date(t) or t.get("date", "")),
-                        "Symbol": t.get("symbol", ""),
-                        "Side": t.get("action", ""),
-                        "Status": t.get("status", ""),
-                        "Entry (₹)": float(t.get("entry_price", 0.0) or 0.0),
-                        "Exit (₹)": float(t.get("exit_price", 0.0) or 0.0),
-                        "P&L (₹)": float(
-                            (t.get("unrealized_pnl_inr") if is_open else t.get("pnl_inr")) or 0.0
-                        ),
-                        "Hold (m)": int(t.get("hold_minutes", 0) or 0),
-                    }
-                )
+        elif view_mode == "Table":
+            rows = [
+                {
+                    "Date": str(_extract_trade_date(t) or t.get("date", "")),
+                    "Symbol": t.get("symbol", ""),
+                    "Side": t.get("action", ""),
+                    "Status": t.get("status", ""),
+                    "Entry (₹)": float(t.get("entry_price", 0.0) or 0.0),
+                    "Exit (₹)": float(t.get("exit_price", 0.0) or 0.0),
+                    "P&L (₹)": float((t.get("unrealized_pnl_inr") if str(t.get("status", "")).upper() == "OPEN" else t.get("pnl_inr")) or 0.0),
+                    "Hold (m)": int(t.get("hold_minutes", 0) or 0),
+                }
+                for t in reversed(filtered_trades)
+            ]
             st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
         else:
             for t in reversed(filtered_trades[:50]):
                 is_open = str(t.get("status", "")).upper() == "OPEN"
-                pnl_v = float(
-                    (t.get("unrealized_pnl_inr") if is_open else t.get("pnl_inr")) or 0.0
-                )
-                p_cls = "pos-text" if pnl_v >= 0 else "neg-text"
+                pnl_v = float((t.get("unrealized_pnl_inr") if is_open else t.get("pnl_inr")) or 0.0)
+                p_cls = "c-mint" if pnl_v >= 0 else "c-coral"
                 diag = t.get("mistake_diagnosis") or t.get("trade_management_note") or ""
                 st.markdown(
                     f"""
-                    <div class="trade-card">
-                        <div class="trade-card-head">
+                    <div class="pos-card">
+                        <div class="pos-head">
                             <div>
-                                <span style="font-weight:700; color:#F8FAFC;">{t.get('symbol', '')}</span>
-                                <span class="pill-badge" style="margin-left:0.35rem;">{t.get('action', '')}</span>
-                                <span class="pill-badge" style="margin-left:0.25rem;">{t.get('status', '')}</span>
-                                <span style="font-size:0.75rem; color:#8FA1B8; margin-left:0.4rem;">{_extract_trade_date(t) or ''}</span>
+                                <strong style="color:#FFF;">{t.get('symbol', '')}</strong>
+                                <span class="chip" style="margin-left:0.35rem;">{t.get('action', '')}</span>
+                                <span class="chip" style="margin-left:0.25rem;">{t.get('status', '')}</span>
+                                <span style="font-size:0.75rem; color:#94A3B8; margin-left:0.4rem;">{_extract_trade_date(t) or ''}</span>
                             </div>
-                            <div class="mono {p_cls}" style="font-weight:600;">{_fmt_inr(pnl_v, signed=True)} ({float(t.get('pnl_pct', 0.0) or 0.0):+.2f}%)</div>
+                            <div class="mono {p_cls}" style="font-weight:700;">{_fmt_inr(pnl_v, signed=True)} ({float(t.get('pnl_pct', 0.0) or 0.0):+.2f}%)</div>
                         </div>
-                        <div class="trade-metrics-row">
-                            <div><div class="tm-label">Entry</div><div class="tm-val">₹{float(t.get('entry_price', 0.0) or 0.0):,.2f}</div></div>
-                            <div><div class="tm-label">Exit</div><div class="tm-val">₹{float(t.get('exit_price', 0.0) or 0.0):,.2f}</div></div>
-                            <div><div class="tm-label">Charges</div><div class="tm-val">₹{float(t.get('charges_inr', 0.0) or 0.0):,.2f}</div></div>
-                            <div><div class="tm-label">Hold</div><div class="tm-val">{int(t.get('hold_minutes', 0) or 0)} min</div></div>
+                        <div class="pos-grid">
+                            <div><div class="pos-k">Entry</div><div class="pos-v">₹{float(t.get('entry_price', 0.0) or 0.0):,.2f}</div></div>
+                            <div><div class="pos-k">Exit</div><div class="pos-v">₹{float(t.get('exit_price', 0.0) or 0.0):,.2f}</div></div>
+                            <div><div class="pos-k">Charges</div><div class="pos-v">₹{float(t.get('charges_inr', 0.0) or 0.0):,.2f}</div></div>
+                            <div><div class="pos-k">Hold</div><div class="pos-v">{int(t.get('hold_minutes', 0) or 0)} min</div></div>
                         </div>
-                        {f'<div class="trade-note">{diag}</div>' if diag else ''}
+                        {f'<div class="pos-note">{diag}</div>' if diag else ''}
                     </div>
                     """,
                     unsafe_allow_html=True,
                 )
 
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     # TAB 3: AI TELEMETRY
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     with t_ai:
         c_ml, c_bandit = st.columns([1.0, 1.35], gap="large")
         with c_ml:
@@ -1084,34 +1032,30 @@ def _render_dashboard_body():
             st.markdown("#### Strategy Success Rates (Thompson Sampling)")
             arms = weights.get("bandit_arms", {}) or {}
             if arms:
-                arm_rows = []
-                for k, v in arms.items():
-                    alpha = float(v.get("alpha", 1.0) or 1.0)
-                    beta = float(v.get("beta", 1.0) or 1.0)
-                    arm_rows.append(
-                        {
-                            "Strategy": humanize_arm(k),
-                            "Trades": int(v.get("trades", 0) or 0),
-                            "Posterior Win %": round(alpha / max(alpha + beta, 1e-6) * 100.0, 1),
-                            "Net P&L (₹)": float(v.get("net_pnl_inr", 0.0) or 0.0),
-                        }
-                    )
+                arm_rows = [
+                    {
+                        "Strategy": humanize_arm(k),
+                        "Trades": int(v.get("trades", 0) or 0),
+                        "Posterior Win %": round(float(v.get("alpha", 1.0) or 1.0) / max(float(v.get("alpha", 1.0) or 1.0) + float(v.get("beta", 1.0) or 1.0), 1e-6) * 100.0, 1),
+                        "Net P&L (₹)": float(v.get("net_pnl_inr", 0.0) or 0.0),
+                    }
+                    for k, v in arms.items()
+                ]
                 st.dataframe(pd.DataFrame(arm_rows), use_container_width=True, hide_index=True)
 
             st.markdown("#### Stock Archetype Memory")
             archs = weights.get("archetype_memory", {}) or {}
             if archs:
-                arch_rows = []
-                for k, v in archs.items():
-                    arch_rows.append(
-                        {
-                            "Archetype": humanize_archetype(k),
-                            "Trades": int(v.get("trades", 0) or 0),
-                            "Weighted Wins": round(float(v.get("weighted_wins", 0.0) or 0.0), 2),
-                            "Weighted Losses": round(float(v.get("weighted_losses", 0.0) or 0.0), 2),
-                            "SL Mult Adj": round(float(v.get("sl_mult_adj", 1.0) or 1.0), 2),
-                        }
-                    )
+                arch_rows = [
+                    {
+                        "Archetype": humanize_archetype(k),
+                        "Trades": int(v.get("trades", 0) or 0),
+                        "Weighted Wins": round(float(v.get("weighted_wins", 0.0) or 0.0), 2),
+                        "Weighted Losses": round(float(v.get("weighted_losses", 0.0) or 0.0), 2),
+                        "SL Mult Adj": round(float(v.get("sl_mult_adj", 1.0) or 1.0), 2),
+                    }
+                    for k, v in archs.items()
+                ]
                 st.dataframe(pd.DataFrame(arch_rows), use_container_width=True, hide_index=True)
 
         st.markdown("#### Shadow Ledger (Vetoed Counterfactuals)")
@@ -1122,9 +1066,9 @@ def _render_dashboard_body():
         else:
             st.caption("No shadow setups recorded yet.")
 
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     # TAB 4: WATCHLIST & RESEARCH (SCOPED SAFELY INSIDE t_watchlist)
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     with t_watchlist:
         if ci_data is not None:
             ci_ts = str(ci_data.get("timestamp_utc", ""))[:19].replace("T", " ")
@@ -1154,8 +1098,8 @@ def _render_dashboard_body():
             both_halves = bool(gate_src.get("both_halves_positive", False))
             approved = bool(gate_src.get("approved", False))
 
-            g_col1, g_col2 = st.columns([2.6, 1.4])
-            with g_col1:
+            g1, g2 = st.columns([2.6, 1.4])
+            with g1:
                 st.progress(
                     pct,
                     text=(
@@ -1163,10 +1107,8 @@ def _render_dashboard_body():
                         f"({'APPROVED' if approved else 'PAPER_RESEARCH_ONLY'})"
                     ),
                 )
-            with g_col2:
-                st.caption(
-                    f"PF: **{pf_val:.2f}** · Dual-Half Net: **{'PASS' if both_halves else 'FAIL'}**"
-                )
+            with g2:
+                st.caption(f"PF: **{pf_val:.2f}** · Dual-Half Net: **{'PASS' if both_halves else 'FAIL'}**")
 
         st.markdown("#### Pre-Market & Intraday Watchlist")
         raw_wl = _load_state_json("morning_watchlist.json", [], prefer_remote=True)
@@ -1183,21 +1125,15 @@ def _render_dashboard_body():
         st.divider()
         with st.expander("BTST / 3-Day Swing Research Watchlist (Read-Only)", expanded=False):
             st.caption("Read-only research watchlist — does not execute trades or modify trade_engine.py state.")
-            col1, col2 = st.columns([3, 1])
-            with col1:
-                setup_filter = st.radio(
-                    "Filter",
-                    ["All", "BTST (1D)", "SWING (3D)"],
-                    horizontal=True,
-                    key="swing_watchlist_filter",
-                )
-            with col2:
+            c1, c2 = st.columns([3, 1])
+            with c1:
+                setup_filter = st.radio("Filter", ["All", "BTST (1D)", "SWING (3D)"], horizontal=True, key="swing_watchlist_filter")
+            with c2:
                 if st.button("Refresh Watchlist", key="refresh_swing_watchlist"):
                     fetch_read_only_swing_candidates.clear()
 
             swing_df, nifty_up = fetch_read_only_swing_candidates()
             st.write(f"Nifty 50 Daily Trend (> EMA20): **{'BULLISH' if nifty_up else 'CAUTION / NON-BULLISH'}**")
-
             if swing_df.empty:
                 st.info("No BTST or 3-day swing candidates meet the current daily filters.")
             else:
@@ -1218,27 +1154,21 @@ def _render_dashboard_body():
                 with c1:
                     st.markdown("**ETF Rotation (0.001% Sell STT)**")
                     st.json(rot_report.get("etf_rotation", {}).get("promotion_gate", {}))
-                    etf_cands = pd.DataFrame(
-                        rot_report.get("etf_rotation", {}).get("latest_candidates", [])
-                    )
+                    etf_cands = pd.DataFrame(rot_report.get("etf_rotation", {}).get("latest_candidates", []))
                     if not etf_cands.empty:
                         st.dataframe(etf_cands, use_container_width=True, hide_index=True)
                 with c2:
                     st.markdown("**Large-Cap Delivery Rotation**")
-                    st.json(
-                        rot_report.get("large_cap_delivery_rotation", {}).get("promotion_gate", {})
-                    )
-                    eq_cands = pd.DataFrame(
-                        rot_report.get("large_cap_delivery_rotation", {}).get("latest_candidates", [])
-                    )
+                    st.json(rot_report.get("large_cap_delivery_rotation", {}).get("promotion_gate", {}))
+                    eq_cands = pd.DataFrame(rot_report.get("large_cap_delivery_rotation", {}).get("latest_candidates", []))
                     if not eq_cands.empty:
                         st.dataframe(eq_cands, use_container_width=True, hide_index=True)
             else:
                 st.info("Run `python rotation_research.py --period 2y` to generate the OOS rotation report.")
 
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     # TAB 5: AUDIT & GATES
-    # --------------------------------------------------------------------------
+    # ----------------------------------------------------------------------
     with t_audit:
         render_audit_tab(
             trade_history=trades,
