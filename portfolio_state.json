@@ -1,16 +1,21 @@
 {
   "initial_capital": 150000.0,
-  "manual_deposits": 50000.0,
-  "total_capital_contributed": 200000.0,
+  "manual_deposits": 850000.0,
+  "total_capital_contributed": 1000000.0,
   "deposit_history": [
     {
       "timestamp": "2026-12-23 10:19:45 PM IST",
       "amount": 50000.0,
       "note": "Manual deposit via PulseAI App"
+    },
+    {
+      "timestamp": "2026-12-23 10:20:03 PM IST",
+      "amount": 800000.0,
+      "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 199419.61,
-  "available_cash": 199419.61,
+  "current_equity": 999419.61,
+  "available_cash": 999419.61,
   "allocated_capital": 0,
   "total_realized_pnl": -580.39,
   "total_taxes_paid": 66.79,
