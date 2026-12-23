@@ -1458,5 +1458,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-22"
+  },
+  {
+    "timestamp_ist": "2026-12-23 10:26:59 IST",
+    "date": "2026-12-23",
+    "event": "ENTRY",
+    "symbol": "DIXON",
+    "action": "SELL (SHORT)",
+    "price": 12221.87,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-23_DIXON_1026"
+  },
+  {
+    "timestamp_ist": "2026-12-23 10:27:00 IST",
+    "date": "2026-12-23",
+    "event": "ENTRY",
+    "symbol": "MARUTI",
+    "action": "SELL (SHORT)",
+    "price": 13320.67,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-23_MARUTI_1026"
   }
 ]
