@@ -575,6 +575,17 @@ def _read_ci_gate_snapshot() -> dict | None:
         return None
 
 
+def _read_rotation_gate_snapshot() -> dict:
+    report_path = BASE_DIR / "backtest_output" / "rotation_report.json"
+    if not report_path.exists():
+        return {}
+    try:
+        data = json.loads(report_path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
 # ==============================================================================
 # SESSION STATE & SIDEBAR CONTROLS
 # ==============================================================================
@@ -1129,6 +1140,33 @@ def _render_dashboard_body():
                 st.warning(banner_msg)
         else:
             st.caption("CI Gate: no `backtest_output/ci_gate_status.json` yet (run `python ci_gate.py --with-news`).")
+
+        rot_data = _read_rotation_gate_snapshot()
+        etf_gate = (rot_data.get("etf_rotation") or {}).get("promotion_gate") or {}
+        ci_gate_details = ((ci_data or {}).get("execution_gate") or {}).get("gate_details") or {}
+        gate_src = etf_gate or ci_gate_details
+
+        if gate_src:
+            closed_trades = int(gate_src.get("trades", 0) or 0)
+            target_trades = 25
+            pct = min(max(closed_trades / target_trades, 0.0), 1.0)
+            pf_val = float(gate_src.get("profit_factor", 0.0) or 0.0)
+            both_halves = bool(gate_src.get("both_halves_positive", False))
+            approved = bool(gate_src.get("approved", False))
+
+            g_col1, g_col2 = st.columns([2.6, 1.4])
+            with g_col1:
+                st.progress(
+                    pct,
+                    text=(
+                        f"OOS Promotion Gate: **{closed_trades}/{target_trades}** closed ETF rotations "
+                        f"({'APPROVED' if approved else 'PAPER_RESEARCH_ONLY'})"
+                    ),
+                )
+            with g_col2:
+                st.caption(
+                    f"PF: **{pf_val:.2f}** · Dual-Half Net: **{'PASS' if both_halves else 'FAIL'}**"
+                )
 
         st.markdown("#### Pre-Market & Intraday Watchlist")
         raw_wl = _load_state_json("morning_watchlist.json", [], prefer_remote=True)
