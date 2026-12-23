@@ -3,21 +3,22 @@
   "manual_deposits": 0,
   "total_capital_contributed": 150000.0,
   "deposit_history": [],
-  "current_equity": 149632.81,
-  "available_cash": 110723.64,
-  "allocated_capital": 38909.17,
-  "total_realized_pnl": -367.19,
-  "total_taxes_paid": 26.27,
+  "current_equity": 149578.69,
+  "available_cash": 123990.19,
+  "allocated_capital": 25588.5,
+  "total_realized_pnl": -421.31,
+  "total_taxes_paid": 39.71,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (MARUTI SELL (SHORT), \u20b9-54 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-367 net): Failed due to MOMENTUM_BREAKOUT on HIGH_VOL_MIDCAP underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
   ],
   "daily_equity_log": [
     {
       "date": "2026-12-23",
-      "equity": 149632.81,
-      "pnl": -367.19
+      "equity": 149578.69,
+      "pnl": -421.31
     }
   ]
 }
