@@ -1091,6 +1091,30 @@ def _render_dashboard_body():
     # TAB 4: PRE-MARKET & WATCHLIST
     # --------------------------------------------------------------------------
     with t_watchlist:
+        ci_status_path = Path("backtest_output/ci_gate_status.json")
+        if ci_status_path.exists():
+            try:
+                ci_data = json.loads(ci_status_path.read_text(encoding="utf-8"))
+                ci_decision = str(ci_data.get("decision", "UNKNOWN"))
+                ci_ts = str(ci_data.get("timestamp_utc", ""))[:19].replace("T", " ")
+                ci_gate = ci_data.get("execution_gate", {})
+                ci_reason = ci_gate.get("reason", "n/a")
+                ci_news = ci_data.get("news_check") or {}
+                ci_hits = len(ci_news.get("risk_hits", [])) if isinstance(ci_news, dict) else 0
+                banner_msg = (
+                    f"CI Gate: **{ci_decision}** | Reason: `{ci_reason}` "
+                    f"| News flags: **{ci_hits}** | UTC: `{ci_ts or 'n/a'}`"
+                )
+                if ci_decision == "BLOCKED":
+                    st.error(banner_msg)
+                elif ci_decision == "READY_FOR_PAPER_SHADOW":
+                    st.success(banner_msg)
+                else:
+                    st.warning(banner_msg)
+            except Exception as ci_exc:
+                st.caption(f"CI Gate banner unavailable: {ci_exc}")
+        else:
+            st.caption("CI Gate: no `backtest_output/ci_gate_status.json` yet (run `python ci_gate.py --with-news`).")
         st.markdown("#### Pre-Market & Intraday Watchlist")
         raw_wl = _load_state_json("morning_watchlist.json", [], prefer_remote=True)
         wl_items = raw_wl.get("items", []) if isinstance(raw_wl, dict) else (raw_wl or [])
