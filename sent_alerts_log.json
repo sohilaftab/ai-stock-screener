@@ -1488,5 +1488,15 @@
     "price": 852.95,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-23_HDFCBANK_1042"
+  },
+  {
+    "timestamp_ist": "2026-12-23 11:11:47 IST",
+    "date": "2026-12-23",
+    "event": "EXIT",
+    "symbol": "DIXON",
+    "action": "SELL (SHORT)",
+    "price": 12392.33,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-23_DIXON_1026"
   }
 ]
