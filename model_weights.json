@@ -54,10 +54,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25333.3,
-    "nifty_chg_pct": -0.44,
-    "vix_ltp": 13.4,
-    "vix_chg_pct": -1.65,
+    "nifty_ltp": 25338.35,
+    "nifty_chg_pct": -0.42,
+    "vix_ltp": 13.39,
+    "vix_chg_pct": -1.69,
     "fii_net_cr": -2534.31,
     "dii_net_cr": 3331.44,
     "buy_adj": -10.0,
@@ -88,9 +88,9 @@
         "^CNXMETAL": 0.0
       },
       "summary": "INFLATION_RATE_SHOCK | Brent $93.9 (+3.6%) | US10Y 5.01% (+0.1bps) | USD/INR 92.94 (+0.61%) | Nasdaq +0.52%",
-      "updated_at": "10:31 AM IST"
+      "updated_at": "10:36 AM IST"
     },
-    "updated_at": "10:31 AM IST",
+    "updated_at": "10:36 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
