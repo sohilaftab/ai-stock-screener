@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-22 14:27:05 IST",
-    "date": "2026-12-22",
-    "mode": "autonomous_cycle",
-    "symbol": "TECHM",
-    "signal": "WATCH",
-    "ltp": 935.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Motilal Oswal bets on this medtech stock to tap India's $32 billion opportunity, sees 25% upside",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-22 14:31:52 IST",
     "date": "2026-12-22",
     "mode": "manage_only",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-23 11:46:56 IST",
+    "date": "2026-12-23",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
+  },
+  {
+    "timestamp_ist": "2026-12-23 11:51:52 IST",
     "date": "2026-12-23",
     "mode": "risk_gate",
     "symbol": "HEARTBEAT",
