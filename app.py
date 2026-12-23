@@ -1148,7 +1148,7 @@ if st.session_state.get("auto_live_sync", True):
 else:
     _render_dashboard_body()
 
-with t_watchlist:
+if 't_watchlist' in locals():
     st.divider()
     with st.expander("BTST / 3-Day Swing Research Watchlist (Read-Only)", expanded=False):
         st.caption("Read-only research watchlist ? does not execute trades or modify trade_engine.py state.")
