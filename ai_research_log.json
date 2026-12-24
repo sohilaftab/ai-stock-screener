@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-23 09:52:02 IST",
     "date": "2026-12-23",
     "mode": "autonomous_cycle",
-    "symbol": "AXISBANK",
-    "signal": "WATCH",
-    "ltp": 1405.7,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "HDFC Bank to announce Q3 results on this date. Should you buy the stock after a 13% drop in 2026?",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-23 09:52:02 IST",
-    "date": "2026-12-23",
-    "mode": "autonomous_cycle",
     "symbol": "POWERGRID",
     "signal": "WATCH",
     "ltp": 270.1,
@@ -5198,5 +5185,18 @@
     "headline": "Closing Bell 23 December 2026: Sensex Snaps Two-Day Losing Streak, Gains 134 Points; Nifty Above 25,500",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-24 09:16:35 IST",
+    "date": "2026-12-24",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
