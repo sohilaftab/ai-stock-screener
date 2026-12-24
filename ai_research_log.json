@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-24 08:32:24 IST",
     "date": "2026-12-24",
     "mode": "morning_prep",
-    "symbol": "ETERNAL",
-    "signal": "WATCH",
-    "ltp": 410.05,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Closing Bell 23 December 2026: Sensex Snaps Two-Day Losing Streak, Gains 134 Points; Nifty Above 25,500",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Pre-market research only (entries open at 09:15 IST)"
-  },
-  {
-    "timestamp_ist": "2026-12-24 08:32:24 IST",
-    "date": "2026-12-24",
-    "mode": "morning_prep",
     "symbol": "TITAN",
     "signal": "WATCH",
     "ltp": 4841.8,
@@ -5198,5 +5185,18 @@
     "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
     "decision": "HEARTBEAT",
     "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
+  },
+  {
+    "timestamp_ist": "2026-12-24 14:02:00 IST",
+    "date": "2026-12-24",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
