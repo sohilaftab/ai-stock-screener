@@ -1538,5 +1538,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-23"
+  },
+  {
+    "timestamp_ist": "2026-12-24 10:17:01 IST",
+    "date": "2026-12-24",
+    "event": "ENTRY",
+    "symbol": "ITC",
+    "action": "SELL (SHORT)",
+    "price": 299.04,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-24_ITC_1016"
+  },
+  {
+    "timestamp_ist": "2026-12-24 10:17:01 IST",
+    "date": "2026-12-24",
+    "event": "ENTRY",
+    "symbol": "PERSISTENT",
+    "action": "SELL (SHORT)",
+    "price": 6119.71,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-24_PERSISTENT_1016"
   }
 ]
