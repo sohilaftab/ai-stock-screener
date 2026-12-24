@@ -1588,5 +1588,15 @@
     "price": 6117.28,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-24_PERSISTENT_1016"
+  },
+  {
+    "timestamp_ist": "2026-12-24 11:41:45 IST",
+    "date": "2026-12-24",
+    "event": "EXIT",
+    "symbol": "POLYCAB",
+    "action": "SELL (SHORT)",
+    "price": 7102.47,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-24_POLYCAB_1036"
   }
 ]
