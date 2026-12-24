@@ -267,9 +267,9 @@
     "setup_id": "SHADOW_2026-12-24_POLYCAB_2026-12-24T11:21:53.320033+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-24T11:21:53.320095+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.239,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.16,
