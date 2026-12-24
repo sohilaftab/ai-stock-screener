@@ -16,10 +16,10 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 2.0,
-      "beta": 4.003,
-      "trades": 3,
+      "beta": 4.403,
+      "trades": 4,
       "wins": 0,
-      "net_pnl_inr": -580.39
+      "net_pnl_inr": -894.65
     },
     "NEWS_CATALYST": {
       "alpha": 2.0,
@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 2.0,
-      "beta": 2.0,
-      "trades": 0,
+      "beta": 2.4,
+      "trades": 1,
       "wins": 0,
-      "net_pnl_inr": 0.0
+      "net_pnl_inr": -42.75
     }
   },
   "archetype_memory": {
@@ -54,21 +54,21 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 1.0,
-      "weighted_losses": 3.0,
+      "weighted_losses": 5.0,
       "sl_hits": 0,
-      "trades": 2,
+      "trades": 4,
       "sl_mult_adj": 1.0,
-      "score_adj": -5.0
+      "score_adj": -6.7
     }
   },
   "shadow_samples_learned": 0,
-  "ml_model_summary": "Collecting samples (3/60)",
+  "ml_model_summary": "Collecting samples (5/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 3,
+      "trades": 5,
       "wins": 0,
-      "net_pnl_inr": -580.39,
-      "score_adj": 0.0,
+      "net_pnl_inr": -937.4,
+      "score_adj": -12.0,
       "win_rate": 0.0
     }
   },
@@ -93,11 +93,47 @@
       "losses": 1,
       "net_pnl_inr": -159.08,
       "win_rate": 0.0
+    },
+    "ITC": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -314.26,
+      "win_rate": 0.0
+    },
+    "PERSISTENT": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -42.75,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-24 11:16 AM IST",
+      "symbol": "PERSISTENT",
+      "pnl_inr": -42.75,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (PERSISTENT SELL (SHORT), \u20b9-43 net): Failed due to gave back +\u20b9234 peak profit."
+    },
+    {
+      "timestamp": "2026-12-24 11:16 AM IST",
+      "symbol": "ITC",
+      "pnl_inr": -314.26,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (ITC SELL (SHORT), \u20b9-314 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
+    },
     {
       "timestamp": "2026-12-23 11:46 AM IST",
       "symbol": "HDFCBANK",
@@ -135,10 +171,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25339.05,
-    "nifty_chg_pct": -0.47,
-    "vix_ltp": 13.2,
-    "vix_chg_pct": -1.35,
+    "nifty_ltp": 25338.05,
+    "nifty_chg_pct": -0.48,
+    "vix_ltp": 13.17,
+    "vix_chg_pct": -1.57,
     "fii_net_cr": 14.33,
     "dii_net_cr": 160.5,
     "buy_adj": -5.0,
@@ -147,10 +183,10 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "RISK_ON",
-      "brent_ltp": 87.79,
-      "brent_chg_pct": -3.15,
-      "us10y_yield": 0.0,
-      "us10y_bps_chg": 0.0,
+      "brent_ltp": 87.81,
+      "brent_chg_pct": -3.13,
+      "us10y_yield": 5.03,
+      "us10y_bps_chg": 1.7,
       "usdinr_ltp": 92.85,
       "usdinr_chg_pct": 0.11,
       "nasdaq_chg_pct": 1.14,
@@ -168,10 +204,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "RISK_ON | Brent $87.8 (-3.2%) | US10Y 0.00% (+0.0bps) | USD/INR 92.85 (+0.11%) | Nasdaq +1.14%",
-      "updated_at": "11:11 AM IST"
+      "summary": "RISK_ON | Brent $87.8 (-3.1%) | US10Y 5.03% (+1.7bps) | USD/INR 92.85 (+0.11%) | Nasdaq +1.14%",
+      "updated_at": "11:16 AM IST"
     },
-    "updated_at": "11:11 AM IST",
+    "updated_at": "11:16 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -180,8 +216,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 83,
-  "last_evaluated_count": 3,
-  "last_updated": "2026-12-24 11:11 AM IST",
-  "learning_notes": "Gen #83 [WARM-UP 3/20 (parameters frozen at priors)] (3 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "generation": 84,
+  "last_evaluated_count": 5,
+  "last_updated": "2026-12-24 11:16 AM IST",
+  "learning_notes": "Gen #84 [WARM-UP 5/20 (parameters frozen at priors)] (5 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }

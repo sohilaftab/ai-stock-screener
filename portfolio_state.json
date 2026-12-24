@@ -14,14 +14,16 @@
       "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 999419.61,
-  "available_cash": 629307.69,
-  "allocated_capital": 370111.92,
-  "total_realized_pnl": -580.39,
-  "total_taxes_paid": 66.79,
+  "current_equity": 999062.6,
+  "available_cash": 878735.92,
+  "allocated_capital": 120326.68,
+  "total_realized_pnl": -937.4,
+  "total_taxes_paid": 250.88,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (PERSISTENT SELL (SHORT), \u20b9-43 net): Failed due to gave back +\u20b9234 peak profit.",
+    "MISTAKE AUTOPSY (ITC SELL (SHORT), \u20b9-314 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (HDFCBANK SELL (SHORT), \u20b9-159 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (MARUTI SELL (SHORT), \u20b9-54 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (DIXON SELL (SHORT), \u20b9-367 net): Failed due to MOMENTUM_BREAKOUT on HIGH_VOL_MIDCAP underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND]."
@@ -34,8 +36,8 @@
     },
     {
       "date": "2026-12-24",
-      "equity": 999419.61,
-      "pnl": 0
+      "equity": 999062.6,
+      "pnl": -357.01
     }
   ]
 }
