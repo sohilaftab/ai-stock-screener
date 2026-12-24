@@ -1558,5 +1558,15 @@
     "price": 6119.71,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-24_PERSISTENT_1016"
+  },
+  {
+    "timestamp_ist": "2026-12-24 10:37:04 IST",
+    "date": "2026-12-24",
+    "event": "ENTRY",
+    "symbol": "POLYCAB",
+    "action": "SELL (SHORT)",
+    "price": 7078.04,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-24_POLYCAB_1036"
   }
 ]
