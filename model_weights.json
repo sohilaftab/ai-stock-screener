@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 2.0,
-      "beta": 2.4,
-      "trades": 1,
+      "beta": 2.8,
+      "trades": 2,
       "wins": 0,
-      "net_pnl_inr": -42.75
+      "net_pnl_inr": -548.28
     }
   },
   "archetype_memory": {
@@ -54,20 +54,20 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 1.0,
-      "weighted_losses": 5.0,
+      "weighted_losses": 6.0,
       "sl_hits": 0,
-      "trades": 4,
+      "trades": 5,
       "sl_mult_adj": 1.0,
-      "score_adj": -6.7
+      "score_adj": -7.1
     }
   },
   "shadow_samples_learned": 0,
-  "ml_model_summary": "Collecting samples (5/60)",
+  "ml_model_summary": "Collecting samples (6/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 5,
+      "trades": 6,
       "wins": 0,
-      "net_pnl_inr": -937.4,
+      "net_pnl_inr": -1442.93,
       "score_adj": -12.0,
       "win_rate": 0.0
     }
@@ -107,11 +107,29 @@
       "losses": 1,
       "net_pnl_inr": -42.75,
       "win_rate": 0.0
+    },
+    "POLYCAB": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -505.53,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-24 11:41 AM IST",
+      "symbol": "POLYCAB",
+      "pnl_inr": -505.53,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BEAR_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (POLYCAB SELL (SHORT), \u20b9-506 net): Failed due to gave back +\u20b9273 peak profit."
+    },
     {
       "timestamp": "2026-12-24 11:16 AM IST",
       "symbol": "PERSISTENT",
@@ -170,25 +188,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25345.45,
-    "nifty_chg_pct": -0.45,
-    "vix_ltp": 13.11,
-    "vix_chg_pct": -2.0,
+    "regime": "BEAR_TREND",
+    "nifty_ltp": 25338.6,
+    "nifty_chg_pct": -0.48,
+    "vix_ltp": 13.15,
+    "vix_chg_pct": -1.72,
     "fii_net_cr": 14.33,
     "dii_net_cr": 160.5,
-    "buy_adj": 1.0,
-    "short_adj": -4.5,
-    "size_multiplier": 0.8,
-    "sl_multiplier_adj": 0.95,
+    "buy_adj": -5.0,
+    "short_adj": 3.5,
+    "size_multiplier": 0.85,
+    "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "RISK_ON",
-      "brent_ltp": 87.6,
-      "brent_chg_pct": -3.36,
+      "brent_ltp": 87.52,
+      "brent_chg_pct": -3.45,
       "us10y_yield": 5.03,
       "us10y_bps_chg": 1.7,
-      "usdinr_ltp": 92.84,
-      "usdinr_chg_pct": 0.1,
+      "usdinr_ltp": 92.81,
+      "usdinr_chg_pct": 0.07,
       "nasdaq_chg_pct": 1.14,
       "sp500_chg_pct": 0.82,
       "macro_buy_adj": 3.0,
@@ -204,10 +222,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "RISK_ON | Brent $87.6 (-3.4%) | US10Y 5.03% (+1.7bps) | USD/INR 92.84 (+0.10%) | Nasdaq +1.14%",
-      "updated_at": "11:36 AM IST"
+      "summary": "RISK_ON | Brent $87.5 (-3.5%) | US10Y 5.03% (+1.7bps) | USD/INR 92.81 (+0.07%) | Nasdaq +1.14%",
+      "updated_at": "11:41 AM IST"
     },
-    "updated_at": "11:36 AM IST",
+    "updated_at": "11:41 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -216,8 +234,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 88,
-  "last_evaluated_count": 5,
-  "last_updated": "2026-12-24 11:36 AM IST",
-  "learning_notes": "Gen #88 [WARM-UP 5/20 (parameters frozen at priors)] (5 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "generation": 89,
+  "last_evaluated_count": 6,
+  "last_updated": "2026-12-24 11:41 AM IST",
+  "learning_notes": "Gen #89 [WARM-UP 6/20 (parameters frozen at priors)] (6 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }

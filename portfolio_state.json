@@ -14,14 +14,15 @@
       "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 999062.6,
-  "available_cash": 878735.92,
-  "allocated_capital": 120326.68,
-  "total_realized_pnl": -937.4,
-  "total_taxes_paid": 250.88,
+  "current_equity": 998557.07,
+  "available_cash": 998557.07,
+  "allocated_capital": 0,
+  "total_realized_pnl": -1442.93,
+  "total_taxes_paid": 341.1,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (POLYCAB SELL (SHORT), \u20b9-506 net): Failed due to gave back +\u20b9273 peak profit.",
     "MISTAKE AUTOPSY (PERSISTENT SELL (SHORT), \u20b9-43 net): Failed due to gave back +\u20b9234 peak profit.",
     "MISTAKE AUTOPSY (ITC SELL (SHORT), \u20b9-314 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
     "MISTAKE AUTOPSY (HDFCBANK SELL (SHORT), \u20b9-159 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BEAR_TREND].",
@@ -36,8 +37,8 @@
     },
     {
       "date": "2026-12-24",
-      "equity": 999062.6,
-      "pnl": -357.01
+      "equity": 998557.07,
+      "pnl": -862.54
     }
   ]
 }
