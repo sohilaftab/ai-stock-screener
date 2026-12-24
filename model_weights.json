@@ -135,28 +135,28 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25321.25,
-    "nifty_chg_pct": -0.54,
-    "vix_ltp": 13.4,
-    "vix_chg_pct": 0.17,
+    "nifty_ltp": 25341.15,
+    "nifty_chg_pct": -0.47,
+    "vix_ltp": 13.35,
+    "vix_chg_pct": -0.21,
     "fii_net_cr": 14.33,
     "dii_net_cr": 160.5,
-    "buy_adj": -8.0,
-    "short_adj": 6.0,
+    "buy_adj": -5.0,
+    "short_adj": 3.5,
     "size_multiplier": 0.85,
     "sl_multiplier_adj": 1.05,
     "global_macro": {
-      "macro_regime": "NEUTRAL",
-      "brent_ltp": 87.68,
-      "brent_chg_pct": -6.62,
+      "macro_regime": "RISK_ON",
+      "brent_ltp": 87.8,
+      "brent_chg_pct": -6.5,
       "us10y_yield": 5.03,
       "us10y_bps_chg": 1.7,
-      "usdinr_ltp": 92.84,
-      "usdinr_chg_pct": 0.1,
+      "usdinr_ltp": 92.88,
+      "usdinr_chg_pct": 0.14,
       "nasdaq_chg_pct": 1.14,
-      "sp500_chg_pct": 0.0,
-      "macro_buy_adj": 0.0,
-      "macro_short_adj": 0.0,
+      "sp500_chg_pct": 0.82,
+      "macro_buy_adj": 3.0,
+      "macro_short_adj": -2.5,
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
         "^CNXIT": 3.0,
@@ -168,10 +168,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $87.7 (-6.6%) | US10Y 5.03% (+1.7bps) | USD/INR 92.84 (+0.10%) | Nasdaq +1.14%",
-      "updated_at": "10:21 AM IST"
+      "summary": "RISK_ON | Brent $87.8 (-6.5%) | US10Y 5.03% (+1.7bps) | USD/INR 92.88 (+0.14%) | Nasdaq +1.14%",
+      "updated_at": "10:26 AM IST"
     },
-    "updated_at": "10:21 AM IST",
+    "updated_at": "10:26 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -180,8 +180,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 73,
+  "generation": 74,
   "last_evaluated_count": 3,
-  "last_updated": "2026-12-24 10:21 AM IST",
-  "learning_notes": "Gen #73 [WARM-UP 3/20 (parameters frozen at priors)] (3 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2026-12-24 10:26 AM IST",
+  "learning_notes": "Gen #74 [WARM-UP 3/20 (parameters frozen at priors)] (3 real + 0 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
