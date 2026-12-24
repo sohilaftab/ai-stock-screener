@@ -163,5 +163,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "MORNING_TREND (09:45-11:30)"
     }
+  },
+  {
+    "setup_id": "2026-12-24_POLYCAB_1036",
+    "source_type": "REAL_TRADE",
+    "logged_iso": "2026-12-24T10:37:00.303515+05:30",
+    "label": null,
+    "sample_weight": 1.0,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": -1.0,
+      "rvol_normalized": 1.52,
+      "vol_accel_5m": 3.78,
+      "vwap_slope_pct": -0.264,
+      "mtf_15m_num": -1.0,
+      "orb_num": -1.0,
+      "clv": -0.952,
+      "rsi": 37.7,
+      "mansfield_rs": -2.08,
+      "sector_chg_pct": -0.72,
+      "sector_alpha": -0.15,
+      "delivery_pct": 39.2,
+      "obi_ratio": -0.176,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 13.46,
+      "fii_net_cr": 14.33,
+      "brent_chg_pct": -6.51,
+      "us10y_bps_chg": 1.7,
+      "usdinr_chg_pct": 0.1,
+      "nasdaq_chg_pct": 1.14,
+      "is_expiry_num": 0.0,
+      "archetype": "MOMENTUM_MOVER",
+      "entry_session": "MORNING_TREND (09:45-11:30)"
+    }
   }
 ]
