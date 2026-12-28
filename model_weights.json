@@ -201,12 +201,12 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "RISK_ON",
-      "brent_ltp": 87.89,
-      "brent_chg_pct": -3.2,
+      "brent_ltp": 87.83,
+      "brent_chg_pct": -3.27,
       "us10y_yield": 5.03,
       "us10y_bps_chg": 0.0,
-      "usdinr_ltp": 92.88,
-      "usdinr_chg_pct": 0.03,
+      "usdinr_ltp": 92.89,
+      "usdinr_chg_pct": 0.04,
       "nasdaq_chg_pct": 0.63,
       "sp500_chg_pct": 0.71,
       "macro_buy_adj": 3.0,
@@ -222,10 +222,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "RISK_ON | Brent $87.9 (-3.2%) | US10Y 5.03% (+0.0bps) | USD/INR 92.88 (+0.03%) | Nasdaq +0.63%",
-      "updated_at": "09:02 AM IST"
+      "summary": "RISK_ON | Brent $87.8 (-3.3%) | US10Y 5.03% (+0.0bps) | USD/INR 92.89 (+0.04%) | Nasdaq +0.63%",
+      "updated_at": "09:06 AM IST"
     },
-    "updated_at": "09:02 AM IST",
+    "updated_at": "09:06 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -234,8 +234,8 @@
     },
     "fii_data_age_days": 4
   },
-  "generation": 137,
+  "generation": 138,
   "last_evaluated_count": 6,
-  "last_updated": "2026-12-28 09:02 AM IST",
-  "learning_notes": "Gen #137 [WARM-UP 6/20 (parameters frozen at priors)] (6 real + 3 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2026-12-28 09:06 AM IST",
+  "learning_notes": "Gen #138 [WARM-UP 6/20 (parameters frozen at priors)] (6 real + 3 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
