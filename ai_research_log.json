@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-28 09:51:56 IST",
-    "date": "2026-12-28",
-    "mode": "autonomous_cycle",
-    "symbol": "ABB",
-    "signal": "WATCH",
-    "ltp": 7496.5,
-    "conviction": 26.9,
-    "sentiment": "POSITIVE",
-    "headline": "ABB India Q3FY27 Results: Orders jump 56% to record ₹4,733 crore",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-28 09:56:46 IST",
     "date": "2026-12-28",
     "mode": "autonomous_cycle",
@@ -5198,5 +5185,18 @@
     "headline": "Weekly Recap: ICICI Bank profit rises 20.1% and faces ₹171.6 million tax demand",
     "decision": "RESEARCH_ONLY",
     "reason": "Researched only — did not clear final entry/slot/sector gates"
+  },
+  {
+    "timestamp_ist": "2026-12-28 14:02:02 IST",
+    "date": "2026-12-28",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
