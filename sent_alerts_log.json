@@ -1658,5 +1658,15 @@
     "price": 401.17,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-29_BEL_1334"
+  },
+  {
+    "timestamp_ist": "2026-12-29 13:42:06 IST",
+    "date": "2026-12-29",
+    "event": "ENTRY",
+    "symbol": "COALINDIA",
+    "action": "SELL (SHORT)",
+    "price": 380.39,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-29_COALINDIA_1342"
   }
 ]
