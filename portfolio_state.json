@@ -14,14 +14,15 @@
       "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 998765.97,
-  "available_cash": 891115.6,
-  "allocated_capital": 107650.37,
-  "total_realized_pnl": -1234.03,
-  "total_taxes_paid": 520.37,
+  "current_equity": 998675.06,
+  "available_cash": 998675.06,
+  "allocated_capital": 0,
+  "total_realized_pnl": -1324.94,
+  "total_taxes_paid": 605.62,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (COALINDIA SELL (SHORT), \u20b9-91 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (HDFCBANK SELL (SHORT), \u20b9-219 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (POLYCAB SELL (SHORT), \u20b9-506 net): Failed due to gave back +\u20b9273 peak profit.",
     "MISTAKE AUTOPSY (PERSISTENT SELL (SHORT), \u20b9-43 net): Failed due to gave back +\u20b9234 peak profit.",
@@ -48,8 +49,8 @@
     },
     {
       "date": "2026-12-29",
-      "equity": 998765.97,
-      "pnl": 208.9
+      "equity": 998675.06,
+      "pnl": 117.99
     }
   ]
 }

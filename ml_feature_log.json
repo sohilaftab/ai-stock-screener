@@ -366,9 +366,9 @@
     "setup_id": "2026-12-29_COALINDIA_1342",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-29T13:42:02.569692+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.08,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.3,

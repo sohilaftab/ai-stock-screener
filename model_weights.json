@@ -16,10 +16,10 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 2.289,
-      "beta": 4.803,
-      "trades": 5,
+      "beta": 5.203,
+      "trades": 6,
       "wins": 0,
-      "net_pnl_inr": -1113.25
+      "net_pnl_inr": -1204.16
     },
     "NEWS_CATALYST": {
       "alpha": 2.0,
@@ -62,15 +62,15 @@
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.0,
-      "weighted_losses": 2.0,
+      "weighted_losses": 3.0,
       "sl_hits": 0,
-      "trades": 1,
+      "trades": 2,
       "sl_mult_adj": 1.0,
-      "score_adj": -3.3
+      "score_adj": -5.0
     }
   },
   "shadow_samples_learned": 3,
-  "ml_model_summary": "Collecting samples (11/60)",
+  "ml_model_summary": "Collecting samples (12/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 6,
@@ -80,11 +80,11 @@
       "win_rate": 0.0
     },
     "AFTERNOON_MOVE (13:30-15:00)": {
-      "trades": 2,
+      "trades": 3,
       "wins": 1,
-      "net_pnl_inr": 208.9,
+      "net_pnl_inr": 117.99,
       "score_adj": 0.0,
-      "win_rate": 50.0
+      "win_rate": 33.3
     }
   },
   "ticker_memory": {
@@ -136,11 +136,29 @@
       "losses": 0,
       "net_pnl_inr": 427.5,
       "win_rate": 100.0
+    },
+    "COALINDIA": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -90.91,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-29 02:46 PM IST",
+      "symbol": "COALINDIA",
+      "pnl_inr": -90.91,
+      "session": "AFTERNOON_MOVE (13:30-15:00)",
+      "regime": "BEAR_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "LARGE_CAP_STEADY",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (COALINDIA SELL (SHORT), \u20b9-91 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND]."
+    },
     {
       "timestamp": "2026-12-29 02:36 PM IST",
       "symbol": "HDFCBANK",
@@ -233,10 +251,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "BEAR_TREND",
-    "nifty_ltp": 25182.9,
-    "nifty_chg_pct": -0.67,
-    "vix_ltp": 12.99,
-    "vix_chg_pct": 0.33,
+    "nifty_ltp": 25168.35,
+    "nifty_chg_pct": -0.72,
+    "vix_ltp": 13.01,
+    "vix_chg_pct": 0.42,
     "fii_net_cr": 1297.94,
     "dii_net_cr": -441.85,
     "buy_adj": -12.0,
@@ -245,12 +263,12 @@
     "sl_multiplier_adj": 1.05,
     "global_macro": {
       "macro_regime": "RISK_OFF",
-      "brent_ltp": 0.0,
-      "brent_chg_pct": 0.0,
+      "brent_ltp": 88.87,
+      "brent_chg_pct": -1.42,
       "us10y_yield": 5.04,
       "us10y_bps_chg": 0.8,
-      "usdinr_ltp": 93.56,
-      "usdinr_chg_pct": 0.78,
+      "usdinr_ltp": 93.54,
+      "usdinr_chg_pct": 0.75,
       "nasdaq_chg_pct": -0.38,
       "sp500_chg_pct": 0.0,
       "macro_buy_adj": -4.0,
@@ -266,10 +284,10 @@
         "^CNXPHARMA": 1.5,
         "^CNXMETAL": 0.0
       },
-      "summary": "RISK_OFF | Brent $0.0 (+0.0%) | US10Y 5.04% (+0.8bps) | USD/INR 93.56 (+0.78%) | Nasdaq -0.38%",
-      "updated_at": "02:41 PM IST"
+      "summary": "RISK_OFF | Brent $88.9 (-1.4%) | US10Y 5.04% (+0.8bps) | USD/INR 93.54 (+0.75%) | Nasdaq -0.38%",
+      "updated_at": "02:46 PM IST"
     },
-    "updated_at": "02:41 PM IST",
+    "updated_at": "02:46 PM IST",
     "expiry_status": {
       "is_weekly_expiry": true,
       "is_monthly_expiry": true,
@@ -278,8 +296,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 285,
-  "last_evaluated_count": 8,
-  "last_updated": "2026-12-29 02:41 PM IST",
-  "learning_notes": "Gen #285 [WARM-UP 8/20 (parameters frozen at priors)] (8 real + 3 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "generation": 286,
+  "last_evaluated_count": 9,
+  "last_updated": "2026-12-29 02:46 PM IST",
+  "learning_notes": "Gen #286 [WARM-UP 9/20 (parameters frozen at priors)] (9 real + 3 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
