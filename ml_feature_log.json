@@ -300,9 +300,9 @@
     "setup_id": "2026-12-29_HDFCBANK_1332",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-29T13:32:14.140248+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.2,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.23,
