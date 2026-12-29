@@ -295,5 +295,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "MORNING_TREND (09:45-11:30)"
     }
+  },
+  {
+    "setup_id": "2026-12-29_HDFCBANK_1332",
+    "source_type": "REAL_TRADE",
+    "logged_iso": "2026-12-29T13:32:14.140248+05:30",
+    "label": null,
+    "sample_weight": 1.0,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": -1.0,
+      "rvol_normalized": 1.23,
+      "vol_accel_5m": 0.25,
+      "vwap_slope_pct": -0.044,
+      "mtf_15m_num": -1.0,
+      "orb_num": -1.0,
+      "clv": -0.823,
+      "rsi": 34.2,
+      "mansfield_rs": -1.0,
+      "sector_chg_pct": -1.07,
+      "sector_alpha": -0.19,
+      "delivery_pct": 58.59,
+      "obi_ratio": -0.424,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 13.15,
+      "fii_net_cr": 1297.94,
+      "brent_chg_pct": -2.09,
+      "us10y_bps_chg": 0.8,
+      "usdinr_chg_pct": 0.78,
+      "nasdaq_chg_pct": -0.38,
+      "is_expiry_num": 1.0,
+      "archetype": "LARGE_CAP_STEADY",
+      "entry_session": "AFTERNOON_MOVE (13:30-15:00)"
+    }
   }
 ]
