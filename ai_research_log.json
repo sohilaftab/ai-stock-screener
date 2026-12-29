@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-28 10:22:11 IST",
     "date": "2026-12-28",
     "mode": "autonomous_cycle",
-    "symbol": "DIXON",
-    "signal": "WATCH",
-    "ltp": 12266.0,
-    "conviction": 67.5,
-    "sentiment": "NEGATIVE",
-    "headline": "Electronics Manufacturing Stocks in Spotlight as Government Approves Rs 77,051 Crore Investment",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-28 10:22:11 IST",
-    "date": "2026-12-28",
-    "mode": "autonomous_cycle",
     "symbol": "ONGC",
     "signal": "WATCH",
     "ltp": 215.29,
@@ -5198,5 +5185,18 @@
     "headline": "Carlsberg India Share Price Target at Rs 580: Anand Rathi Stock Research",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-29 09:16:54 IST",
+    "date": "2026-12-29",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
