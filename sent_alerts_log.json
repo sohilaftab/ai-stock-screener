@@ -1648,5 +1648,15 @@
     "price": 846.4,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-29_HDFCBANK_1332"
+  },
+  {
+    "timestamp_ist": "2026-12-29 13:34:15 IST",
+    "date": "2026-12-29",
+    "event": "ENTRY",
+    "symbol": "BEL",
+    "action": "SELL (SHORT)",
+    "price": 401.17,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-29_BEL_1334"
   }
 ]
