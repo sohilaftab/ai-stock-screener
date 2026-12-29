@@ -1678,5 +1678,15 @@
     "price": 399.58,
     "status": "WIN (PROFIT LOCKED)",
     "dedupe_key": "EXIT::2026-12-29_BEL_1334"
+  },
+  {
+    "timestamp_ist": "2026-12-29 14:36:41 IST",
+    "date": "2026-12-29",
+    "event": "EXIT",
+    "symbol": "HDFCBANK",
+    "action": "SELL (SHORT)",
+    "price": 847.45,
+    "status": "STAGNATION EXIT (AI TIMING)",
+    "dedupe_key": "EXIT::2026-12-29_HDFCBANK_1332"
   }
 ]
