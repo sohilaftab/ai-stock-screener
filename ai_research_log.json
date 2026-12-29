@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-29 10:02:20 IST",
     "date": "2026-12-29",
     "mode": "autonomous_cycle",
-    "symbol": "COALINDIA",
-    "signal": "WATCH",
-    "ltp": 382.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "R K Swamy Nine Monthly Results, Nine Monthly Earnings for R K Swamy",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-29 10:02:20 IST",
-    "date": "2026-12-29",
-    "mode": "autonomous_cycle",
     "symbol": "HAL",
     "signal": "WATCH",
     "ltp": 5453.5,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-29 15:32:18 IST",
+    "date": "2026-12-29",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.998,675.06, Open=0, PF=0.24, ML=Collecting samples (12/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.998,675.06, Open=0, PF=0.24, ML=Collecting samples (12/60)."
   }
 ]
