@@ -14,11 +14,11 @@
       "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 998557.07,
-  "available_cash": 651830.14,
-  "allocated_capital": 346726.93,
-  "total_realized_pnl": -1442.93,
-  "total_taxes_paid": 341.1,
+  "current_equity": 998984.57,
+  "available_cash": 783841.4,
+  "allocated_capital": 215143.17,
+  "total_realized_pnl": -1015.43,
+  "total_taxes_paid": 435.12,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
@@ -47,8 +47,8 @@
     },
     {
       "date": "2026-12-29",
-      "equity": 998557.07,
-      "pnl": 0
+      "equity": 998984.57,
+      "pnl": 427.5
     }
   ]
 }

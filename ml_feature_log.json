@@ -333,9 +333,9 @@
     "setup_id": "2026-12-29_BEL_1334",
     "source_type": "REAL_TRADE",
     "logged_iso": "2026-12-29T13:34:11.715328+05:30",
-    "label": null,
+    "label": 1,
     "sample_weight": 1.0,
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.32,
     "features": {
       "side_num": -1.0,
       "rvol_normalized": 1.76,
