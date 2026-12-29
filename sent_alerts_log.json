@@ -1638,5 +1638,15 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-28"
+  },
+  {
+    "timestamp_ist": "2026-12-29 13:32:18 IST",
+    "date": "2026-12-29",
+    "event": "ENTRY",
+    "symbol": "HDFCBANK",
+    "action": "SELL (SHORT)",
+    "price": 846.4,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-29_HDFCBANK_1332"
   }
 ]
