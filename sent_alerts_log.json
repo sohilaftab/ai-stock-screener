@@ -1718,5 +1718,25 @@
     "price": 0.0,
     "status": "EOD",
     "dedupe_key": "EOD::2026-12-29"
+  },
+  {
+    "timestamp_ist": "2026-12-30 09:46:58 IST",
+    "date": "2026-12-30",
+    "event": "ENTRY",
+    "symbol": "TRENT",
+    "action": "BUY",
+    "price": 3356.55,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-30_TRENT_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-30 09:46:58 IST",
+    "date": "2026-12-30",
+    "event": "ENTRY",
+    "symbol": "BAJFINANCE",
+    "action": "BUY",
+    "price": 1111.28,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-30_BAJFINANCE_0946"
   }
 ]
