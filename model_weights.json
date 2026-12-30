@@ -37,10 +37,10 @@
     },
     "RELATIVE_STRENGTH_LEADER": {
       "alpha": 2.437,
-      "beta": 2.94,
-      "trades": 3,
+      "beta": 3.65,
+      "trades": 4,
       "wins": 1,
-      "net_pnl_inr": -120.78
+      "net_pnl_inr": -1553.37
     }
   },
   "archetype_memory": {
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 2.7,
-      "weighted_losses": 7.7,
+      "weighted_losses": 8.7,
       "sl_hits": 1,
-      "trades": 7,
+      "trades": 8,
       "sl_mult_adj": 1.0,
-      "score_adj": -4.8
+      "score_adj": -5.3
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.0,
@@ -70,12 +70,12 @@
     }
   },
   "shadow_samples_learned": 4,
-  "ml_model_summary": "Collecting samples (14/60)",
+  "ml_model_summary": "Collecting samples (15/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 7,
+      "trades": 8,
       "wins": 0,
-      "net_pnl_inr": -2256.57,
+      "net_pnl_inr": -3689.16,
       "score_adj": -12.0,
       "win_rate": 0.0
     },
@@ -144,6 +144,13 @@
       "net_pnl_inr": -90.91,
       "win_rate": 0.0
     },
+    "BAJFINANCE": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -1432.59,
+      "win_rate": 0.0
+    },
     "BPCL": {
       "trades": 1,
       "wins": 0,
@@ -155,6 +162,17 @@
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-30 10:32 AM IST",
+      "symbol": "BAJFINANCE",
+      "pnl_inr": -1432.59,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BULL_TREND",
+      "arm": "RELATIVE_STRENGTH_LEADER",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (BAJFINANCE BUY, \u20b9-1,433 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND]."
+    },
     {
       "timestamp": "2026-12-30 10:17 AM IST",
       "symbol": "BPCL",
@@ -269,10 +287,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25410.65,
-    "nifty_chg_pct": 0.74,
+    "nifty_ltp": 25383.8,
+    "nifty_chg_pct": 0.64,
     "vix_ltp": 12.66,
-    "vix_chg_pct": -3.38,
+    "vix_chg_pct": -3.32,
     "fii_net_cr": 4731.02,
     "dii_net_cr": -2094.09,
     "buy_adj": 1.0,
@@ -281,12 +299,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 86.11,
-      "brent_chg_pct": -4.48,
+      "brent_ltp": 89.37,
+      "brent_chg_pct": -0.87,
       "us10y_yield": 5.06,
       "us10y_bps_chg": 2.8,
-      "usdinr_ltp": 93.68,
-      "usdinr_chg_pct": 0.19,
+      "usdinr_ltp": 93.62,
+      "usdinr_chg_pct": 0.13,
       "nasdaq_chg_pct": -0.61,
       "sp500_chg_pct": -0.34,
       "macro_buy_adj": 0.0,
@@ -294,18 +312,18 @@
       "macro_size_multiplier": 1.0,
       "sector_macro_adjustments": {
         "^CNXIT": 0.0,
-        "^NSEBANK": 1.5,
-        "^CNXPSUBANK": 1.5,
-        "^CNXREALTY": 1.7,
-        "^CNXAUTO": 3.0,
-        "^CNXENERGY": 1.8,
+        "^NSEBANK": 0.0,
+        "^CNXPSUBANK": 0.0,
+        "^CNXREALTY": 0.0,
+        "^CNXAUTO": 0.0,
+        "^CNXENERGY": 0.0,
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $86.1 (-4.5%) | US10Y 5.06% (+2.8bps) | USD/INR 93.68 (+0.19%) | Nasdaq -0.61%",
-      "updated_at": "10:26 AM IST"
+      "summary": "NEUTRAL | Brent $89.4 (-0.9%) | US10Y 5.06% (+2.8bps) | USD/INR 93.62 (+0.13%) | Nasdaq -0.61%",
+      "updated_at": "10:32 AM IST"
     },
-    "updated_at": "10:26 AM IST",
+    "updated_at": "10:32 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -314,8 +332,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 314,
-  "last_evaluated_count": 10,
-  "last_updated": "2026-12-30 10:26 AM IST",
-  "learning_notes": "Gen #314 [WARM-UP 10/20 (parameters frozen at priors)] (10 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "generation": 315,
+  "last_evaluated_count": 11,
+  "last_updated": "2026-12-30 10:32 AM IST",
+  "learning_notes": "Gen #315 [WARM-UP 11/20 (parameters frozen at priors)] (11 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
