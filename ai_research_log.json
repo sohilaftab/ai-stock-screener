@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-29 13:32:14 IST",
     "date": "2026-12-29",
     "mode": "autonomous_cycle",
-    "symbol": "SUNPHARMA",
-    "signal": "WATCH",
-    "ltp": 2159.0,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-29 13:32:14 IST",
-    "date": "2026-12-29",
-    "mode": "autonomous_cycle",
     "symbol": "HINDALCO",
     "signal": "WATCH",
     "ltp": 904.25,
@@ -5198,5 +5185,18 @@
     "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
     "decision": "HEARTBEAT",
     "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
+  },
+  {
+    "timestamp_ist": "2026-12-30 14:01:59 IST",
+    "date": "2026-12-30",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
