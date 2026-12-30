@@ -1758,5 +1758,15 @@
     "price": 296.44,
     "status": "DISTRIBUTION TRAP EXIT",
     "dedupe_key": "EXIT::2026-12-30_BPCL_0952"
+  },
+  {
+    "timestamp_ist": "2026-12-30 10:32:38 IST",
+    "date": "2026-12-30",
+    "event": "EXIT",
+    "symbol": "BAJFINANCE",
+    "action": "BUY",
+    "price": 1101.33,
+    "status": "EARLY CUT (LOSS MINIMIZED)",
+    "dedupe_key": "EXIT::2026-12-30_BAJFINANCE_0946"
   }
 ]
