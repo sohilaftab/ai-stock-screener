@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-29 13:34:11 IST",
-    "date": "2026-12-29",
-    "mode": "autonomous_cycle",
-    "symbol": "JIOFIN",
-    "signal": "WATCH",
-    "ltp": 201.24,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Jio Payments Bank Cyber Attack – ₹3.63 Crore Stolen in 17 Minutes – Is Your Money Safe and What Happens to Jio Financial Shares – Telangana NavaNirmana Sena",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
     "timestamp_ist": "2026-12-29 13:37:03 IST",
     "date": "2026-12-29",
     "mode": "autonomous_cycle",
@@ -5188,6 +5175,19 @@
   },
   {
     "timestamp_ist": "2026-12-30 15:32:07 IST",
+    "date": "2026-12-30",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.995,317.53, Open=0, PF=0.08, ML=Collecting samples (19/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.995,317.53, Open=0, PF=0.08, ML=Collecting samples (19/60)."
+  },
+  {
+    "timestamp_ist": "2026-12-30 15:42:01 IST",
     "date": "2026-12-30",
     "mode": "eod",
     "symbol": "HEARTBEAT",
