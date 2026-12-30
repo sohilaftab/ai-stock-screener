@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-29 13:32:14 IST",
     "date": "2026-12-29",
     "mode": "autonomous_cycle",
-    "symbol": "TMPV",
-    "signal": "WATCH",
-    "ltp": 245.7,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Carlsberg India Share Price Target at Rs 580: Anand Rathi Stock Research",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-29 13:32:14 IST",
-    "date": "2026-12-29",
-    "mode": "autonomous_cycle",
     "symbol": "HDFCBANK",
     "signal": "SELL (SHORT)",
     "ltp": 846.75,
@@ -5198,5 +5185,18 @@
     "headline": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries",
     "decision": "HEARTBEAT",
     "reason": "New entries paused by risk circuit breaker: Midday chop window (11:30-13:30 IST) - pausing new entries"
+  },
+  {
+    "timestamp_ist": "2026-12-30 13:31:52 IST",
+    "date": "2026-12-30",
+    "mode": "risk_gate",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down",
+    "decision": "HEARTBEAT",
+    "reason": "New entries paused by risk circuit breaker: 3 consecutive losses today - standing down"
   }
 ]
