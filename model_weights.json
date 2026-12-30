@@ -287,10 +287,10 @@
   "drift_alert": "",
   "last_market_regime": {
     "regime": "SIDEWAYS_CHOP",
-    "nifty_ltp": 25387.35,
-    "nifty_chg_pct": 0.65,
-    "vix_ltp": 12.65,
-    "vix_chg_pct": -3.42,
+    "nifty_ltp": 25370.35,
+    "nifty_chg_pct": 0.58,
+    "vix_ltp": 12.66,
+    "vix_chg_pct": -3.32,
     "fii_net_cr": 4731.02,
     "dii_net_cr": -2094.09,
     "buy_adj": 1.0,
@@ -299,12 +299,12 @@
     "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 86.1,
-      "brent_chg_pct": -3.66,
+      "brent_ltp": 86.12,
+      "brent_chg_pct": -3.64,
       "us10y_yield": 5.06,
       "us10y_bps_chg": 2.8,
-      "usdinr_ltp": 93.62,
-      "usdinr_chg_pct": 0.13,
+      "usdinr_ltp": 93.63,
+      "usdinr_chg_pct": 0.14,
       "nasdaq_chg_pct": -0.61,
       "sp500_chg_pct": -0.34,
       "macro_buy_adj": 0.0,
@@ -320,10 +320,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $86.1 (-3.7%) | US10Y 5.06% (+2.8bps) | USD/INR 93.62 (+0.13%) | Nasdaq -0.61%",
-      "updated_at": "10:41 AM IST"
+      "summary": "NEUTRAL | Brent $86.1 (-3.6%) | US10Y 5.06% (+2.8bps) | USD/INR 93.63 (+0.14%) | Nasdaq -0.61%",
+      "updated_at": "10:46 AM IST"
     },
-    "updated_at": "10:41 AM IST",
+    "updated_at": "10:46 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -332,8 +332,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 317,
+  "generation": 318,
   "last_evaluated_count": 11,
-  "last_updated": "2026-12-30 10:41 AM IST",
-  "learning_notes": "Gen #317 [WARM-UP 11/20 (parameters frozen at priors)] (11 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2026-12-30 10:46 AM IST",
+  "learning_notes": "Gen #318 [WARM-UP 11/20 (parameters frozen at priors)] (11 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
