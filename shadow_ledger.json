@@ -159,8 +159,9 @@
     "stop_loss": 248.42,
     "conviction": 59.5,
     "skip_reason": "Conviction 59.5 < 62.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -1.48,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-30_COALINDIA_2026-12-30T09:46:45.709184+05:30",
