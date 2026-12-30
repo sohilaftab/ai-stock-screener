@@ -559,5 +559,38 @@
       "archetype": "MOMENTUM_MOVER",
       "entry_session": "MORNING_TREND (09:45-11:30)"
     }
+  },
+  {
+    "setup_id": "SHADOW_2026-12-30_LT_2026-12-30T09:56:43.964594+05:30",
+    "source_type": "SHADOW_TRADE",
+    "logged_iso": "2026-12-30T09:56:43.964663+05:30",
+    "label": null,
+    "sample_weight": 0.35,
+    "pnl_pct": 0.0,
+    "features": {
+      "side_num": 1.0,
+      "rvol_normalized": 1.38,
+      "vol_accel_5m": 0.65,
+      "vwap_slope_pct": 0.179,
+      "mtf_15m_num": 1.0,
+      "orb_num": 1.0,
+      "clv": 0.822,
+      "rsi": 60.8,
+      "mansfield_rs": -0.31,
+      "sector_chg_pct": 0.94,
+      "sector_alpha": 0.37,
+      "delivery_pct": 60.4,
+      "obi_ratio": -0.165,
+      "bid_ask_spread_pct": 0.0,
+      "vix_ltp": 12.74,
+      "fii_net_cr": 4731.02,
+      "brent_chg_pct": -4.28,
+      "us10y_bps_chg": 2.8,
+      "usdinr_chg_pct": 0.19,
+      "nasdaq_chg_pct": -0.61,
+      "is_expiry_num": 0.0,
+      "archetype": "LARGE_CAP_STEADY",
+      "entry_session": "MORNING_TREND (09:45-11:30)"
+    }
   }
 ]
