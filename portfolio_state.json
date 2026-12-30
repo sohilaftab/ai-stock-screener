@@ -14,14 +14,15 @@
       "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 998675.06,
-  "available_cash": 525399.36,
-  "allocated_capital": 473275.7,
-  "total_realized_pnl": -1324.94,
-  "total_taxes_paid": 605.62,
+  "current_equity": 997861.42,
+  "available_cash": 674409.3,
+  "allocated_capital": 323452.12,
+  "total_realized_pnl": -2138.58,
+  "total_taxes_paid": 705.0,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (BPCL BUY, \u20b9-814 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (COALINDIA SELL (SHORT), \u20b9-91 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (HDFCBANK SELL (SHORT), \u20b9-219 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
     "MISTAKE AUTOPSY (POLYCAB SELL (SHORT), \u20b9-506 net): Failed due to gave back +\u20b9273 peak profit.",
@@ -54,8 +55,8 @@
     },
     {
       "date": "2026-12-30",
-      "equity": 998675.06,
-      "pnl": 0
+      "equity": 997861.42,
+      "pnl": -813.64
     }
   ]
 }

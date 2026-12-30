@@ -16,10 +16,10 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 2.289,
-      "beta": 5.546,
-      "trades": 6,
+      "beta": 5.993,
+      "trades": 7,
       "wins": 0,
-      "net_pnl_inr": -1204.16
+      "net_pnl_inr": -2017.8
     },
     "NEWS_CATALYST": {
       "alpha": 2.0,
@@ -54,11 +54,11 @@
     },
     "MOMENTUM_MOVER": {
       "weighted_wins": 2.7,
-      "weighted_losses": 6.7,
+      "weighted_losses": 7.7,
       "sl_hits": 1,
-      "trades": 6,
+      "trades": 7,
       "sl_mult_adj": 1.0,
-      "score_adj": -4.3
+      "score_adj": -4.8
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.0,
@@ -70,12 +70,12 @@
     }
   },
   "shadow_samples_learned": 4,
-  "ml_model_summary": "Collecting samples (13/60)",
+  "ml_model_summary": "Collecting samples (14/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
-      "trades": 6,
+      "trades": 7,
       "wins": 0,
-      "net_pnl_inr": -1442.93,
+      "net_pnl_inr": -2256.57,
       "score_adj": -12.0,
       "win_rate": 0.0
     },
@@ -143,11 +143,29 @@
       "losses": 1,
       "net_pnl_inr": -90.91,
       "win_rate": 0.0
+    },
+    "BPCL": {
+      "trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "net_pnl_inr": -813.64,
+      "win_rate": 0.0
     }
   },
   "blacklisted_tickers": [],
   "preferred_tickers": [],
   "trade_lessons_log": [
+    {
+      "timestamp": "2026-12-30 10:17 AM IST",
+      "symbol": "BPCL",
+      "pnl_inr": -813.64,
+      "session": "MORNING_TREND (09:45-11:30)",
+      "regime": "BULL_TREND",
+      "arm": "MOMENTUM_BREAKOUT",
+      "archetype": "MOMENTUM_MOVER",
+      "emotion_at_exit": "NEUTRAL",
+      "lesson": "MISTAKE AUTOPSY (BPCL BUY, \u20b9-814 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND]."
+    },
     {
       "timestamp": "2026-12-29 02:46 PM IST",
       "symbol": "COALINDIA",
@@ -250,25 +268,25 @@
   ],
   "drift_alert": "",
   "last_market_regime": {
-    "regime": "BULL_TREND",
-    "nifty_ltp": 25450.1,
-    "nifty_chg_pct": 0.9,
-    "vix_ltp": 12.62,
-    "vix_chg_pct": -3.68,
+    "regime": "SIDEWAYS_CHOP",
+    "nifty_ltp": 25433.1,
+    "nifty_chg_pct": 0.83,
+    "vix_ltp": 12.65,
+    "vix_chg_pct": -3.45,
     "fii_net_cr": 4731.02,
     "dii_net_cr": -2094.09,
-    "buy_adj": 9.0,
-    "short_adj": -9.0,
-    "size_multiplier": 1.0,
-    "sl_multiplier_adj": 1.0,
+    "buy_adj": 1.0,
+    "short_adj": -5.0,
+    "size_multiplier": 0.8,
+    "sl_multiplier_adj": 0.95,
     "global_macro": {
       "macro_regime": "NEUTRAL",
-      "brent_ltp": 86.05,
-      "brent_chg_pct": -4.55,
+      "brent_ltp": 86.07,
+      "brent_chg_pct": -4.53,
       "us10y_yield": 5.06,
       "us10y_bps_chg": 2.8,
-      "usdinr_ltp": 93.68,
-      "usdinr_chg_pct": 0.19,
+      "usdinr_ltp": 0.0,
+      "usdinr_chg_pct": 0.0,
       "nasdaq_chg_pct": -0.61,
       "sp500_chg_pct": -0.34,
       "macro_buy_adj": 0.0,
@@ -284,10 +302,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "NEUTRAL | Brent $86.1 (-4.5%) | US10Y 5.06% (+2.8bps) | USD/INR 93.68 (+0.19%) | Nasdaq -0.61%",
-      "updated_at": "10:11 AM IST"
+      "summary": "NEUTRAL | Brent $86.1 (-4.5%) | US10Y 5.06% (+2.8bps) | USD/INR 0.00 (+0.00%) | Nasdaq -0.61%",
+      "updated_at": "10:17 AM IST"
     },
-    "updated_at": "10:11 AM IST",
+    "updated_at": "10:17 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -296,8 +314,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 311,
-  "last_evaluated_count": 9,
-  "last_updated": "2026-12-30 10:11 AM IST",
-  "learning_notes": "Gen #311 [WARM-UP 9/20 (parameters frozen at priors)] (9 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "generation": 312,
+  "last_evaluated_count": 10,
+  "last_updated": "2026-12-30 10:17 AM IST",
+  "learning_notes": "Gen #312 [WARM-UP 10/20 (parameters frozen at priors)] (10 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
