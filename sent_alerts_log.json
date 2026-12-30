@@ -1778,5 +1778,15 @@
     "price": 3337.26,
     "status": "STAGNATION EXIT (AI TIMING)",
     "dedupe_key": "EXIT::2026-12-30_TRENT_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-30 15:32:10 IST",
+    "date": "2026-12-30",
+    "event": "EOD",
+    "symbol": "PORTFOLIO",
+    "action": "EOD_SUMMARY",
+    "price": 0.0,
+    "status": "EOD",
+    "dedupe_key": "EOD::2026-12-30"
   }
 ]
