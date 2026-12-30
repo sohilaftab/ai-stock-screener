@@ -432,9 +432,9 @@
     "setup_id": "SHADOW_2026-12-30_COALINDIA_2026-12-30T09:46:45.709184+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2026-12-30T09:46:45.709253+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.953,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 2.12,

@@ -16,7 +16,7 @@
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 2.289,
-      "beta": 5.993,
+      "beta": 6.213,
       "trades": 7,
       "wins": 0,
       "net_pnl_inr": -2017.8
@@ -62,15 +62,15 @@
     },
     "LARGE_CAP_STEADY": {
       "weighted_wins": 1.0,
-      "weighted_losses": 3.0,
-      "sl_hits": 0,
+      "weighted_losses": 3.35,
+      "sl_hits": 1,
       "trades": 2,
       "sl_mult_adj": 1.0,
-      "score_adj": -5.0
+      "score_adj": -5.4
     }
   },
-  "shadow_samples_learned": 4,
-  "ml_model_summary": "Collecting samples (16/60)",
+  "shadow_samples_learned": 5,
+  "ml_model_summary": "Collecting samples (17/60)",
   "session_memory": {
     "MORNING_TREND (09:45-11:30)": {
       "trades": 9,
@@ -350,8 +350,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 321,
+  "generation": 322,
   "last_evaluated_count": 12,
-  "last_updated": "2026-12-30 11:01 AM IST",
-  "learning_notes": "Gen #321 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 4 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2026-12-30 11:06 AM IST",
+  "learning_notes": "Gen #322 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 5 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }

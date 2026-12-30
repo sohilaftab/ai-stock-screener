@@ -200,8 +200,9 @@
     "stop_loss": 384.36,
     "conviction": 45.6,
     "skip_reason": "Conviction 45.6 < 52.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -0.953,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2026-12-30_LT_2026-12-30T09:56:43.964594+05:30",
