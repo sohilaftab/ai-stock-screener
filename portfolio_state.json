@@ -14,14 +14,15 @@
       "note": "Manual deposit via PulseAI App"
     }
   ],
-  "current_equity": 996428.83,
-  "available_cash": 821888.23,
-  "allocated_capital": 174540.6,
-  "total_realized_pnl": -3571.17,
-  "total_taxes_paid": 804.29,
+  "current_equity": 995317.53,
+  "available_cash": 995317.53,
+  "allocated_capital": 0,
+  "total_realized_pnl": -4682.47,
+  "total_taxes_paid": 912.51,
   "win_streak": 0,
   "loss_streak": 0,
   "mistakes_identified": [
+    "MISTAKE AUTOPSY (TRENT BUY, \u20b9-1,111 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (BAJFINANCE BUY, \u20b9-1,433 net): Failed due to RELATIVE_STRENGTH_LEADER on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (BPCL BUY, \u20b9-814 net): Failed due to MOMENTUM_BREAKOUT on MOMENTUM_MOVER underperformed in MORNING_TREND (09:45-11:30) [BULL_TREND].",
     "MISTAKE AUTOPSY (COALINDIA SELL (SHORT), \u20b9-91 net): Failed due to MOMENTUM_BREAKOUT on LARGE_CAP_STEADY underperformed in AFTERNOON_MOVE (13:30-15:00) [BEAR_TREND].",
@@ -56,8 +57,8 @@
     },
     {
       "date": "2026-12-30",
-      "equity": 996428.83,
-      "pnl": -2246.23
+      "equity": 995317.53,
+      "pnl": -3357.53
     }
   ]
 }
