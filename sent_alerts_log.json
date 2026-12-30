@@ -1738,5 +1738,15 @@
     "price": 1111.28,
     "status": "OPEN",
     "dedupe_key": "ENTRY::2026-12-30_BAJFINANCE_0946"
+  },
+  {
+    "timestamp_ist": "2026-12-30 09:52:14 IST",
+    "date": "2026-12-30",
+    "event": "ENTRY",
+    "symbol": "BPCL",
+    "action": "BUY",
+    "price": 297.86,
+    "status": "OPEN",
+    "dedupe_key": "ENTRY::2026-12-30_BPCL_0952"
   }
 ]
