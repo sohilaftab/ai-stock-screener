@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-31 10:02:20 IST",
     "date": "2026-12-31",
     "mode": "autonomous_cycle",
-    "symbol": "JSWSTEEL",
-    "signal": "WATCH",
-    "ltp": 1314.2,
-    "conviction": 50.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Clay Craft India Balance Sheets, Financial Statements",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-31 10:02:20 IST",
-    "date": "2026-12-31",
-    "mode": "autonomous_cycle",
     "symbol": "POWERGRID",
     "signal": "WATCH",
     "ltp": 268.55,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2026-12-31 15:31:53 IST",
+    "date": "2026-12-31",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.995,317.53, Open=0, PF=0.08, ML=Collecting samples (19/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.995,317.53, Open=0, PF=0.08, ML=Collecting samples (19/60)."
   }
 ]
