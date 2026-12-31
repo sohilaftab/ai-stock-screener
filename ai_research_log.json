@@ -1,18 +1,5 @@
 [
   {
-    "timestamp_ist": "2026-12-29 14:02:07 IST",
-    "date": "2026-12-29",
-    "mode": "manage_only",
-    "symbol": "HEARTBEAT",
-    "signal": "CYCLE_OK",
-    "ltp": 0.0,
-    "conviction": 0.0,
-    "sentiment": "NEUTRAL",
-    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
-    "decision": "HEARTBEAT",
-    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
-  },
-  {
     "timestamp_ist": "2026-12-29 14:06:33 IST",
     "date": "2026-12-29",
     "mode": "manage_only",
@@ -5198,5 +5185,18 @@
     "headline": "Coal India - Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2026-12-31 09:16:48 IST",
+    "date": "2026-12-31",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
