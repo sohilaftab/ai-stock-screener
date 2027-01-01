@@ -3,19 +3,6 @@
     "timestamp_ist": "2026-12-31 10:22:10 IST",
     "date": "2026-12-31",
     "mode": "autonomous_cycle",
-    "symbol": "ONGC",
-    "signal": "WATCH",
-    "ltp": 215.75,
-    "conviction": 25.4,
-    "sentiment": "NEGATIVE",
-    "headline": "ONGC Share Price Today Near 52-Week Low",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2026-12-31 10:22:10 IST",
-    "date": "2026-12-31",
-    "mode": "autonomous_cycle",
     "symbol": "JSWSTEEL",
     "signal": "WATCH",
     "ltp": 1312.3,
@@ -5198,5 +5185,18 @@
     "headline": "List of NSE Announcements",
     "decision": "RESEARCH_ONLY",
     "reason": "Pre-market research only (entries open at 09:15 IST)"
+  },
+  {
+    "timestamp_ist": "2027-01-01 09:16:45 IST",
+    "date": "2027-01-01",
+    "mode": "manage_only",
+    "symbol": "HEARTBEAT",
+    "signal": "CYCLE_OK",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
+    "decision": "HEARTBEAT",
+    "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
   }
 ]
