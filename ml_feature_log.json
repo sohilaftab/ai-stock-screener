@@ -663,9 +663,9 @@
     "setup_id": "SHADOW_2027-01-01_HEROMOTOCO_2027-01-01T09:06:47.099407+05:30",
     "source_type": "SHADOW_TRADE",
     "logged_iso": "2027-01-01T09:06:47.099512+05:30",
-    "label": null,
+    "label": 0,
     "sample_weight": 0.35,
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.038,
     "features": {
       "side_num": 1.0,
       "rvol_normalized": 1.6,
