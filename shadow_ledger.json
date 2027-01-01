@@ -323,8 +323,9 @@
     "stop_loss": 1238.15,
     "conviction": 60.7,
     "skip_reason": "Conviction 60.7 < 62.0",
-    "status": "SHADOW_OPEN",
-    "shadow_pnl_pct": 0.0
+    "status": "SHADOW_LOSS",
+    "shadow_pnl_pct": -2.043,
+    "shadow_exit_reason": "SL"
   },
   {
     "shadow_id": "SHADOW_2027-01-01_HEROMOTOCO_2027-01-01T09:06:47.099407+05:30",
