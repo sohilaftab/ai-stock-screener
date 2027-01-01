@@ -3,19 +3,6 @@
     "timestamp_ist": "2027-01-01 10:02:24 IST",
     "date": "2027-01-01",
     "mode": "autonomous_cycle",
-    "symbol": "BPCL",
-    "signal": "WATCH",
-    "ltp": 290.45,
-    "conviction": 28.2,
-    "sentiment": "POSITIVE",
-    "headline": "Ion Exchange IONEXCHANG wins Rs 162 crore BPCL Kochi contract",
-    "decision": "RESEARCH_ONLY",
-    "reason": "Researched only — did not clear final entry/slot/sector gates"
-  },
-  {
-    "timestamp_ist": "2027-01-01 10:02:24 IST",
-    "date": "2027-01-01",
-    "mode": "autonomous_cycle",
     "symbol": "ASIANPAINT",
     "signal": "WATCH",
     "ltp": 2457.7,
@@ -5198,5 +5185,18 @@
     "headline": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only.",
     "decision": "HEARTBEAT",
     "reason": "Outside 09:30-14:30 IST entry window; managed/squared off open positions only."
+  },
+  {
+    "timestamp_ist": "2027-01-01 15:31:56 IST",
+    "date": "2027-01-01",
+    "mode": "eod",
+    "symbol": "HEARTBEAT",
+    "signal": "EOD_DONE",
+    "ltp": 0.0,
+    "conviction": 0.0,
+    "sentiment": "NEUTRAL",
+    "headline": "EOD settlement & ML training complete. Equity Rs.995,317.53, Open=0, PF=0.08, ML=Collecting samples (21/60).",
+    "decision": "HEARTBEAT",
+    "reason": "EOD settlement & ML training complete. Equity Rs.995,317.53, Open=0, PF=0.08, ML=Collecting samples (21/60)."
   }
 ]
