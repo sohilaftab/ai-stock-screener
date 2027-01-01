@@ -350,8 +350,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 479,
+  "generation": 480,
   "last_evaluated_count": 12,
-  "last_updated": "2027-01-01 10:51 AM IST",
-  "learning_notes": "Gen #479 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 9 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2027-01-01 10:56 AM IST",
+  "learning_notes": "Gen #480 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 9 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
