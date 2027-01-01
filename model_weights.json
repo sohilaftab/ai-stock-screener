@@ -4,15 +4,15 @@
   "premarket_weight": 0.22,
   "momentum_weight": 0.22,
   "risk_per_trade_pct": 1.0,
-  "min_conviction_threshold": 62.0,
-  "atr_sl_multiplier": 0.45,
-  "atr_tp_multiplier": 0.65,
-  "buy_rsi_ceiling": 68.0,
+  "min_conviction_threshold": 52.0,
+  "atr_sl_multiplier": 0.55,
+  "atr_tp_multiplier": 0.95,
+  "buy_rsi_ceiling": 72.0,
   "short_rsi_floor": 28.0,
   "buy_bias_bonus": 0.0,
   "short_bias_bonus": 0.0,
-  "max_profit_giveback_pct": 25.0,
-  "learned_max_hold_mins": 60.0,
+  "max_profit_giveback_pct": 35.0,
+  "learned_max_hold_mins": 180.0,
   "bandit_arms": {
     "MOMENTUM_BREAKOUT": {
       "alpha": 2.289,
@@ -321,8 +321,8 @@
       "brent_chg_pct": 0.0,
       "us10y_yield": 5.2,
       "us10y_bps_chg": 14.4,
-      "usdinr_ltp": 93.68,
-      "usdinr_chg_pct": 0.12,
+      "usdinr_ltp": 93.61,
+      "usdinr_chg_pct": -0.08,
       "nasdaq_chg_pct": -0.96,
       "sp500_chg_pct": -0.9,
       "macro_buy_adj": -3.0,
@@ -338,10 +338,10 @@
         "^CNXPHARMA": 0.0,
         "^CNXMETAL": 0.0
       },
-      "summary": "INFLATION_RATE_SHOCK | Brent $0.0 (+0.0%) | US10Y 5.20% (+14.4bps) | USD/INR 93.68 (+0.12%) | Nasdaq -0.96%",
-      "updated_at": "08:32 AM IST"
+      "summary": "INFLATION_RATE_SHOCK | Brent $0.0 (+0.0%) | US10Y 5.20% (+14.4bps) | USD/INR 93.61 (-0.08%) | Nasdaq -0.96%",
+      "updated_at": "09:02 AM IST"
     },
-    "updated_at": "08:33 AM IST",
+    "updated_at": "09:02 AM IST",
     "expiry_status": {
       "is_weekly_expiry": false,
       "is_monthly_expiry": false,
@@ -350,8 +350,8 @@
     },
     "fii_data_age_days": 1
   },
-  "generation": 456,
+  "generation": 457,
   "last_evaluated_count": 12,
-  "last_updated": "2026-12-31 03:41 PM IST",
-  "learning_notes": "Gen #456 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 7 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
+  "last_updated": "2027-01-01 09:02 AM IST",
+  "learning_notes": "Gen #457 [WARM-UP 12/20 (parameters frozen at priors)] (12 real + 7 shadow): Top Arm=NEWS_CATALYST (50%), Min Conv=52.0"
 }
